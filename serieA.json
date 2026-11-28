@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T16:51:16+00:00",
+ "generatedAt": "2026-11-28T17:29:25+00:00",
  "season": "2026-27",
  "gameweek": 13,
  "note": "Stime calcolate con la sola storia precedente alla giornata 13 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento.",
@@ -10596,7 +10596,7 @@
    "fvm": 6.0,
    "lineupSlot": "indisponibile",
    "startingProbability": 0.0,
-   "status": "infortunato",
+   "status": "indisponibile",
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": false,
@@ -49046,64 +49046,16 @@
     {
      "opzioni": [
       {
-       "player_id": "2814",
-       "giocatore": "Provedel",
-       "titolarita_pct": 55,
-       "ruolo": "P"
-      },
-      {
-       "player_id": "5116",
-       "giocatore": "Martinez Jo.",
-       "titolarita_pct": 45,
-       "ruolo": "P"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "4159",
-       "giocatore": "Akanji",
-       "titolarita_pct": 55,
-       "ruolo": "D"
-      },
-      {
-       "player_id": "2514",
-       "giocatore": "Stones",
-       "titolarita_pct": 45,
-       "ruolo": "D"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "6274",
-       "giocatore": "Diouf",
+       "player_id": "4871",
+       "giocatore": "Thuram",
        "titolarita_pct": 51,
-       "ruolo": "C"
+       "ruolo": "A"
       },
       {
-       "player_id": "5982",
-       "giocatore": "Spence",
+       "player_id": "7071",
+       "giocatore": "Esposito F.P.",
        "titolarita_pct": 49,
-       "ruolo": "D"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "6503",
-       "giocatore": "Stankovic A.",
-       "titolarita_pct": 51,
-       "ruolo": "C"
-      },
-      {
-       "player_id": "5172",
-       "giocatore": "Jones C.",
-       "titolarita_pct": 49,
-       "ruolo": "C"
+       "ruolo": "A"
       }
      ]
     },
@@ -49126,16 +49078,64 @@
     {
      "opzioni": [
       {
-       "player_id": "4871",
-       "giocatore": "Thuram",
+       "player_id": "6503",
+       "giocatore": "Stankovic A.",
        "titolarita_pct": 51,
-       "ruolo": "A"
+       "ruolo": "C"
       },
       {
-       "player_id": "7071",
-       "giocatore": "Esposito F.P.",
+       "player_id": "5172",
+       "giocatore": "Jones C.",
        "titolarita_pct": 49,
-       "ruolo": "A"
+       "ruolo": "C"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "6274",
+       "giocatore": "Diouf",
+       "titolarita_pct": 51,
+       "ruolo": "C"
+      },
+      {
+       "player_id": "5982",
+       "giocatore": "Spence",
+       "titolarita_pct": 49,
+       "ruolo": "D"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "4159",
+       "giocatore": "Akanji",
+       "titolarita_pct": 55,
+       "ruolo": "D"
+      },
+      {
+       "player_id": "2514",
+       "giocatore": "Stones",
+       "titolarita_pct": 45,
+       "ruolo": "D"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "2814",
+       "giocatore": "Provedel",
+       "titolarita_pct": 55,
+       "ruolo": "P"
+      },
+      {
+       "player_id": "5116",
+       "giocatore": "Martinez Jo.",
+       "titolarita_pct": 45,
+       "ruolo": "P"
       }
      ]
     }
@@ -49155,22 +49155,6 @@
     {
      "opzioni": [
       {
-       "player_id": "6021",
-       "giocatore": "Abankwah",
-       "titolarita_pct": 51,
-       "ruolo": "D"
-      },
-      {
-       "player_id": "4994",
-       "giocatore": "Vojvoda",
-       "titolarita_pct": 49,
-       "ruolo": "D"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
        "player_id": "7198",
        "giocatore": "Piotrowski",
        "titolarita_pct": 51,
@@ -49181,6 +49165,22 @@
        "giocatore": "Miller L.",
        "titolarita_pct": 49,
        "ruolo": "C"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "6021",
+       "giocatore": "Abankwah",
+       "titolarita_pct": 51,
+       "ruolo": "D"
+      },
+      {
+       "player_id": "4994",
+       "giocatore": "Vojvoda",
+       "titolarita_pct": 49,
+       "ruolo": "D"
       }
      ]
     }
@@ -49194,16 +49194,16 @@
     {
      "opzioni": [
       {
-       "player_id": "7625",
-       "giocatore": "Goncalves P.",
-       "titolarita_pct": 51,
-       "ruolo": "C"
+       "player_id": "7023",
+       "giocatore": "Pellegrino M.",
+       "titolarita_pct": 60,
+       "ruolo": "A"
       },
       {
-       "player_id": "4947",
-       "giocatore": "Brescianini",
-       "titolarita_pct": 49,
-       "ruolo": "C"
+       "player_id": "5694",
+       "giocatore": "Beto",
+       "titolarita_pct": 40,
+       "ruolo": "A"
       }
      ]
     },
@@ -49226,16 +49226,16 @@
     {
      "opzioni": [
       {
-       "player_id": "7023",
-       "giocatore": "Pellegrino M.",
-       "titolarita_pct": 60,
-       "ruolo": "A"
+       "player_id": "7625",
+       "giocatore": "Goncalves P.",
+       "titolarita_pct": 51,
+       "ruolo": "C"
       },
       {
-       "player_id": "5694",
-       "giocatore": "Beto",
-       "titolarita_pct": 40,
-       "ruolo": "A"
+       "player_id": "4947",
+       "giocatore": "Brescianini",
+       "titolarita_pct": 49,
+       "ruolo": "C"
       }
      ]
     }
@@ -49249,14 +49249,14 @@
     {
      "opzioni": [
       {
-       "player_id": "6985",
-       "giocatore": "Candè",
+       "player_id": "7329",
+       "giocatore": "Obrador",
        "titolarita_pct": 51,
        "ruolo": "D"
       },
       {
-       "player_id": "4147",
-       "giocatore": "Caleta-Car",
+       "player_id": "5851",
+       "giocatore": "Doig",
        "titolarita_pct": 49,
        "ruolo": "D"
       }
@@ -49281,14 +49281,14 @@
     {
      "opzioni": [
       {
-       "player_id": "7329",
-       "giocatore": "Obrador",
+       "player_id": "6985",
+       "giocatore": "Candè",
        "titolarita_pct": 51,
        "ruolo": "D"
       },
       {
-       "player_id": "5851",
-       "giocatore": "Doig",
+       "player_id": "4147",
+       "giocatore": "Caleta-Car",
        "titolarita_pct": 49,
        "ruolo": "D"
       }
@@ -49327,30 +49327,30 @@
     {
      "opzioni": [
       {
-       "player_id": "6631",
-       "giocatore": "Ghilardi",
-       "titolarita_pct": 51,
-       "ruolo": "D"
+       "player_id": "7556",
+       "giocatore": "Mora",
+       "titolarita_pct": 55,
+       "ruolo": "C"
       },
       {
-       "player_id": "2296",
-       "giocatore": "Mancini",
-       "titolarita_pct": 49,
-       "ruolo": "D"
+       "player_id": "5734",
+       "giocatore": "Soulè",
+       "titolarita_pct": 45,
+       "ruolo": "A"
       }
      ]
     },
     {
      "opzioni": [
       {
-       "player_id": "4807",
-       "giocatore": "Hermoso",
+       "player_id": "7181",
+       "giocatore": "Wesley",
        "titolarita_pct": 51,
        "ruolo": "D"
       },
       {
-       "player_id": "4705",
-       "giocatore": "Balerdi",
+       "player_id": "4998",
+       "giocatore": "Molina N.",
        "titolarita_pct": 49,
        "ruolo": "D"
       }
@@ -49375,14 +49375,14 @@
     {
      "opzioni": [
       {
-       "player_id": "7181",
-       "giocatore": "Wesley",
+       "player_id": "4807",
+       "giocatore": "Hermoso",
        "titolarita_pct": 51,
        "ruolo": "D"
       },
       {
-       "player_id": "4998",
-       "giocatore": "Molina N.",
+       "player_id": "4705",
+       "giocatore": "Balerdi",
        "titolarita_pct": 49,
        "ruolo": "D"
       }
@@ -49391,16 +49391,16 @@
     {
      "opzioni": [
       {
-       "player_id": "7556",
-       "giocatore": "Mora",
-       "titolarita_pct": 55,
-       "ruolo": "C"
+       "player_id": "6631",
+       "giocatore": "Ghilardi",
+       "titolarita_pct": 51,
+       "ruolo": "D"
       },
       {
-       "player_id": "5734",
-       "giocatore": "Soulè",
-       "titolarita_pct": 45,
-       "ruolo": "A"
+       "player_id": "2296",
+       "giocatore": "Mancini",
+       "titolarita_pct": 49,
+       "ruolo": "D"
       }
      ]
     }
@@ -49414,48 +49414,16 @@
     {
      "opzioni": [
       {
-       "player_id": "4485",
-       "giocatore": "Thiam",
-       "titolarita_pct": 51,
-       "ruolo": "P"
+       "player_id": "7546",
+       "giocatore": "Robinson J.",
+       "titolarita_pct": 60,
+       "ruolo": "A"
       },
       {
-       "player_id": "7301",
-       "giocatore": "Tornqvist",
-       "titolarita_pct": 49,
-       "ruolo": "P"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "7238",
-       "giocatore": "Kouadio",
-       "titolarita_pct": 55,
-       "ruolo": "D"
-      },
-      {
-       "player_id": "7260",
-       "giocatore": "Ziolkowski",
-       "titolarita_pct": 45,
-       "ruolo": "D"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "5838",
-       "giocatore": "Birindelli",
-       "titolarita_pct": 55,
-       "ruolo": "D"
-      },
-      {
-       "player_id": "7146",
-       "giocatore": "Tourè I.",
-       "titolarita_pct": 45,
-       "ruolo": "C"
+       "player_id": "5882",
+       "giocatore": "Mota",
+       "titolarita_pct": 40,
+       "ruolo": "A"
       }
      ]
     },
@@ -49478,16 +49446,48 @@
     {
      "opzioni": [
       {
-       "player_id": "7546",
-       "giocatore": "Robinson J.",
-       "titolarita_pct": 60,
-       "ruolo": "A"
+       "player_id": "5838",
+       "giocatore": "Birindelli",
+       "titolarita_pct": 55,
+       "ruolo": "D"
       },
       {
-       "player_id": "5882",
-       "giocatore": "Mota",
-       "titolarita_pct": 40,
-       "ruolo": "A"
+       "player_id": "7146",
+       "giocatore": "Tourè I.",
+       "titolarita_pct": 45,
+       "ruolo": "C"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "7238",
+       "giocatore": "Kouadio",
+       "titolarita_pct": 55,
+       "ruolo": "D"
+      },
+      {
+       "player_id": "7260",
+       "giocatore": "Ziolkowski",
+       "titolarita_pct": 45,
+       "ruolo": "D"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "4485",
+       "giocatore": "Thiam",
+       "titolarita_pct": 51,
+       "ruolo": "P"
+      },
+      {
+       "player_id": "7301",
+       "giocatore": "Tornqvist",
+       "titolarita_pct": 49,
+       "ruolo": "P"
       }
      ]
     }
@@ -49501,32 +49501,16 @@
     {
      "opzioni": [
       {
-       "player_id": "6966",
-       "giocatore": "Butez",
-       "titolarita_pct": 51,
-       "ruolo": "P"
+       "player_id": "7412",
+       "giocatore": "Milla",
+       "titolarita_pct": 55,
+       "ruolo": "C"
       },
       {
-       "player_id": "6344",
-       "giocatore": "Sanchez Ro.",
-       "titolarita_pct": 49,
-       "ruolo": "P"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "5641",
-       "giocatore": "Chalobah T.",
-       "titolarita_pct": 51,
-       "ruolo": "D"
-      },
-      {
-       "player_id": "6893",
-       "giocatore": "Kempf",
-       "titolarita_pct": 49,
-       "ruolo": "D"
+       "player_id": "6678",
+       "giocatore": "Liberali",
+       "titolarita_pct": 45,
+       "ruolo": "C"
       }
      ]
     },
@@ -49549,16 +49533,32 @@
     {
      "opzioni": [
       {
-       "player_id": "7412",
-       "giocatore": "Milla",
-       "titolarita_pct": 55,
-       "ruolo": "C"
+       "player_id": "5641",
+       "giocatore": "Chalobah T.",
+       "titolarita_pct": 51,
+       "ruolo": "D"
       },
       {
-       "player_id": "6678",
-       "giocatore": "Liberali",
-       "titolarita_pct": 45,
-       "ruolo": "C"
+       "player_id": "6893",
+       "giocatore": "Kempf",
+       "titolarita_pct": 49,
+       "ruolo": "D"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "6966",
+       "giocatore": "Butez",
+       "titolarita_pct": 51,
+       "ruolo": "P"
+      },
+      {
+       "player_id": "6344",
+       "giocatore": "Sanchez Ro.",
+       "titolarita_pct": 49,
+       "ruolo": "P"
       }
      ]
     }
@@ -49572,15 +49572,31 @@
     {
      "opzioni": [
       {
-       "player_id": "4657",
-       "giocatore": "Celik",
-       "titolarita_pct": 60,
+       "player_id": "6884",
+       "giocatore": "Conceicao",
+       "titolarita_pct": 51,
+       "ruolo": "C"
+      },
+      {
+       "player_id": "5761",
+       "giocatore": "Zhegrova",
+       "titolarita_pct": 49,
+       "ruolo": "C"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "6039",
+       "giocatore": "Cabal",
+       "titolarita_pct": 51,
        "ruolo": "D"
       },
       {
-       "player_id": "4976",
-       "giocatore": "Kalulu",
-       "titolarita_pct": 40,
+       "player_id": "5520",
+       "giocatore": "Cambiaso",
+       "titolarita_pct": 49,
        "ruolo": "D"
       }
      ]
@@ -49604,32 +49620,16 @@
     {
      "opzioni": [
       {
-       "player_id": "6039",
-       "giocatore": "Cabal",
-       "titolarita_pct": 51,
+       "player_id": "4657",
+       "giocatore": "Celik",
+       "titolarita_pct": 60,
        "ruolo": "D"
       },
       {
-       "player_id": "5520",
-       "giocatore": "Cambiaso",
-       "titolarita_pct": 49,
+       "player_id": "4976",
+       "giocatore": "Kalulu",
+       "titolarita_pct": 40,
        "ruolo": "D"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "6884",
-       "giocatore": "Conceicao",
-       "titolarita_pct": 51,
-       "ruolo": "C"
-      },
-      {
-       "player_id": "5761",
-       "giocatore": "Zhegrova",
-       "titolarita_pct": 49,
-       "ruolo": "C"
       }
      ]
     }
@@ -49643,16 +49643,16 @@
     {
      "opzioni": [
       {
-       "player_id": "6632",
-       "giocatore": "Gaspar K.",
+       "player_id": "7602",
+       "giocatore": "Fatah",
        "titolarita_pct": 51,
-       "ruolo": "D"
+       "ruolo": "A"
       },
       {
-       "player_id": "7240",
-       "giocatore": "Siebert",
+       "player_id": "7619",
+       "giocatore": "Monteiro J.",
        "titolarita_pct": 49,
-       "ruolo": "D"
+       "ruolo": "C"
       }
      ]
     },
@@ -49675,16 +49675,16 @@
     {
      "opzioni": [
       {
-       "player_id": "7602",
-       "giocatore": "Fatah",
+       "player_id": "6632",
+       "giocatore": "Gaspar K.",
        "titolarita_pct": 51,
-       "ruolo": "A"
+       "ruolo": "D"
       },
       {
-       "player_id": "7619",
-       "giocatore": "Monteiro J.",
+       "player_id": "7240",
+       "giocatore": "Siebert",
        "titolarita_pct": 49,
-       "ruolo": "C"
+       "ruolo": "D"
       }
      ]
     }
@@ -49698,16 +49698,16 @@
     {
      "opzioni": [
       {
-       "player_id": "2640",
-       "giocatore": "Kolasinac",
-       "titolarita_pct": 60,
-       "ruolo": "D"
+       "player_id": "5422",
+       "giocatore": "Zalewski",
+       "titolarita_pct": 51,
+       "ruolo": "C"
       },
       {
-       "player_id": "6485",
-       "giocatore": "Kristensen T.",
-       "titolarita_pct": 40,
-       "ruolo": "D"
+       "player_id": "6844",
+       "giocatore": "Rowe",
+       "titolarita_pct": 49,
+       "ruolo": "C"
       }
      ]
     },
@@ -49730,16 +49730,16 @@
     {
      "opzioni": [
       {
-       "player_id": "5422",
-       "giocatore": "Zalewski",
-       "titolarita_pct": 51,
-       "ruolo": "C"
+       "player_id": "2640",
+       "giocatore": "Kolasinac",
+       "titolarita_pct": 60,
+       "ruolo": "D"
       },
       {
-       "player_id": "6844",
-       "giocatore": "Rowe",
-       "titolarita_pct": 49,
-       "ruolo": "C"
+       "player_id": "6485",
+       "giocatore": "Kristensen T.",
+       "titolarita_pct": 40,
+       "ruolo": "D"
       }
      ]
     }
@@ -49793,6 +49793,24 @@
   }
  ],
  "news": [
+  {
+   "title": "Alvini: \"Abbiamo qualche timore per Kvernadze! Su Raimondo, Bobcek, Oyono, il mercato, Fabregas e l'Europa...\"",
+   "summary": "Massimiliano Alvini ha parlato al termine del match che ha visto il Frosinone sfidare il Parma allo Stadio Benito Stirpe. Ecco le sue parole.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/frosinone/alvini-frosinone-parma-conferenza-intervista-kvernadze-infortunio-preoccupazione-raimondo-bobcek-oyono-mercato-fabregas-europa-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2303083741-a50992e13f9e-e1795872531370.jpg",
+   "date": "2026-11-28T17:15:30+00:00"
+  },
+  {
+   "title": "Milan, le ultime verso il Cagliari: Camarda recuperato e le condizioni di Ramos, Pavlovic, Modric e Bartesaghi",
+   "summary": "Il punto sui calciatori rossoneri in dubbio per Cagliari: da Ramos a Modric, Pavlovic e Bartesaghi, ecco tutte le novità.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/milan/milan-ultime-verso-cagliari-condizioni-ramos-pavlovic-modric-quando-torna-bartesaghi/",
+   "image": "https://static.sosfanta.com/2026/11/Ramos-058a7d6eed59-e1795788684130.jpeg",
+   "date": "2026-11-28T17:00:28+00:00"
+  },
   {
    "title": "I voti di Frosinone-Parma la fanta: Bobceck da urlo! La scelta su Masini, Ghedjemis, Zerbin, Touré e c'è un 4.5",
    "summary": "Tutti i voti per la giornata al fantacalcio, queste sono le scelte della redazione di Leghe Fantacalcio: di seguito tutte le decisioni delle partite disputate.",
@@ -50134,24 +50152,6 @@
    "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/kit-tredicesima-giornata-seriea-fantacalcio-consigli-preview-mantra-chi-schierare/",
    "image": "https://static.sosfanta.com/2026/11/Nico-Paz-05ce0860a19e-e1795777489566.jpg",
    "date": "2026-11-27T16:15:41+00:00"
-  },
-  {
-   "title": "Cagliari-Milan, le probabili formazioni: da Ramos a Cisse, Mendy, Pavlovic, Nzola, Jashari e Maldini",
-   "summary": "Un solo dubbio di formazione per Amorim in casa Milan, riguarda Ramos: non è al 100% e ieri è uscito prima perché aveva dolore, pre-allertato Cisse per l'att...",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/cagliari-milan-probabili-formazioni-goncalo-ramos-cisse-mendy-pavlovic-nzola-jashari-maldini/",
-   "image": "https://static.sosfanta.com/2026/08/GettyImages-2289184615-c71d5dd79bb9-scaled-e1786531580521.jpg",
-   "date": "2026-11-27T16:00:04+00:00"
-  },
-  {
-   "title": "Abate: \"Belghali salta la Lazio! Come stanno Fortini, Zapata, Pellegri e rispondo su Rodriguez e Comert\"",
-   "summary": "Le parole di Ignazio Abate in conferenza in vista della sfida contro la capolista Lazio: ecco le dichiarazioni del tecnico granata",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/abate-belghali-salta-la-lazio-come-stanno-fortini-zapata-pellegri-e-rispondo-su-rodriguez-e-comert/",
-   "image": "https://static.sosfanta.com/2026/11/abate-cda126c6a618.jpg",
-   "date": "2026-11-27T15:30:23+00:00"
   }
  ],
  "marketDifficulty": {
