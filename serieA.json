@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-11-28T08:05:59+00:00",
+ "generatedAt": "2026-11-28T16:51:16+00:00",
  "season": "2026-27",
  "gameweek": 13,
- "note": "Stime calcolate con la sola storia precedente alla giornata 13 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento. Probabilita' partita aggiornate con le quote 1X2 (9 partite).",
+ "note": "Stime calcolate con la sola storia precedente alla giornata 13 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento.",
  "players": [
   {
    "id": "7484",
@@ -102,7 +102,7 @@
    "appearances": 10,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.11,
-   "playProbability": 0.829,
+   "playProbability": 0.873,
    "events": {
     "gf": 0.2003,
     "rf": 0.0061,
@@ -123,7 +123,7 @@
     "q90": 9.65
    },
    "learnedVote": 6.22,
-   "learnedPlayProbability": 0.829,
+   "learnedPlayProbability": 0.873,
    "learnedEvents": {
     "gf": 0.1661,
     "rf": 0.0148,
@@ -161,7 +161,7 @@
    "quotazione": 10.0,
    "fvm": 33.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -605,7 +605,7 @@
    "appearances": 3,
    "gameweeksElapsed": 10,
    "estimatedVote": 6.03,
-   "playProbability": 0.829,
+   "playProbability": 0.873,
    "events": {
     "gf": 0.3877,
     "rf": 0.0099,
@@ -626,7 +626,7 @@
     "q90": 9.69
    },
    "learnedVote": 5.99,
-   "learnedPlayProbability": 0.829,
+   "learnedPlayProbability": 0.873,
    "learnedEvents": {
     "gf": 0.255,
     "rf": 0.0174,
@@ -664,7 +664,7 @@
    "quotazione": 9.0,
    "fvm": 31.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -2046,7 +2046,7 @@
    "appearances": 7,
    "gameweeksElapsed": 12,
    "estimatedVote": 5.97,
-   "playProbability": 0.829,
+   "playProbability": 0.873,
    "events": {
     "gf": 0.0777,
     "rf": 0.0051,
@@ -2067,7 +2067,7 @@
     "q90": 6.62
    },
    "learnedVote": 5.98,
-   "learnedPlayProbability": 0.829,
+   "learnedPlayProbability": 0.873,
    "learnedEvents": {
     "gf": 0.186,
     "rf": 0.0058,
@@ -2107,7 +2107,7 @@
    "quotazione": 3.0,
    "fvm": 11.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -2560,7 +2560,7 @@
    "appearances": 10,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.2,
-   "playProbability": 0.829,
+   "playProbability": 0.873,
    "events": {
     "gf": 0.3724,
     "rf": 0.0095,
@@ -2581,7 +2581,7 @@
     "q90": 9.94
    },
    "learnedVote": 6.6,
-   "learnedPlayProbability": 0.829,
+   "learnedPlayProbability": 0.873,
    "learnedEvents": {
     "gf": 0.3093,
     "rf": 0.0545,
@@ -2621,7 +2621,7 @@
    "quotazione": 8.0,
    "fvm": 23.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -2895,7 +2895,7 @@
    "appearances": 0,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.05,
-   "playProbability": 0.0,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0845,
     "rf": 0.0042,
@@ -2916,7 +2916,7 @@
     "q90": 6.0
    },
    "learnedVote": 5.88,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.1075,
     "rf": 0.0056,
@@ -2955,9 +2955,9 @@
    },
    "quotazione": 4.0,
    "fvm": 5.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": false,
@@ -3487,7 +3487,7 @@
    "appearances": 12,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.21,
-   "playProbability": 0.829,
+   "playProbability": 0.873,
    "events": {
     "gf": 0.4356,
     "rf": 0.009,
@@ -3508,7 +3508,7 @@
     "q90": 10.06
    },
    "learnedVote": 6.65,
-   "learnedPlayProbability": 0.829,
+   "learnedPlayProbability": 0.873,
    "learnedEvents": {
     "gf": 0.3763,
     "rf": 0.0512,
@@ -3548,7 +3548,7 @@
    "quotazione": 6.0,
    "fvm": 24.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -3915,7 +3915,7 @@
    "appearances": 12,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.02,
-   "playProbability": 0.428,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0824,
     "rf": 0.0051,
@@ -3936,7 +3936,7 @@
     "q90": 6.28
    },
    "learnedVote": 6.2,
-   "learnedPlayProbability": 0.428,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.2349,
     "rf": 0.0048,
@@ -3974,7 +3974,7 @@
    "quotazione": 3.0,
    "fvm": 11.0,
    "lineupSlot": "panchina",
-   "startingProbability": 49.0,
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -4923,7 +4923,7 @@
    "appearances": 11,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.2,
-   "playProbability": 0.48,
+   "playProbability": 0.873,
    "events": {
     "gf": 0.4112,
     "rf": 0.0054,
@@ -4944,7 +4944,7 @@
     "q90": 10.87
    },
    "learnedVote": 6.48,
-   "learnedPlayProbability": 0.48,
+   "learnedPlayProbability": 0.873,
    "learnedEvents": {
     "gf": 0.3641,
     "rf": 0.0107,
@@ -4984,7 +4984,7 @@
    "quotazione": 6.0,
    "fvm": 8.0,
    "lineupSlot": "titolare",
-   "startingProbability": 55.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -5353,7 +5353,7 @@
    "appearances": 10,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.04,
-   "playProbability": 0.393,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.375,
     "rf": 0.0059,
@@ -5374,7 +5374,7 @@
     "q90": 9.47
    },
    "learnedVote": 6.12,
-   "learnedPlayProbability": 0.393,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.3381,
     "rf": 0.0074,
@@ -5414,7 +5414,7 @@
    "quotazione": 12.0,
    "fvm": 53.0,
    "lineupSlot": "panchina",
-   "startingProbability": 45.0,
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -6189,7 +6189,7 @@
    "appearances": 12,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.06,
-   "playProbability": 0.829,
+   "playProbability": 0.873,
    "events": {
     "gf": 0.2134,
     "rf": 0.0062,
@@ -6210,7 +6210,7 @@
     "q90": 9.63
    },
    "learnedVote": 6.13,
-   "learnedPlayProbability": 0.829,
+   "learnedPlayProbability": 0.873,
    "learnedEvents": {
     "gf": 0.2086,
     "rf": 0.009,
@@ -6250,7 +6250,7 @@
    "quotazione": 14.0,
    "fvm": 80.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -6617,7 +6617,7 @@
    "appearances": 12,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.01,
-   "playProbability": 0.445,
+   "playProbability": 0.873,
    "events": {
     "gf": 0.0546,
     "rf": 0.0051,
@@ -6638,7 +6638,7 @@
     "q90": 6.28
    },
    "learnedVote": 6.11,
-   "learnedPlayProbability": 0.445,
+   "learnedPlayProbability": 0.873,
    "learnedEvents": {
     "gf": 0.1504,
     "rf": 0.0065,
@@ -6678,7 +6678,7 @@
    "quotazione": 10.0,
    "fvm": 37.0,
    "lineupSlot": "titolare",
-   "startingProbability": 51.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -7383,7 +7383,7 @@
    "appearances": 4,
    "gameweeksElapsed": 12,
    "estimatedVote": 5.97,
-   "playProbability": 0.429,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0663,
     "rf": 0.0068,
@@ -7404,7 +7404,7 @@
     "q90": 6.24
    },
    "learnedVote": 5.97,
-   "learnedPlayProbability": 0.429,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.1071,
     "rf": 0.0054,
@@ -7444,7 +7444,7 @@
    "quotazione": 3.0,
    "fvm": 5.0,
    "lineupSlot": "panchina",
-   "startingProbability": 49.0,
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -8312,7 +8312,7 @@
    "appearances": 9,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.18,
-   "playProbability": 0.0,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0567,
     "rf": 0.0058,
@@ -8333,7 +8333,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.1,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.0815,
     "rf": 0.0043,
@@ -8372,9 +8372,9 @@
    },
    "quotazione": 6.0,
    "fvm": 14.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -8398,7 +8398,7 @@
    "appearances": 8,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.22,
-   "playProbability": 0.35,
+   "playProbability": 0.0,
    "events": {
     "gf": 0.0397,
     "rf": 0.0028,
@@ -8419,7 +8419,7 @@
     "q90": 6.51
    },
    "learnedVote": 6.14,
-   "learnedPlayProbability": 0.35,
+   "learnedPlayProbability": 0.0,
    "learnedEvents": {
     "gf": 0.0743,
     "rf": 0.003,
@@ -8458,9 +8458,9 @@
    },
    "quotazione": 11.0,
    "fvm": 28.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 40.0,
-   "status": null,
+   "lineupSlot": "indisponibile",
+   "startingProbability": 0.0,
+   "status": "infortunato",
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -8742,7 +8742,7 @@
    "appearances": 11,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.22,
-   "playProbability": 0.831,
+   "playProbability": 0.875,
    "events": {
     "gf": 0.0874,
     "rf": 0.006,
@@ -8763,7 +8763,7 @@
     "q90": 7.88
    },
    "learnedVote": 6.29,
-   "learnedPlayProbability": 0.831,
+   "learnedPlayProbability": 0.875,
    "learnedEvents": {
     "gf": 0.0778,
     "rf": 0.0049,
@@ -8803,7 +8803,7 @@
    "quotazione": 2.0,
    "fvm": 3.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -8914,7 +8914,7 @@
    "appearances": 7,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.14,
-   "playProbability": 0.429,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0322,
     "rf": 0.0037,
@@ -8935,7 +8935,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.13,
-   "learnedPlayProbability": 0.429,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.0993,
     "rf": 0.0032,
@@ -8975,7 +8975,7 @@
    "quotazione": 7.0,
    "fvm": 34.0,
    "lineupSlot": "panchina",
-   "startingProbability": 49.0,
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -9428,7 +9428,7 @@
    "appearances": 11,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.16,
-   "playProbability": 0.831,
+   "playProbability": 0.875,
    "events": {
     "gf": 0.0653,
     "rf": 0.0068,
@@ -9449,7 +9449,7 @@
     "q90": 6.68
    },
    "learnedVote": 6.13,
-   "learnedPlayProbability": 0.831,
+   "learnedPlayProbability": 0.875,
    "learnedEvents": {
     "gf": 0.0903,
     "rf": 0.0048,
@@ -9489,7 +9489,7 @@
    "quotazione": 6.0,
    "fvm": 24.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -9595,7 +9595,7 @@
    "appearances": 12,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.41,
-   "playProbability": 0.831,
+   "playProbability": 0.875,
    "events": {
     "gf": 0.2769,
     "rf": 0.009,
@@ -9616,7 +9616,7 @@
     "q90": 9.97
    },
    "learnedVote": 6.85,
-   "learnedPlayProbability": 0.831,
+   "learnedPlayProbability": 0.875,
    "learnedEvents": {
     "gf": 0.2518,
     "rf": 0.1586,
@@ -9656,7 +9656,7 @@
    "quotazione": 8.0,
    "fvm": 27.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -9939,7 +9939,7 @@
    "appearances": 3,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.04,
-   "playProbability": 0.044,
+   "playProbability": 0.875,
    "events": {
     "gf": 0.1062,
     "rf": 0.0042,
@@ -9960,7 +9960,7 @@
     "q90": 6.31
    },
    "learnedVote": 5.92,
-   "learnedPlayProbability": 0.044,
+   "learnedPlayProbability": 0.875,
    "learnedEvents": {
     "gf": 0.1045,
     "rf": 0.0048,
@@ -9999,8 +9999,8 @@
    },
    "quotazione": 9.0,
    "fvm": 27.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 5.0,
+   "lineupSlot": "titolare",
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -10278,7 +10278,7 @@
    "appearances": 8,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.1,
-   "playProbability": 0.35,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.1752,
     "rf": 0.0087,
@@ -10299,7 +10299,7 @@
     "q90": 6.32
    },
    "learnedVote": 6.16,
-   "learnedPlayProbability": 0.35,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.1482,
     "rf": 0.0065,
@@ -10337,7 +10337,7 @@
    "quotazione": 4.0,
    "fvm": 12.0,
    "lineupSlot": "panchina",
-   "startingProbability": 40.0,
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -11047,7 +11047,7 @@
    "appearances": 2,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.06,
-   "playProbability": 0.044,
+   "playProbability": 0.875,
    "events": {
     "gf": 0.0287,
     "rf": 0.0037,
@@ -11068,7 +11068,7 @@
     "q90": 6.0
    },
    "learnedVote": 5.89,
-   "learnedPlayProbability": 0.044,
+   "learnedPlayProbability": 0.875,
    "learnedEvents": {
     "gf": 0.0725,
     "rf": 0.0037,
@@ -11107,8 +11107,8 @@
    },
    "quotazione": 2.0,
    "fvm": 3.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 5.0,
+   "lineupSlot": "titolare",
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -11644,7 +11644,7 @@
    "appearances": 7,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.19,
-   "playProbability": 0.831,
+   "playProbability": 0.875,
    "events": {
     "gf": 0.1472,
     "rf": 0.0067,
@@ -11665,7 +11665,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.25,
-   "learnedPlayProbability": 0.831,
+   "learnedPlayProbability": 0.875,
    "learnedEvents": {
     "gf": 0.1146,
     "rf": 0.0051,
@@ -11703,7 +11703,7 @@
    "quotazione": 5.0,
    "fvm": 13.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -12662,7 +12662,7 @@
    "appearances": 9,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.12,
-   "playProbability": 0.831,
+   "playProbability": 0.875,
    "events": {
     "gf": 0.0364,
     "rf": 0.0024,
@@ -12683,7 +12683,7 @@
     "q90": 6.57
    },
    "learnedVote": 6.2,
-   "learnedPlayProbability": 0.831,
+   "learnedPlayProbability": 0.875,
    "learnedEvents": {
     "gf": 0.1026,
     "rf": 0.0037,
@@ -12723,7 +12723,7 @@
    "quotazione": 4.0,
    "fvm": 8.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -13343,7 +13343,7 @@
    "appearances": 8,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.18,
-   "playProbability": 0.446,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0756,
     "rf": 0.0062,
@@ -13364,7 +13364,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.2,
-   "learnedPlayProbability": 0.446,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.1018,
     "rf": 0.004,
@@ -13403,8 +13403,8 @@
    },
    "quotazione": 5.0,
    "fvm": 18.0,
-   "lineupSlot": "titolare",
-   "startingProbability": 51.0,
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -13770,7 +13770,7 @@
    "appearances": 12,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.22,
-   "playProbability": 0.831,
+   "playProbability": 0.875,
    "events": {
     "gf": 0.2354,
     "rf": 0.0065,
@@ -13791,7 +13791,7 @@
     "q90": 9.89
    },
    "learnedVote": 6.42,
-   "learnedPlayProbability": 0.831,
+   "learnedPlayProbability": 0.875,
    "learnedEvents": {
     "gf": 0.2444,
     "rf": 0.0083,
@@ -13831,7 +13831,7 @@
    "quotazione": 10.0,
    "fvm": 75.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -13856,7 +13856,7 @@
    "appearances": 11,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.13,
-   "playProbability": 0.831,
+   "playProbability": 0.446,
    "events": {
     "gf": 0.0241,
     "rf": 0.0021,
@@ -13877,7 +13877,7 @@
     "q90": 6.59
    },
    "learnedVote": 6.07,
-   "learnedPlayProbability": 0.831,
+   "learnedPlayProbability": 0.446,
    "learnedEvents": {
     "gf": 0.0453,
     "rf": 0.0025,
@@ -13917,7 +13917,7 @@
    "quotazione": 7.0,
    "fvm": 19.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 51.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -14368,7 +14368,7 @@
    "appearances": 11,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.12,
-   "playProbability": 0.429,
+   "playProbability": 0.875,
    "events": {
     "gf": 0.0479,
     "rf": 0.0051,
@@ -14389,7 +14389,7 @@
     "q90": 6.41
    },
    "learnedVote": 6.07,
-   "learnedPlayProbability": 0.429,
+   "learnedPlayProbability": 0.875,
    "learnedEvents": {
     "gf": 0.0965,
     "rf": 0.0047,
@@ -14428,8 +14428,8 @@
    },
    "quotazione": 5.0,
    "fvm": 12.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 49.0,
+   "lineupSlot": "titolare",
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -15285,7 +15285,7 @@
    "appearances": 11,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.23,
-   "playProbability": 0.831,
+   "playProbability": 0.875,
    "events": {
     "gf": 0.2867,
     "rf": 0.0058,
@@ -15306,7 +15306,7 @@
     "q90": 10.02
    },
    "learnedVote": 6.36,
-   "learnedPlayProbability": 0.831,
+   "learnedPlayProbability": 0.875,
    "learnedEvents": {
     "gf": 0.2789,
     "rf": 0.0089,
@@ -15346,7 +15346,7 @@
    "quotazione": 9.0,
    "fvm": 22.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -15457,7 +15457,7 @@
    "appearances": 5,
    "gameweeksElapsed": 11,
    "estimatedVote": 6.12,
-   "playProbability": 0.446,
+   "playProbability": 0.429,
    "events": {
     "gf": 0.2088,
     "rf": 0.0067,
@@ -15478,7 +15478,7 @@
     "q90": 7.36
    },
    "learnedVote": 6.1,
-   "learnedPlayProbability": 0.446,
+   "learnedPlayProbability": 0.429,
    "learnedEvents": {
     "gf": 0.1206,
     "rf": 0.006,
@@ -15517,8 +15517,8 @@
    },
    "quotazione": 12.0,
    "fvm": 47.0,
-   "lineupSlot": "titolare",
-   "startingProbability": 51.0,
+   "lineupSlot": "panchina",
+   "startingProbability": 49.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -15796,7 +15796,7 @@
    "appearances": 12,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.12,
-   "playProbability": 0.831,
+   "playProbability": 0.875,
    "events": {
     "gf": 0.0201,
     "rf": 0.0023,
@@ -15817,7 +15817,7 @@
     "q90": 6.53
    },
    "learnedVote": 6.18,
-   "learnedPlayProbability": 0.831,
+   "learnedPlayProbability": 0.875,
    "learnedEvents": {
     "gf": 0.0559,
     "rf": 0.003,
@@ -15857,7 +15857,7 @@
    "quotazione": 5.0,
    "fvm": 15.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -17213,7 +17213,7 @@
    "appearances": 9,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.25,
-   "playProbability": 0.831,
+   "playProbability": 0.875,
    "events": {
     "gf": 0.1055,
     "rf": 0.007,
@@ -17234,7 +17234,7 @@
     "q90": 7.27
    },
    "learnedVote": 6.26,
-   "learnedPlayProbability": 0.831,
+   "learnedPlayProbability": 0.875,
    "learnedEvents": {
     "gf": 0.1298,
     "rf": 0.0053,
@@ -17274,7 +17274,7 @@
    "quotazione": 8.0,
    "fvm": 23.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -17299,7 +17299,7 @@
    "appearances": 10,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.18,
-   "playProbability": 0.525,
+   "playProbability": 0.875,
    "events": {
     "gf": 0.1357,
     "rf": 0.0082,
@@ -17320,7 +17320,7 @@
     "q90": 6.68
    },
    "learnedVote": 6.31,
-   "learnedPlayProbability": 0.525,
+   "learnedPlayProbability": 0.875,
    "learnedEvents": {
     "gf": 0.1374,
     "rf": 0.0064,
@@ -17360,7 +17360,7 @@
    "quotazione": 3.0,
    "fvm": 8.0,
    "lineupSlot": "titolare",
-   "startingProbability": 60.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -17984,7 +17984,7 @@
    "appearances": 12,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.19,
-   "playProbability": 0.525,
+   "playProbability": 0.831,
    "events": {
     "gf": 0.0513,
     "rf": 0.0042,
@@ -18005,7 +18005,7 @@
     "q90": 6.45
    },
    "learnedVote": 6.17,
-   "learnedPlayProbability": 0.525,
+   "learnedPlayProbability": 0.831,
    "learnedEvents": {
     "gf": 0.0672,
     "rf": 0.0253,
@@ -18045,7 +18045,7 @@
    "quotazione": 4.0,
    "fvm": 8.0,
    "lineupSlot": "titolare",
-   "startingProbability": 60.0,
+   "startingProbability": 95.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -18240,7 +18240,7 @@
    "appearances": 7,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.18,
-   "playProbability": 0.429,
+   "playProbability": 0.394,
    "events": {
     "gf": 0.2762,
     "rf": 0.0066,
@@ -18261,7 +18261,7 @@
     "q90": 8.14
    },
    "learnedVote": 6.26,
-   "learnedPlayProbability": 0.429,
+   "learnedPlayProbability": 0.394,
    "learnedEvents": {
     "gf": 0.1509,
     "rf": 0.0062,
@@ -18301,7 +18301,7 @@
    "quotazione": 4.0,
    "fvm": 9.0,
    "lineupSlot": "panchina",
-   "startingProbability": 49.0,
+   "startingProbability": 45.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -19094,7 +19094,7 @@
    "appearances": 1,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.16,
-   "playProbability": 0.044,
+   "playProbability": 0.875,
    "events": {
     "gf": 0.0123,
     "rf": 0.0016,
@@ -19115,7 +19115,7 @@
     "q90": 6.41
    },
    "learnedVote": 6.02,
-   "learnedPlayProbability": 0.044,
+   "learnedPlayProbability": 0.875,
    "learnedEvents": {
     "gf": 0.0475,
     "rf": 0.0023,
@@ -19154,8 +19154,8 @@
    },
    "quotazione": 6.0,
    "fvm": 16.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 5.0,
+   "lineupSlot": "titolare",
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -21550,7 +21550,7 @@
    "appearances": 12,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.25,
-   "playProbability": 0.831,
+   "playProbability": 0.875,
    "events": {
     "gf": 0.2226,
     "rf": 0.0097,
@@ -21571,7 +21571,7 @@
     "q90": 9.0
    },
    "learnedVote": 6.63,
-   "learnedPlayProbability": 0.831,
+   "learnedPlayProbability": 0.875,
    "learnedEvents": {
     "gf": 0.2119,
     "rf": 0.0075,
@@ -21611,7 +21611,7 @@
    "quotazione": 8.0,
    "fvm": 25.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -21808,7 +21808,7 @@
    "appearances": 3,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.14,
-   "playProbability": 0.394,
+   "playProbability": 0.446,
    "events": {
     "gf": 0.1889,
     "rf": 0.0059,
@@ -21829,7 +21829,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.2,
-   "learnedPlayProbability": 0.394,
+   "learnedPlayProbability": 0.446,
    "learnedEvents": {
     "gf": 0.1071,
     "rf": 0.0054,
@@ -21868,8 +21868,8 @@
    },
    "quotazione": 3.0,
    "fvm": 7.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 45.0,
+   "lineupSlot": "titolare",
+   "startingProbability": 51.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -22735,7 +22735,7 @@
    "appearances": 12,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.18,
-   "playProbability": 0.831,
+   "playProbability": 0.875,
    "events": {
     "gf": 0.0953,
     "rf": 0.0084,
@@ -22756,7 +22756,7 @@
     "q90": 6.52
    },
    "learnedVote": 6.25,
-   "learnedPlayProbability": 0.831,
+   "learnedPlayProbability": 0.875,
    "learnedEvents": {
     "gf": 0.1056,
     "rf": 0.0424,
@@ -22796,7 +22796,7 @@
    "quotazione": 13.0,
    "fvm": 73.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -22821,7 +22821,7 @@
    "appearances": 4,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.18,
-   "playProbability": 0.0,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0897,
     "rf": 0.0049,
@@ -22842,7 +22842,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.07,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.0973,
     "rf": 0.0046,
@@ -22881,8 +22881,8 @@
    },
    "quotazione": 9.0,
    "fvm": 25.0,
-   "lineupSlot": null,
-   "startingProbability": null,
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -22993,7 +22993,7 @@
    "appearances": 10,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.38,
-   "playProbability": 0.481,
+   "playProbability": 0.875,
    "events": {
     "gf": 0.2098,
     "rf": 0.0078,
@@ -23014,7 +23014,7 @@
     "q90": 7.64
    },
    "learnedVote": 6.61,
-   "learnedPlayProbability": 0.481,
+   "learnedPlayProbability": 0.875,
    "learnedEvents": {
     "gf": 0.1607,
     "rf": 0.176,
@@ -23054,7 +23054,7 @@
    "quotazione": 16.0,
    "fvm": 87.0,
    "lineupSlot": "titolare",
-   "startingProbability": 55.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -25294,7 +25294,7 @@
    "appearances": 0,
    "gameweeksElapsed": 12,
    "estimatedVote": 5.99,
-   "playProbability": 0.0,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0352,
     "rf": 0.0005,
@@ -25315,7 +25315,7 @@
     "q90": 6.0
    },
    "learnedVote": 5.85,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.045,
     "rf": 0.0027,
@@ -25354,9 +25354,9 @@
    },
    "quotazione": 2.0,
    "fvm": 5.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -25552,7 +25552,7 @@
    "appearances": 10,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.16,
-   "playProbability": 0.83,
+   "playProbability": 0.874,
    "events": {
     "gf": 0.1082,
     "rf": 0.001,
@@ -25573,7 +25573,7 @@
     "q90": 7.05
    },
    "learnedVote": 6.43,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.874,
    "learnedEvents": {
     "gf": 0.1275,
     "rf": 0.0036,
@@ -25611,7 +25611,7 @@
    "quotazione": 7.0,
    "fvm": 15.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -25722,7 +25722,7 @@
    "appearances": 9,
    "gameweeksElapsed": 12,
    "estimatedVote": 5.96,
-   "playProbability": 0.83,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0112,
     "rf": 0.0002,
@@ -25743,7 +25743,7 @@
     "q90": 6.47
    },
    "learnedVote": 5.88,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.0413,
     "rf": 0.0024,
@@ -25782,8 +25782,8 @@
    },
    "quotazione": 3.0,
    "fvm": 10.0,
-   "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -26059,7 +26059,7 @@
    "appearances": 11,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.05,
-   "playProbability": 0.83,
+   "playProbability": 0.874,
    "events": {
     "gf": 0.0755,
     "rf": 0.0009,
@@ -26080,7 +26080,7 @@
     "q90": 6.69
    },
    "learnedVote": 6.26,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.874,
    "learnedEvents": {
     "gf": 0.066,
     "rf": 0.004,
@@ -26120,7 +26120,7 @@
    "quotazione": 5.0,
    "fvm": 13.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -26403,7 +26403,7 @@
    "appearances": 3,
    "gameweeksElapsed": 12,
    "estimatedVote": 5.92,
-   "playProbability": 0.428,
+   "playProbability": 0.874,
    "events": {
     "gf": 0.0142,
     "rf": 0.0002,
@@ -26424,7 +26424,7 @@
     "q90": 6.21
    },
    "learnedVote": 5.85,
-   "learnedPlayProbability": 0.428,
+   "learnedPlayProbability": 0.874,
    "learnedEvents": {
     "gf": 0.0391,
     "rf": 0.0023,
@@ -26463,8 +26463,8 @@
    },
    "quotazione": 1.0,
    "fvm": 3.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 49.0,
+   "lineupSlot": "titolare",
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -26919,7 +26919,7 @@
    "appearances": 9,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.08,
-   "playProbability": 0.428,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0775,
     "rf": 0.0009,
@@ -26940,7 +26940,7 @@
     "q90": 6.44
    },
    "learnedVote": 6.18,
-   "learnedPlayProbability": 0.428,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.0671,
     "rf": 0.0041,
@@ -26980,7 +26980,7 @@
    "quotazione": 4.0,
    "fvm": 8.0,
    "lineupSlot": "panchina",
-   "startingProbability": 49.0,
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -27005,7 +27005,7 @@
    "appearances": 12,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.03,
-   "playProbability": 0.83,
+   "playProbability": 0.874,
    "events": {
     "gf": 0.033,
     "rf": 0.0005,
@@ -27026,7 +27026,7 @@
     "q90": 6.56
    },
    "learnedVote": 6.03,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.874,
    "learnedEvents": {
     "gf": 0.043,
     "rf": 0.0026,
@@ -27066,7 +27066,7 @@
    "quotazione": 7.0,
    "fvm": 14.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -27091,7 +27091,7 @@
    "appearances": 5,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.02,
-   "playProbability": 0.83,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0225,
     "rf": 0.0003,
@@ -27112,7 +27112,7 @@
     "q90": 6.6
    },
    "learnedVote": 5.88,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.0364,
     "rf": 0.0021,
@@ -27151,8 +27151,8 @@
    },
    "quotazione": 4.0,
    "fvm": 12.0,
-   "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -27172,7 +27172,7 @@
    "appearances": 11,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.04,
-   "playProbability": 0.83,
+   "playProbability": 0.874,
    "events": {
     "gf": 0.0373,
     "rf": 0.0004,
@@ -27193,7 +27193,7 @@
     "q90": 6.58
    },
    "learnedVote": 6.1,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.874,
    "learnedEvents": {
     "gf": 0.0522,
     "rf": 0.002,
@@ -27233,7 +27233,7 @@
    "quotazione": 8.0,
    "fvm": 13.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -27592,7 +27592,7 @@
    "appearances": 12,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.01,
-   "playProbability": 0.83,
+   "playProbability": 0.874,
    "events": {
     "gf": 0.0093,
     "rf": 0.0001,
@@ -27613,7 +27613,7 @@
     "q90": 6.53
    },
    "learnedVote": 6.06,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.874,
    "learnedEvents": {
     "gf": 0.0265,
     "rf": 0.0014,
@@ -27653,7 +27653,7 @@
    "quotazione": 8.0,
    "fvm": 21.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -28187,7 +28187,7 @@
    "appearances": 5,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.19,
-   "playProbability": 0.428,
+   "playProbability": 0.874,
    "events": {
     "gf": 0.0759,
     "rf": 0.0008,
@@ -28208,7 +28208,7 @@
     "q90": 6.55
    },
    "learnedVote": 6.22,
-   "learnedPlayProbability": 0.428,
+   "learnedPlayProbability": 0.874,
    "learnedEvents": {
     "gf": 0.0591,
     "rf": 0.0034,
@@ -28247,8 +28247,8 @@
    },
    "quotazione": 8.0,
    "fvm": 16.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 49.0,
+   "lineupSlot": "titolare",
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -28872,7 +28872,7 @@
    "appearances": 12,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.07,
-   "playProbability": 0.83,
+   "playProbability": 0.874,
    "events": {
     "gf": 0.0732,
     "rf": 0.0007,
@@ -28893,7 +28893,7 @@
     "q90": 6.81
    },
    "learnedVote": 6.12,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.874,
    "learnedEvents": {
     "gf": 0.0654,
     "rf": 0.0028,
@@ -28931,7 +28931,7 @@
    "quotazione": 4.0,
    "fvm": 10.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -28956,7 +28956,7 @@
    "appearances": 5,
    "gameweeksElapsed": 12,
    "estimatedVote": 5.96,
-   "playProbability": 0.446,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0348,
     "rf": 0.0005,
@@ -28977,7 +28977,7 @@
     "q90": 6.24
    },
    "learnedVote": 5.82,
-   "learnedPlayProbability": 0.446,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.0537,
     "rf": 0.0032,
@@ -29016,8 +29016,8 @@
    },
    "quotazione": 6.0,
    "fvm": 12.0,
-   "lineupSlot": "titolare",
-   "startingProbability": 51.0,
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -33527,7 +33527,7 @@
    "appearances": 2,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.15,
-   "playProbability": 0.044,
+   "playProbability": 0.428,
    "events": {
     "gf": 0.0173,
     "rf": 0.0002,
@@ -33548,7 +33548,7 @@
     "q90": 6.0
    },
    "learnedVote": 5.94,
-   "learnedPlayProbability": 0.044,
+   "learnedPlayProbability": 0.428,
    "learnedEvents": {
     "gf": 0.0337,
     "rf": 0.0019,
@@ -33588,7 +33588,7 @@
    "quotazione": 4.0,
    "fvm": 10.0,
    "lineupSlot": "panchina",
-   "startingProbability": 5.0,
+   "startingProbability": 49.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -33697,7 +33697,7 @@
    "appearances": 11,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.03,
-   "playProbability": 0.446,
+   "playProbability": 0.874,
    "events": {
     "gf": 0.0882,
     "rf": 0.001,
@@ -33718,7 +33718,7 @@
     "q90": 6.39
    },
    "learnedVote": 6.22,
-   "learnedPlayProbability": 0.446,
+   "learnedPlayProbability": 0.874,
    "learnedEvents": {
     "gf": 0.0771,
     "rf": 0.0047,
@@ -33758,7 +33758,7 @@
    "quotazione": 6.0,
    "fvm": 13.0,
    "lineupSlot": "titolare",
-   "startingProbability": 51.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -34026,7 +34026,7 @@
    "appearances": 3,
    "gameweeksElapsed": 12,
    "estimatedVote": 5.94,
-   "playProbability": 0.446,
+   "playProbability": 0.874,
    "events": {
     "gf": 0.0133,
     "rf": 0.0002,
@@ -34047,7 +34047,7 @@
     "q90": 6.27
    },
    "learnedVote": 5.87,
-   "learnedPlayProbability": 0.446,
+   "learnedPlayProbability": 0.874,
    "learnedEvents": {
     "gf": 0.0327,
     "rf": 0.0019,
@@ -34087,7 +34087,7 @@
    "quotazione": 2.0,
    "fvm": 8.0,
    "lineupSlot": "titolare",
-   "startingProbability": 51.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -34708,7 +34708,7 @@
    "appearances": 11,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.13,
-   "playProbability": 0.83,
+   "playProbability": 0.874,
    "events": {
     "gf": 0.0962,
     "rf": 0.0011,
@@ -34729,7 +34729,7 @@
     "q90": 6.86
    },
    "learnedVote": 6.28,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.874,
    "learnedEvents": {
     "gf": 0.0841,
     "rf": 0.0051,
@@ -34769,7 +34769,7 @@
    "quotazione": 6.0,
    "fvm": 10.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -35040,7 +35040,7 @@
    "appearances": 5,
    "gameweeksElapsed": 10,
    "estimatedVote": 5.92,
-   "playProbability": 0.044,
+   "playProbability": 0.874,
    "events": {
     "gf": 0.028,
     "rf": 0.0004,
@@ -35061,7 +35061,7 @@
     "q90": 6.0
    },
    "learnedVote": 5.92,
-   "learnedPlayProbability": 0.044,
+   "learnedPlayProbability": 0.874,
    "learnedEvents": {
     "gf": 0.0351,
     "rf": 0.0021,
@@ -35098,8 +35098,8 @@
    },
    "quotazione": 5.0,
    "fvm": 12.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 5.0,
+   "lineupSlot": "titolare",
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -35296,7 +35296,7 @@
    "appearances": 8,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.02,
-   "playProbability": 0.83,
+   "playProbability": 0.874,
    "events": {
     "gf": 0.0759,
     "rf": 0.0009,
@@ -35317,7 +35317,7 @@
     "q90": 7.52
    },
    "learnedVote": 6.01,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.874,
    "learnedEvents": {
     "gf": 0.0599,
     "rf": 0.0034,
@@ -35357,7 +35357,7 @@
    "quotazione": 6.0,
    "fvm": 14.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -35635,7 +35635,7 @@
    "appearances": 10,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.04,
-   "playProbability": 0.83,
+   "playProbability": 0.874,
    "events": {
     "gf": 0.0665,
     "rf": 0.0006,
@@ -35656,7 +35656,7 @@
     "q90": 6.71
    },
    "learnedVote": 6.09,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.874,
    "learnedEvents": {
     "gf": 0.0616,
     "rf": 0.0024,
@@ -35696,7 +35696,7 @@
    "quotazione": 4.0,
    "fvm": 13.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -38086,7 +38086,7 @@
    "appearances": 12,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.0,
-   "playProbability": 0.83,
+   "playProbability": 0.874,
    "events": {
     "gf": 0.0147,
     "rf": 0.0002,
@@ -38107,7 +38107,7 @@
     "q90": 6.53
    },
    "learnedVote": 5.99,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.874,
    "learnedEvents": {
     "gf": 0.0357,
     "rf": 0.0021,
@@ -38145,7 +38145,7 @@
    "quotazione": 3.0,
    "fvm": 14.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -38320,7 +38320,7 @@
    "appearances": 12,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.03,
-   "playProbability": 0.83,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0105,
     "rf": 0.0002,
@@ -38341,7 +38341,7 @@
     "q90": 6.54
    },
    "learnedVote": 6.11,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.0417,
     "rf": 0.0024,
@@ -38380,8 +38380,8 @@
    },
    "quotazione": 8.0,
    "fvm": 22.0,
-   "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -40247,7 +40247,7 @@
    "appearances": 4,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.31,
-   "playProbability": 0.913,
+   "playProbability": 0.961,
    "events": {
     "gf": 0.0,
     "rf": 0.0,
@@ -40268,7 +40268,7 @@
     "q90": 7.8
    },
    "learnedVote": 6.28,
-   "learnedPlayProbability": 0.913,
+   "learnedPlayProbability": 0.961,
    "learnedEvents": {
     "gf": 0.0111,
     "rf": 0.0014,
@@ -40306,7 +40306,7 @@
    "quotazione": 6.0,
    "fvm": 7.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -41393,7 +41393,7 @@
    "appearances": 12,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.34,
-   "playProbability": 0.913,
+   "playProbability": 0.961,
    "events": {
     "gf": 0.0,
     "rf": 0.0,
@@ -41414,7 +41414,7 @@
     "q90": 7.88
    },
    "learnedVote": 6.45,
-   "learnedPlayProbability": 0.913,
+   "learnedPlayProbability": 0.961,
    "learnedEvents": {
     "gf": 0.019,
     "rf": 0.0024,
@@ -41454,7 +41454,7 @@
    "quotazione": 10.0,
    "fvm": 36.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -42388,7 +42388,7 @@
    "appearances": 12,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.29,
-   "playProbability": 0.913,
+   "playProbability": 0.961,
    "events": {
     "gf": 0.0,
     "rf": 0.0,
@@ -42409,7 +42409,7 @@
     "q90": 7.83
    },
    "learnedVote": 6.46,
-   "learnedPlayProbability": 0.913,
+   "learnedPlayProbability": 0.961,
    "learnedEvents": {
     "gf": 0.0279,
     "rf": 0.0035,
@@ -42449,7 +42449,7 @@
    "quotazione": 5.0,
    "fvm": 12.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -42551,7 +42551,7 @@
    "appearances": 10,
    "gameweeksElapsed": 10,
    "estimatedVote": 6.29,
-   "playProbability": 0.913,
+   "playProbability": 0.961,
    "events": {
     "gf": 0.0,
     "rf": 0.0,
@@ -42572,7 +42572,7 @@
     "q90": 7.75
    },
    "learnedVote": 6.24,
-   "learnedPlayProbability": 0.913,
+   "learnedPlayProbability": 0.961,
    "learnedEvents": {
     "gf": 0.0165,
     "rf": 0.0021,
@@ -42610,7 +42610,7 @@
    "quotazione": 9.0,
    "fvm": 26.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 100.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -49017,158 +49017,26 @@
   {
    "name": "Frosinone",
    "formation": "4-2-3-1",
-   "isOfficial": false,
-   "ballottaggi": [
-    {
-     "opzioni": [
-      {
-       "player_id": "4952",
-       "giocatore": "Monterisi",
-       "titolarita_pct": 51,
-       "ruolo": "D"
-      },
-      {
-       "player_id": "5757",
-       "giocatore": "Cittadini",
-       "titolarita_pct": 49,
-       "ruolo": "D"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "6917",
-       "giocatore": "Masini",
-       "titolarita_pct": 60,
-       "ruolo": "C"
-      },
-      {
-       "player_id": "7473",
-       "giocatore": "Cichella",
-       "titolarita_pct": 40,
-       "ruolo": "C"
-      }
-     ]
-    }
-   ]
+   "isOfficial": true,
+   "ballottaggi": []
   },
   {
    "name": "Parma",
    "formation": "3-5-2",
-   "isOfficial": false,
-   "ballottaggi": [
-    {
-     "opzioni": [
-      {
-       "player_id": "7202",
-       "giocatore": "Ndiaye",
-       "titolarita_pct": 51,
-       "ruolo": "D"
-      },
-      {
-       "player_id": "6149",
-       "giocatore": "Carboni F.",
-       "titolarita_pct": 49,
-       "ruolo": "D"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "6229",
-       "giocatore": "Tourè E.",
-       "titolarita_pct": 51,
-       "ruolo": "A"
-      },
-      {
-       "player_id": "7561",
-       "giocatore": "Lontani",
-       "titolarita_pct": 49,
-       "ruolo": "A"
-      }
-     ]
-    }
-   ]
+   "isOfficial": true,
+   "ballottaggi": []
   },
   {
    "name": "Torino",
-   "formation": "3-5-2",
-   "isOfficial": false,
-   "ballottaggi": [
-    {
-     "opzioni": [
-      {
-       "player_id": "7069",
-       "giocatore": "Fortini",
-       "titolarita_pct": 51,
-       "ruolo": "D"
-      },
-      {
-       "player_id": "7183",
-       "giocatore": "Aboukhlal",
-       "titolarita_pct": 49,
-       "ruolo": "C"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "7535",
-       "giocatore": "Fitz-Jim",
-       "titolarita_pct": 51,
-       "ruolo": "C"
-      },
-      {
-       "player_id": "6170",
-       "giocatore": "Gineitis",
-       "titolarita_pct": 49,
-       "ruolo": "C"
-      }
-     ]
-    }
-   ]
+   "formation": "4-2-3-1",
+   "isOfficial": true,
+   "ballottaggi": []
   },
   {
    "name": "Lazio",
    "formation": "4-3-3",
-   "isOfficial": false,
-   "ballottaggi": [
-    {
-     "opzioni": [
-      {
-       "player_id": "6556",
-       "giocatore": "Noslin",
-       "titolarita_pct": 55,
-       "ruolo": "A"
-      },
-      {
-       "player_id": "2038",
-       "giocatore": "Pinamonti",
-       "titolarita_pct": 45,
-       "ruolo": "A"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "632",
-       "giocatore": "Zaccagni",
-       "titolarita_pct": 55,
-       "ruolo": "C"
-      },
-      {
-       "player_id": "2038",
-       "giocatore": "Pinamonti",
-       "titolarita_pct": 45,
-       "ruolo": "A"
-      }
-     ]
-    }
-   ]
+   "isOfficial": true,
+   "ballottaggi": []
   },
   {
    "name": "Inter",
@@ -49226,15 +49094,15 @@
     {
      "opzioni": [
       {
-       "player_id": "7070",
-       "giocatore": "Sucic P.",
-       "titolarita_pct": 55,
+       "player_id": "6503",
+       "giocatore": "Stankovic A.",
+       "titolarita_pct": 51,
        "ruolo": "C"
       },
       {
-       "player_id": "6503",
-       "giocatore": "Stankovic A.",
-       "titolarita_pct": 45,
+       "player_id": "5172",
+       "giocatore": "Jones C.",
+       "titolarita_pct": 49,
        "ruolo": "C"
       }
      ]
@@ -49242,15 +49110,15 @@
     {
      "opzioni": [
       {
-       "player_id": "5172",
-       "giocatore": "Jones C.",
-       "titolarita_pct": 51,
+       "player_id": "7070",
+       "giocatore": "Sucic P.",
+       "titolarita_pct": 55,
        "ruolo": "C"
       },
       {
        "player_id": "2529",
        "giocatore": "Mkhitaryan",
-       "titolarita_pct": 49,
+       "titolarita_pct": 45,
        "ruolo": "C"
       }
      ]
@@ -49277,24 +49145,7 @@
    "name": "Genoa",
    "formation": "3-4-2-1",
    "isOfficial": false,
-   "ballottaggi": [
-    {
-     "opzioni": [
-      {
-       "player_id": "4970",
-       "giocatore": "Messias",
-       "titolarita_pct": 60,
-       "ruolo": "C"
-      },
-      {
-       "player_id": "5823",
-       "giocatore": "Baldanzi",
-       "titolarita_pct": 40,
-       "ruolo": "C"
-      }
-     ]
-    }
-   ]
+   "ballottaggi": []
   },
   {
    "name": "Udinese",
@@ -49943,13 +49794,130 @@
  ],
  "news": [
   {
-   "title": "Romano - Varela, dalla posizione dell'Inter tra gennaio e giugno a Juve e Napoli: il prezzo fissato dal Monza",
-   "summary": "Fabrizio Romano ha fatto il punto sul futuro di Gustavo Varela: le strategie delle big di Serie A e le richieste economiche del Monza.",
-   "author": "Francesco Mangiagli",
+   "title": "I voti di Frosinone-Parma la fanta: Bobceck da urlo! La scelta su Masini, Ghedjemis, Zerbin, Touré e c'è un 4.5",
+   "summary": "Tutti i voti per la giornata al fantacalcio, queste sono le scelte della redazione di Leghe Fantacalcio: di seguito tutte le decisioni delle partite disputate.",
+   "author": "Michael Di Chiaro",
    "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/monza/fabrizio-romano-varela-dalla-posizione-inter-tra-gennaio-giugno-juve-napoli-prezzo-fissato-dal-monza-mercato-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/11/Varela-a141cb5f2101-e1794912623993.jpg",
-   "date": "2026-11-28T08:00:51+00:00"
+   "url": "https://www.sosfanta.com/voti-fantacalcio/voti-frosinone-parma-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2307249077-0385c939a483-e1795880970111.jpg",
+   "date": "2026-11-28T16:30:23+00:00"
+  },
+  {
+   "title": "Vanoli: \"Il ritiro non è stato punitivo! Rispondo sulla difesa a tre, sul mio futuro e su che cosa non funziona\"",
+   "summary": "Paolo Vanoli, tecnico della Fiorentina, è intervenuto oggi in conferenza stampa alla vigilia della sfida di campionato con l'Udinese. Ecco le sue parole.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/fiorentina/vanoli-il-ritiro-non-e-stato-punitivo-rispondo-sulla-difesa-a-tre-sul-mio-futuro-e-su-che-cosa-non-funziona/",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2306545674-231e49218ebe-e1795858909648.jpg",
+   "date": "2026-11-28T16:00:16+00:00"
+  },
+  {
+   "title": "Torino-Lazio, le formazioni ufficiali: da Zaccagni e Noslin a Fortini, Fitz-Jim, Leite e Pinamonti, tutte le scelte",
+   "summary": "Il sabato di Serie A continua: tocca alla capolista Lazio di Rino Gattuso sul campo del Torino di Ignazio Abate. Ecco le scelte ufficiali dei due allenatori.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/lazio/torino-lazio-le-formazioni-ufficiali-da-zaccagni-e-noslin-a-fortini-fitz-jim-leite-e-pinamonti-tutte-le-scelte/",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2306819091-d06da75d9665-e1795857874517.jpg",
+   "date": "2026-11-28T15:55:16+00:00"
+  },
+  {
+   "title": "Tutti gli assist al fantacalcio della 13a giornata LIVE: +1 per Masini e Zerbin",
+   "summary": "Questi sono tutti gli assist della giornata al fantacalcio in aggiornamento in tempo reale. Ecco le scelte della redazione Leghe Fantacalcio sui +1.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/tutti-assist-fantacalcio-13a-giornata-live/",
+   "image": "https://static.sosfanta.com/202605/bdd03ad4d02cd307af817c8fb6a604cd-e1779097198620.jpg",
+   "date": "2026-11-28T15:20:30+00:00"
+  },
+  {
+   "title": "Fabregas: \"Dottori dicano quanto starà fuori Kean! Butez, Sanchez, Paz e la scelta su Diao e Caqueret per domani\"",
+   "summary": "Big match per il Como, che domani sera ospita al Sinigaglia la Juventus: ecco le parole di Cesc Fabregas, intervenuto oggi in conferenza stampa.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/como/fabregas-dottori-dicano-quanto-stara-fuori-kean-butez-sanchez-paz-scelta-diao-caqueret/",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2306718820-3d1152321ea4-e1795858783167.jpg",
+   "date": "2026-11-28T15:15:57+00:00"
+  },
+  {
+   "title": "Inter alle prese con lo stop di Bastoni: le sue condizioni e la data del possibile ritorno in campo",
+   "summary": "Le ultime novità sul recente infortunio di Bastoni: come sta e quando potrebbe tornare in campo.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/inter-bastoni-infortunuo-condizioni-data-possibile-ritorno-in-campo/",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2306866158-7bd3ea8463c7-e1795783152807.jpeg",
+   "date": "2026-11-28T15:00:29+00:00"
+  },
+  {
+   "title": "Frosinone-Parma, le formazioni ufficiali: la scelta su Bernabè, Lontani, Touré, Masini, Raimondo e Valeri",
+   "summary": "La sfida tra il Frosinone di Max Alvini e il Parma di Alberto Gilardino apre questo sabato di Serie A: ecco le formazioni ufficiali del match.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/parma/frosinone-parma-formazioni-ufficiali-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/11/PHOTO-2026-11-28-10-21-23-4adbc00e1860.jpg",
+   "date": "2026-11-28T14:15:01+00:00"
+  },
+  {
+   "title": "Lazio, il punto sugli infortunati: da Taylor a Tavares, Sutalo e Marusic, le novità e quando possono tornare",
+   "summary": "Da Taylor e Tavares a Sutalo e Marusic: le novità sugli infortunati in casa Lazio: previsti nuovi controlli nelle prossime ore.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news-formazioni/lazio-il-punto-sugli-infortunati-da-taylor-a-tavares-sutalo-e-marusic-le-novita-e-quando-possono-tornare/",
+   "image": "https://static.sosfanta.com/2026/10/GettyImages-2294026117-04233044c7e4-e1792851344899.jpeg",
+   "date": "2026-11-28T14:00:43+00:00"
+  },
+  {
+   "title": "Romano - Nico Paz, cosa succederà a fine stagione! Quanto può chiedere il Como e la recompra del Real...",
+   "summary": "Cosa succederà con Nico Paz? La stella argentina del Como continua ad essere al centro delle voci di mercato e Fabrizio Romano ha voluto fare chiarezza.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/como/romano-nico-paz-cosa-succedera-fine-stagione-como-real/",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2306844709-e1298b51a897-e1795855402401.jpg",
+   "date": "2026-11-28T13:45:30+00:00"
+  },
+  {
+   "title": "Napoli, niente Sassuolo per De Bruyne: le sue condizioni e quando può tornare",
+   "summary": "Il centrocampista belga salterà la trasferta sul campo del Sassuolo: tutti gli aggiornamenti sulle sue condizioni.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/napoli/napoli-de-bruyne-infortunio-condizioni-quando-torna/",
+   "image": "https://static.sosfanta.com/2026/11/De-Bruyne-0ad3ecc85d9c-e1795510448474.jpeg",
+   "date": "2026-11-28T13:00:05+00:00"
+  },
+  {
+   "title": "D'Aversa: \"Adzic sfortunato! Come stanno Berardi, Bakola, Volpato e rispondo su Doig e Obrador\"",
+   "summary": "Impegno contro il Napoli domani per il Sassuolo di Roberto D'Aversa: ecco le dichiarazioni del tecnico alla vigilia in conferenza stampa.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/daversa-adzic-sfortunato-come-stanno-berardi-bakola-volpato-e-rispondo-su-doig-e-obrador/",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2306347596-8d72869c8211-e1795858682646.jpg",
+   "date": "2026-11-28T12:30:24+00:00"
+  },
+  {
+   "title": "NEWS - La scelta su Baldanzi! Zaccagni, Thuram, Bastoni, KDB, Taylor, Ramos, Pavlovic, Modric, Nico, Ostigard...",
+   "summary": "Oggi entra nel vivo la 13a giornata di Serie A: si parte alle 15 con Frosinone-Parma. Ecco le ultimissime sulle probabili formazioni e non solo.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/probabili-formazioni/news-decisione-baldanzi-zaccagni-thuram-bastoni-kdb-taylor-ramos-pavlovic-modric-nico-adzic/",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2306361932-7960b81b9c9e-e1795854911867.jpg",
+   "date": "2026-11-28T12:15:42+00:00"
+  },
+  {
+   "title": "Da Provedel, Sucic, Jones, Lautaro e Pio a Baldanzi e El Shaarawy: le probabili formazioni di Inter-Genoa",
+   "summary": "L'Inter, dopo la vittoria in Champions contro lo Stoccarda, riceve il Genoa a San Siro in occasione della tredicesima giornata di campionato. Di seguito ecco...",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/da-provedel-sucic-jones-lautaro-e-pio-a-baldanzi-e-el-shaarawy-le-probabili-formazioni-di-inter-genoa/",
+   "image": "https://static.sosfanta.com/2026/11/Provedel-ea78675894db-e1795775989281.jpg",
+   "date": "2026-11-28T12:00:33+00:00"
+  },
+  {
+   "title": "Torino-Lazio, le probabili formazioni: le ultime su Fortini, Fitz-Jim, Zaccagni, Noslin, Isaksen e Dele-Bashiru",
+   "summary": "La capolista Lazio fa visita al Torino in occasione della tredicesima giornata. Di seguito ecco le ultime sulle probabili scelte di formazione di Ignazio Aba...",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/torino-lazio-probabili-formazioni-chi-gioca-fortini-fitz-jim-zaccagni-noslin-isaksen-dele-bashiru/",
+   "image": "https://static.sosfanta.com/2026/11/noslin-a2904421b8b5.jpg",
+   "date": "2026-11-28T11:00:32+00:00"
   },
   {
    "title": "Mancini: \"Arabia grossa cazzata: l'ho capito subito, ecco la verità! Zaniolo? Dovrebbe essere una star ma...\"",
@@ -49958,7 +49926,34 @@
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/nazionale/mancini-arabia-grossa-cazzata-verita-zaniolo/",
    "image": "https://static.sosfanta.com/2026/11/GettyImages-2305743139-49cf33154afa.jpg",
-   "date": "2026-11-28T07:35:04+00:00"
+   "date": "2026-11-28T10:45:04+00:00"
+  },
+  {
+   "title": "Frosinone-Parma, le ultime sulle probabili formazioni: cosa filtra su Raimondo, Bobcek, Touré, Lontani e Bernabé",
+   "summary": "La 13a giornata di Serie A prosegue con la sfida tra Frosinone e Parma: le ultime sulle probabili formazioni.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/frosinone-parma-probabili-formazioni-chi-gioca-raimondo-bobcek-toure-lontani-bernabe/",
+   "image": "https://static.sosfanta.com/2026/11/Raimondo-ec84c2946c82-e1794303852586.jpg",
+   "date": "2026-11-28T10:00:13+00:00"
+  },
+  {
+   "title": "Moretto - Milan, cosa risulta sul possibile ritorno di Gimenez! E se Van Dijk non rinnova col Liverpool...",
+   "summary": "Il Milan programma il futuro sul mercato: negli scorsi giorni si è parlato di un possibile ritorno di Santiago Gimenez in rossonero e di Van Dijk: cosa risulta.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/milan/moretto-milan-cosa-risulta-sul-possibile-ritorno-di-gimenez-e-se-van-dijk-non-rinnova-col-liverpool/",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2306361718-b313bd334941-e1795819573659.jpg",
+   "date": "2026-11-28T09:00:27+00:00"
+  },
+  {
+   "title": "Palladino: \"Mi aspetto tanto da Piccoli! I pochi gol degli attaccanti? Non riesco a spiegarmelo nemmeno io\"",
+   "summary": "Raffaele Palladino ha commentato la prestazione del Bologna dopo la sfida contro il Venezia, soffermandosi anche sulle risposte dei singoli.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/bologna/palladino-mi-aspetto-tanto-da-piccoli-pochi-gol-degli-attaccanti-non-riesco-nemmeno-spiegarmelo-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2307164348-db79b6f55adf-e1795811906671.jpg",
+   "date": "2026-11-28T08:00:53+00:00"
   },
   {
    "title": "Hainaut: \"Grazie a chi mi ha preso al fantacalcio! Io non lo faccio ma dovessi giocarci prenderei sicuramente...\"",
@@ -49970,13 +49965,13 @@
    "date": "2026-11-28T07:30:30+00:00"
   },
   {
-   "title": "Palladino: \"Mi aspetto tanto da Piccoli! I pochi gol degli attaccanti? Non riesco a spiegarmelo nemmeno io\"",
-   "summary": "Raffaele Palladino ha commentato la prestazione del Bologna dopo la sfida contro il Venezia, soffermandosi anche sulle risposte dei singoli.",
+   "title": "Romano - Varela, dalla posizione dell'Inter tra gennaio e giugno a Juve e Napoli: il prezzo fissato dal Monza",
+   "summary": "Fabrizio Romano ha fatto il punto sul futuro di Gustavo Varela: le strategie delle big di Serie A e le richieste economiche del Monza.",
    "author": "Francesco Mangiagli",
    "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/bologna/palladino-mi-aspetto-tanto-da-piccoli-pochi-gol-degli-attaccanti-non-riesco-nemmeno-spiegarmelo-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2307164348-db79b6f55adf-e1795811906671.jpg",
-   "date": "2026-11-28T07:00:53+00:00"
+   "url": "https://www.sosfanta.com/squadra/monza/fabrizio-romano-varela-dalla-posizione-inter-tra-gennaio-giugno-juve-napoli-prezzo-fissato-dal-monza-mercato-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/11/Varela-a141cb5f2101-e1794912623993.jpg",
+   "date": "2026-11-28T07:00:51+00:00"
   },
   {
    "title": "I voti di Venezia-Bologna al fanta: Stankovic più di Skorupski! Piccoli e Cambiaghi meno di Orsolini, male Yeboah",
@@ -50157,150 +50152,6 @@
    "url": "https://www.sosfanta.com/news/abate-belghali-salta-la-lazio-come-stanno-fortini-zapata-pellegri-e-rispondo-su-rodriguez-e-comert/",
    "image": "https://static.sosfanta.com/2026/11/abate-cda126c6a618.jpg",
    "date": "2026-11-27T15:30:23+00:00"
-  },
-  {
-   "title": "Fantacalcio Mantra: i nostri consigli per la 13a giornata di Serie A, fascia per fascia",
-   "summary": "Ecco la rubrica più attesa della stagione al Mantra: ogni settimana vi aiutiamo a sciogliere ballottaggi, dubbi e scelte difficili, siamo qui per voi.",
-   "author": "Michael Di Chiaro",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/fantacalcio-mantra-13-giornata-consigli/",
-   "image": "https://static.sosfanta.com/202510/74b6ad888e8515648d13e741528e7aa8-scaled-e1760610818536.jpg",
-   "date": "2026-11-27T15:15:03+00:00"
-  },
-  {
-   "title": "La preview della tredicesima giornata al fantacalcio: partita per partita, chi mettere e chi no",
-   "summary": "Partita per partita, ecco chi schierare alla tredicesima giornata al fantacalcio 2026-2027 con la nostra preview con tutti i giocatori.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/preview-13a-giornata-seriea-campionato-fantacalcio-tutti-consigli-chi-schierare/",
-   "image": "https://static.sosfanta.com/2026/11/Dybala-b2c6455cb5db-e1795694779834.jpg",
-   "date": "2026-11-27T15:10:51+00:00"
-  },
-  {
-   "title": "Lecce-Atalanta, le probabili formazioni: da Rowe a Zalewski, Elmas e il ballottaggio fra Geubbels e Stulic",
-   "summary": "Segnali importanti in casa Atalanta per Sarri tra la rimonta con l'Inter e quella in Conference di ieri. In difesa Kristensen recupera e si gioca il posto co...",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/lecce-atalanta-rowe-zalewski-elmas-geubbels-e-stulic-fantacalcio/",
-   "image": "https://static.sosfanta.com/202508/246dbf60eb70b77e97240d53662b45b8-e1756551714112.jpeg",
-   "date": "2026-11-27T15:00:23+00:00"
-  },
-  {
-   "title": "Chi schierare in attacco alla tredicesima giornata al fantacalcio: la divisione fascia per fascia",
-   "summary": "Nuova giornata di Serie A e fantacalcio, non possono mancare le indicazioni per gli attaccanti: ecco le nostre fasce e chi schierare, ma anche chi evitare.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/chi-schierare-fantacalcio-attaccanti-tredicesima-giornata-seriea-consigli/",
-   "image": "https://static.sosfanta.com/2026/11/Krstovic-2842a6f9fe47-e1795702419686.jpg",
-   "date": "2026-11-27T14:45:25+00:00"
-  },
-  {
-   "title": "Como-Juve, le probabili formazioni: da Conceicao a Butez, Zhegrova, Lucumi, Liberali e Cambiaso, le ultime",
-   "summary": "Ha trovato la quadra Spalletti in casa Juve, pronto il 4-3-3 anche contro il Como. Celik, Bremer, Lucumi (più di Kelly) e uno tra Cabal e Cambiaso in difesa.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/como-juve-probabili-formazioni-conceicao-butez-zhegrova-kaiki-lucumi/",
-   "image": "https://static.sosfanta.com/2026/10/Conceicao-626e66e726f0-e1792343814333.jpeg",
-   "date": "2026-11-27T14:30:54+00:00"
-  },
-  {
-   "title": "BREAKING - Napoli, si ferma De Bruyne verso il Sassuolo: il motivo dello stop e cosa filtra",
-   "summary": "Problema fisico per Kevin De Bruyne: affaticamento muscolare per il centrocampista ex Manchester City che si è allenato a parte",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/napoli-de-bruyne-infortunio-sassuolo/",
-   "image": "https://static.sosfanta.com/2026/11/De-Bruyne-0ad3ecc85d9c-e1795510448474.jpeg",
-   "date": "2026-11-27T14:15:50+00:00"
-  },
-  {
-   "title": "Juric: \"Rispondo sulla gerarchia in porta tra Thiam e Tornqvist! Akinsanmiro, Cutrone, Colpani e Ziolkowski...\"",
-   "summary": "Ivan Juric è intervenuto in conferenza stampa per presentare la sfida che vedrà il suo Monza fare visita alla Roma di Gian Piero Gasperini. Di seguito ecco l...",
-   "author": "Michael Di Chiaro",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/monza/juric-monza-conferenza-roma/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2302848405-f16c58e0ba87-e1795210579170.jpg",
-   "date": "2026-11-27T14:00:16+00:00"
-  },
-  {
-   "title": "UFFICIALE - Infortunio Bastoni, c’è l’esito degli esami dell'Inter: ecco i tempi di recupero",
-   "summary": "Arrivano importanti novità sulle condizioni di Alessandro Bastoni, uscito per infortunio nell'ultima sfida di Champions League, contro lo Stoccarda.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/infortunio-bastoni-tempi-di-recupero-fantacalcio-inter/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2306866158-7bd3ea8463c7-e1795783152807.jpeg",
-   "date": "2026-11-27T13:45:10+00:00"
-  },
-  {
-   "title": "Zanetti: \"Ecco come sta Alaba! Davis, Palma, Zaniolo, Okoye, Vojvoda e il ruolo di Abankwah...\"",
-   "summary": "Paolo Zanetti ha parlato in conferenza stampa in vista di Udinese-Fiorentina: ecco le parole del tecnico dei friulani anche sugli infortunati",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/zanetti-udinese-fiorentina-conferenza-pre/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2305858613-5abcb34adc13-e1795366985559.jpg",
-   "date": "2026-11-27T13:30:45+00:00"
-  },
-  {
-   "title": "ULTIM’ORA - Juve, Kalulu torna in gruppo verso il Como! Le ultime sul rientro di Nico Gonzalez",
-   "summary": "In vista di Como-Juventus Spalletti recupera Kalulu che si è allenato con il gruppo. Ecco gli aggiornamenti anche su Nico Gonzalez.",
-   "author": "Andrea Ajello",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/juventus-kalulu-in-gruppo-verso-il-como-ultime-nico-gonzalez/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2303466459-aaafef8d9b55-e1794179804690.jpeg",
-   "date": "2026-11-27T13:15:47+00:00"
-  },
-  {
-   "title": "Roma-Monza, le probabili formazioni: da Mora a Robinson, Soulé, Wesley, Mota, Mancini ed Hermoso",
-   "summary": "A centrocampo riecco Cristante accanto a Koné e anche davanti sono pronti i rientri di Dybala e Malen dal 1' rispetto alla Champions.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/monza-roma-probabili-formazioni-soule-mora-wesley-molina/",
-   "image": "https://static.sosfanta.com/2026/11/Soule-7380d55b15ba-e1795648782625.jpg",
-   "date": "2026-11-27T13:00:48+00:00"
-  },
-  {
-   "title": "FLASH - Inter, buone notizie per Chivu: Zielinski torna in gruppo! Gestitelo così al fantacalcio con il Genoa",
-   "summary": "Alla vigilia di Inter-Genoa arrivano aggiornamenti sulle condizioni di Zielinski, assente nelle ultime due gare. Ecco cosa filtra sul suo impiego.",
-   "author": "Andrea Ajello",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/inter-zielinski-in-gruppo-gestione-genoa-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/08/GettyImages-2291571876-dab48f390493-e1788108960996.jpeg",
-   "date": "2026-11-27T12:45:39+00:00"
-  },
-  {
-   "title": "De Rossi: “Ho preso questa decisione su Ostigard per l'Inter! Osmajic, Sow, Traoré e Baldanzi è da valutare”",
-   "summary": "De Rossi è intervenuto in conferenza stampa per presentare la sfida di San Siro contro l'Inter: le parole del tecnico del Genoa",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/de-rossi-genoa-conferenza-inter-ostigard-decisione-osmajic-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/11/de-rossi-10aba05beb89.jpg",
-   "date": "2026-11-27T12:15:27+00:00"
-  },
-  {
-   "title": "Sassuolo-Napoli, le probabili formazioni: stop De Bruyne! Da Anguissa, Doig, Spinazzola, Berardi e Di Lorenzo",
-   "summary": "Napoli in crescita e Allegri ritrova giocatori importanti dall'infermeria. In difesa riecco Di Lorenzo, ma è sfavorito: provato Spinazzola a destra e Olivera...",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/napoli-sassuolo-probabili-formazioni-de-bruyne-ad-anguissa-doig-spinazzola-berardi-di-lorenzo/",
-   "image": "https://static.sosfanta.com/2026/11/De-Bruyne-ebd8fa4465ed-e1795255303323.jpeg",
-   "date": "2026-11-27T12:00:51+00:00"
-  },
-  {
-   "title": "Gattuso: \"Come stanno Noslin e Zaccagni per domani! I tempi per Taylor, Tavares, Dele e la scelta su Provstgaard”",
-   "summary": "Le parole di Gennaro Gattuso, allenatore della Lazio, in vista della trasferta dell'Olimpico Grande Torino contro la squadra di Abate",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/gattuso-lazio-infortunio-taylor-noslin-zaccagni-tavares-sutalo-marusic-tempi-di-recupero-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/10/GettyImages-2289074767-ee287850ae64-e1792190457546.jpeg",
-   "date": "2026-11-27T11:50:49+00:00"
-  },
-  {
-   "title": "BREAKING - Il Sassuolo perde Adzic: il centrocampista si è operato, ecco le sue parole",
-   "summary": "E' arrivata la decisione su Vasilje Adzic dopo l'infortunio nella sfida di campionato contro il Genoa: il messaggio del giocatore.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/sassuolo/adzic-infortunio-sassuolo-tempi-di-recupero-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/11/WhatsApp-Image-2026-11-27-at-12.08.46-759ca7f9e807.jpeg",
-   "date": "2026-11-27T11:40:59+00:00"
   }
  ],
  "marketDifficulty": {
