@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T07:50:42+00:00",
+ "generatedAt": "2026-12-02T21:44:21+00:00",
  "season": "2026-27",
  "gameweek": 14,
  "note": "Stime calcolate con la sola storia precedente alla giornata 14 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento.",
@@ -774,7 +774,7 @@
    "appearances": 8,
    "gameweeksElapsed": 13,
    "estimatedVote": 6.09,
-   "playProbability": 0.285,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.5208,
     "rf": 0.0062,
@@ -795,7 +795,7 @@
     "q90": 9.02
    },
    "learnedVote": 6.32,
-   "learnedPlayProbability": 0.285,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.3545,
     "rf": 0.0106,
@@ -835,8 +835,8 @@
    },
    "quotazione": 7.0,
    "fvm": 15.0,
-   "lineupSlot": null,
-   "startingProbability": null,
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -18268,9 +18268,9 @@
    },
    "quotazione": 12.0,
    "fvm": 45.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": null,
+   "startingProbability": null,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -21573,7 +21573,7 @@
    "appearances": 5,
    "gameweeksElapsed": 13,
    "estimatedVote": 6.15,
-   "playProbability": 0.044,
+   "playProbability": 0.429,
    "events": {
     "gf": 0.076,
     "rf": 0.0081,
@@ -21594,7 +21594,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.24,
-   "learnedPlayProbability": 0.044,
+   "learnedPlayProbability": 0.429,
    "learnedEvents": {
     "gf": 0.1002,
     "rf": 0.0061,
@@ -21635,7 +21635,7 @@
    "quotazione": 7.0,
    "fvm": 15.0,
    "lineupSlot": "panchina",
-   "startingProbability": 5.0,
+   "startingProbability": 49.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -24681,9 +24681,9 @@
    },
    "quotazione": 7.0,
    "fvm": 20.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": null,
+   "startingProbability": null,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -27242,7 +27242,7 @@
    "appearances": 1,
    "gameweeksElapsed": 13,
    "estimatedVote": 5.93,
-   "playProbability": 0.0,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0275,
     "rf": 0.0003,
@@ -27263,7 +27263,7 @@
     "q90": 6.0
    },
    "learnedVote": 5.79,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.0351,
     "rf": 0.0031,
@@ -27303,9 +27303,9 @@
    },
    "quotazione": 1.0,
    "fvm": 4.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -31713,7 +31713,7 @@
    "appearances": 4,
    "gameweeksElapsed": 13,
    "estimatedVote": 5.99,
-   "playProbability": 0.0,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0516,
     "rf": 0.0004,
@@ -31734,7 +31734,7 @@
     "q90": 6.0
    },
    "learnedVote": 5.96,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.0454,
     "rf": 0.0039,
@@ -31774,9 +31774,9 @@
    },
    "quotazione": 4.0,
    "fvm": 12.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -33316,7 +33316,7 @@
    "appearances": 3,
    "gameweeksElapsed": 13,
    "estimatedVote": 6.1,
-   "playProbability": 0.428,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0483,
     "rf": 0.0007,
@@ -33337,7 +33337,7 @@
     "q90": 6.4
    },
    "learnedVote": 6.16,
-   "learnedPlayProbability": 0.428,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.0627,
     "rf": 0.0056,
@@ -33378,7 +33378,7 @@
    "quotazione": 4.0,
    "fvm": 10.0,
    "lineupSlot": "panchina",
-   "startingProbability": 49.0,
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -35045,9 +35045,9 @@
    },
    "quotazione": 14.0,
    "fvm": 49.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": null,
+   "startingProbability": null,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -38166,7 +38166,7 @@
    "appearances": 8,
    "gameweeksElapsed": 13,
    "estimatedVote": 6.12,
-   "playProbability": 0.285,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0653,
     "rf": 0.0007,
@@ -38187,7 +38187,7 @@
     "q90": 6.26
    },
    "learnedVote": 6.37,
-   "learnedPlayProbability": 0.285,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.0779,
     "rf": 0.0064,
@@ -38227,8 +38227,8 @@
    },
    "quotazione": 6.0,
    "fvm": 21.0,
-   "lineupSlot": null,
-   "startingProbability": null,
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -41209,7 +41209,7 @@
    "appearances": 10,
    "gameweeksElapsed": 13,
    "estimatedVote": 6.32,
-   "playProbability": 0.0,
+   "playProbability": 0.048,
    "events": {
     "gf": 0.0,
     "rf": 0.0,
@@ -41230,7 +41230,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.68,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.048,
    "learnedEvents": {
     "gf": 0.0235,
     "rf": 0.0035,
@@ -41270,9 +41270,9 @@
    },
    "quotazione": 17.0,
    "fvm": 68.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true
@@ -49179,10 +49179,10 @@
        "ruolo": "C"
       },
       {
-       "player_id": "7537",
-       "giocatore": "Mitaj",
+       "player_id": "5946",
+       "giocatore": "Sow",
        "titolarita_pct": 49,
-       "ruolo": "D"
+       "ruolo": "C"
       }
      ]
     }
@@ -49715,13 +49715,310 @@
  ],
  "news": [
   {
+   "title": "DAI CAMPI - Novità Tavares, Taylor, Bonny, Malen e Koné! Pavlovic, Belghali, J. Martinez, Ostigard, Kvernadze...",
+   "summary": "Dalle indicazioni della Coppa Italia alle ultime sugli infortunati in vista della 14^ giornata: le novità dai campi di Serie A in ottica fantacalcio.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/dai-campi-novita-taylor-tavares-bonny-kone-malen/",
+   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-02-20-41-05-edd4a036b08c.jpg",
+   "date": "2026-12-02T21:15:58+00:00"
+  },
+  {
+   "title": "Bologna, De Silvestri in gruppo ed esami per Vitik! Cosa filtra verso la sfida con la Roma",
+   "summary": "Gli aggiornamenti sul Bologna a due giorni dalla sfida di campionato contro la Roma: scalpita Darmian che potrebbe essere titolare",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/bologna-vitik-darmian-fantacalcio-palladino/",
+   "image": "https://static.sosfanta.com/2026/12/vitik-e803914c78ef.jpg",
+   "date": "2026-12-02T21:00:32+00:00"
+  },
+  {
+   "title": "Ds Como: “Varela non è un giocatore per noi, vi spiego perché! Fiduciosi su Kean, il rientro…”",
+   "summary": "Nel prepartita di Como-Cremonese di Coppa Italia, Carlalberto Ludi, ds del Como, ha parlato così in vista del mercato di gennaio ai microfoni di Mediaset.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/como/ds-como-varela-non-per-noi-vi-spiego-perche-fiduciosi-kean-rientro/",
+   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-02-20-57-54-04da43eee8f3.jpg",
+   "date": "2026-12-02T20:45:24+00:00"
+  },
+  {
+   "title": "Parma, c'è la data del possibile rientro di Romero! Britschgi, Drobnic e Diego Carlos...",
+   "summary": "Gli aggiornamenti sugli infortunati in casa Parma: le ultime su Britschgi ,Romero e Drobnic verso la sfida al Milan e chi può giocare in difesa",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/parma-rientro-romero-britschgi-drobnic-diego-carlos/",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2301130982-a7ebe8061a22-e1794854912964.jpeg",
+   "date": "2026-12-02T20:30:55+00:00"
+  },
+  {
+   "title": "Lazio, le ultimissime sul recupero di Tavares e Taylor tra Atalanta e Roma! Per Sutalo...",
+   "summary": "Arrivano importanti novità sul fronte infortunati in casa Lazio, in vista della partita contro l'Atalanta dell'ex Sarri ma con uno sguardo anche verso il derby",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/lazio-rientro-tavares-taylor-sutalo/",
+   "image": "https://static.sosfanta.com/2026/12/nuno-tavares-f986c6101c46.jpg",
+   "date": "2026-12-02T20:00:59+00:00"
+  },
+  {
+   "title": "Como, la formazione ufficiale in Coppa Italia: la scelta su Diao, Nico Paz, Liberali, Caqueret, Addai e Da Cunha",
+   "summary": "La formazione ufficiale del Como per gli ottavi di finale di Coppa Italia contro la Cremonese: ecco le scelte di Fabregas",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/como-cremonese-formazioni-ufficiali-nico-diao-da-cunha-porta/",
+   "image": "https://static.sosfanta.com/2026/12/diao-c9d913b5bac4.jpg",
+   "date": "2026-12-02T19:45:22+00:00"
+  },
+  {
+   "title": "Frosinone, proseguono le cure per Kvernadze: cosa filtra sul suo impiego contro l'Inter",
+   "summary": "Giorgi Kvernadze resta in dubbio per Frosinone-Inter: le ultime sulle condizioni dell'ala georgiana dopo gli esami di lunedì",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/frosinone-cure-kvernadze-impiego-inter/",
+   "image": "https://static.sosfanta.com/2026/12/kvernadze-f11b89838124.jpg",
+   "date": "2026-12-02T19:30:54+00:00"
+  },
+  {
+   "title": "ULTIM'ORA - Cagliari, nuovo infortunio per Mina: ecco l'esito degli esami e i tempi di recupero",
+   "summary": "Nuovo infortunio di Yerri Mina, già assente nella sfida di lunedì sera contro il Milan per il Cagliari: il difensore si è fermato ancora per un problema musc...",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/cagliari/ultimora-cagliari-nuovo-infortunio-mina-esami-tempi-recupero/",
+   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-02-19-22-00-a2792e7e38fa.jpg",
+   "date": "2026-12-02T19:15:40+00:00"
+  },
+  {
+   "title": "Udinese, segnali da Alaba: cosa filtra sulla sua presenza con la Juve e l'esito degli esami di Piotrowski",
+   "summary": "Arrivano importanti novità sull'Udinese in vista del match con la Juventus: cosa scrive il Messaggero Veneto su Alaba e Piotrowski",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/udinese-alaba-davis-juventus-piotrowski/",
+   "image": "https://static.sosfanta.com/2026/11/alaba-4ceb9859a72d.jpg",
+   "date": "2026-12-02T19:00:10+00:00"
+  },
+  {
+   "title": "Quando il fantacalcio è tutta sfortuna: questa squadra è ancora a zero punti, ecco la rosa completa",
+   "summary": "Il fantacalcio è questione, anche e soprattutto, di fortuna. E c'è chi in questa stagione ne sta avendo meno di zero. La squadra in questione è la SS Sandro.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/fantacalcio-questa-squadra-zero-punti-rosa-completa/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2307372375-900ea4f8177b-e1796231284592.jpg",
+   "date": "2026-12-02T18:30:38+00:00"
+  },
+  {
+   "title": "BREAKING - Atalanta, l'esito degli esami per Raspadori e i tempi di recupero! Per Kossounou e Carnesecchi...",
+   "summary": "E' arrivato l'esito degli esami a cui si è sottoposto Giacomo Raspadori in casa Atalanta dopo il recente problema muscolare.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/atalanta/breaking-atalanta-esami-raspadori-tempi-kossounou-carnesecchi/",
+   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-02-18-23-43-ab4d9d661898.jpg",
+   "date": "2026-12-02T18:15:27+00:00"
+  },
+  {
+   "title": "Napoli, quando può rientrare Alisson Santos! Su Lobotka, Buongiorno e Vergara...",
+   "summary": "Gli ultimi aggiornamenti in casa Napoli sugli infortunati e quando potrebbero tornare a disposizione di Massimiliano Allegri.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/napoli-alisson-buongiorno-vergara-lobotka/",
+   "image": "https://static.sosfanta.com/2026/12/alisson-santos-99e0b0b89795.jpg",
+   "date": "2026-12-02T18:00:03+00:00"
+  },
+  {
+   "title": "Spalletti su Kolo Muani: \"Resto sul carro. Se gioca col Sassuolo? Ecco cosa posso dirvi\"",
+   "summary": "Le parole di Luciano Spalletti, in conferenza stampa alla vigilia di Juve-Sassuolo di Coppa Italia, su Kolo Muani dopo l'espulsione di Como",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/video/spalletti-kolo-muani-carro-sassuolo/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2307413972-dd492f3f0ede-e1796206262558.jpeg",
+   "date": "2026-12-02T17:51:29+00:00"
+  },
+  {
+   "title": "Juve, Spalletti: \"Bugiardo chi ci accusa, ecco perché Cambiaso è rimasto giù dal pullman\"",
+   "summary": "L'allenatore della Juventus, alla vigilia della sfida di Coppa Italia contro il Sassuolo, ha spiegato quanto successo con Cambiaso dopo la gara di Como.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/video/juve-spalletti-bugiardo-chi-ci-accusa-ecco-perche-cambiaso-e-rimasto-giu-dal-pullman/",
+   "image": "https://static.sosfanta.com/2026/09/GettyImages-2291548160-831a020600f9-e1789543140195.jpg",
+   "date": "2026-12-02T17:46:41+00:00"
+  },
+  {
+   "title": "Chi sale al fantacalcio per scambi e non solo dopo l’ultima giornata: da Bobcek a Soulé, ecco sette nomi",
+   "summary": "Chi sale al fantacalcio, in chiave scambi e non soltanto: ecco sette nomi che si sono messi in mostra nell'ultima giornata di Serie A.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/consigli-fantacalcio/chi-sale-fantacalcio-per-scambi-non-solo-dopo-ultima-giornata-bobcek-soule-sette-nomi/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2307406885-08c0787b531d-e1796124871188.jpg",
+   "date": "2026-12-02T17:45:33+00:00"
+  },
+  {
+   "title": "Lecce, Gandelman a parte! Le ultime su Tiago Gabriel e Fatah in vista del Napoli, Pierotti...",
+   "summary": "Gli aggiornamenti su Tiago Gabriel, Fatah e Gandelman in casa Lecce in vista della partita di sabato contro il Napoli: le ultime",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/lecce-tiago-gabriel-napoli-gandelman-fatah/",
+   "image": "https://static.sosfanta.com/2026/12/tiago-gabriel-3746d1bc24ca.jpg",
+   "date": "2026-12-02T17:30:04+00:00"
+  },
+  {
+   "title": "Torino, novità su Belghali! Le sue condizioni e cosa filtra sul rientro di Cacciamani: le ultime",
+   "summary": "Tutti gli aggiornamenti da casa Torino: dalle novità su Belghali alle condizioni di Cacciamani.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/torino/torino-novita-su-belghali-le-sue-condizioni-e-cosa-filtra-su-cacciamani-le-ultime/",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2299848322-6ffc3e798c61-e1794575873578.jpeg",
+   "date": "2026-12-02T17:00:59+00:00"
+  },
+  {
+   "title": "Spalletti: \"Torna Nico, problema per Kelly! Yildiz, Milik, falsità su Cambiaso e resto sul carro di Muani\"",
+   "summary": "Il tecnico bianconero, Luciano Spalletti, ha parlato in conferenza stampa in vista del match. ecco di seguito le sue dichiarazioni riportate da Tmw.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news-formazioni/spalletti-juve-sassuolo-kolo-muani-yildiz-cambiaso-kelly-nico-gonzalez-milik/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2307413972-dd492f3f0ede-e1796206262558.jpeg",
+   "date": "2026-12-02T16:45:35+00:00"
+  },
+  {
+   "title": "Fiorentina, sollievo per De Gea: le ultime sulle sue condizioni e cosa filtra sul suo ritorno in campo",
+   "summary": "Nessuna lesione per De Gea dopo il problema accusato contro l'Udinese: come sta il portiere spagnolo e quando potrebbe tornare in campo.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/fiorentina-sollievo-de-gea-condizioni-cosa-filtra-ritorno-in-campo/",
+   "image": "https://static.sosfanta.com/2026/12/de-gea-dcf060339243.jpg",
+   "date": "2026-12-02T16:30:22+00:00"
+  },
+  {
+   "title": "FLASH - Como, i convocati per la Coppa Italia: out Baturina, il motivo! Fuori Milla, la scelta su Valle",
+   "summary": "Il Como si prepara alla sfida di questa sera in Coppa Italia contro la Cremonese: chi vince approda ai quarti di finale del torneo. È stata diramata la lista...",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/como-convocati-coppa-italia-baturina-milla-valle-infortunio-tempi-di-recupero-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2307532137-a37bcfcca530-e1796222568419.jpeg",
+   "date": "2026-12-02T16:15:02+00:00"
+  },
+  {
+   "title": "Milan, gli aggiornamenti su Modric e Pavlovic in vista del Parma! Bartesaghi e Loftus...",
+   "summary": "Gli aggiornamenti sugli infortunati del Milan: Modric e Pavlovic dovrebbero tornare in gruppo domani, a tre giorni dalla sfida al Parma",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/milan-modric-pavlovic-parma-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/11/pavlovic-4af840c610e8.jpg",
+   "date": "2026-12-02T16:00:31+00:00"
+  },
+  {
+   "title": "Cagliari, Mina è un mistero e cosa filtra su Kofler dopo l'infortunio col Milan",
+   "summary": "Il Cagliari deve fare i conti con dei problemi in difesa: Kofler uscito col Milan per infortunio e Mina resta un mistero",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news-formazioni/cagliari-mina-kofler-fiorentina/",
+   "image": "https://static.sosfanta.com/2026/12/mina-47f1b0ec3cbb.jpg",
+   "date": "2026-12-02T15:30:05+00:00"
+  },
+  {
+   "title": "Roma, Malen parzialmente in gruppo! Cosa filtra sulla sua presenza a Bologna, Kone...",
+   "summary": "Gli aggiornamenti su Donyell Malen e Manu Koné dopo l'allenamento di oggi della Roma, a due giorni dal match contro il Bologna",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/roma-malen-parziale-gruppo-bologna-kone/",
+   "image": "https://static.sosfanta.com/2026/12/malen-628ae3b0499e.jpg",
+   "date": "2026-12-02T15:00:04+00:00"
+  },
+  {
+   "title": "FLASH - Napoli, tutto l’allenamento in gruppo per Di Lorenzo: cosa filtra per il Lecce! De Bruyne…",
+   "summary": "Arrivano buon notizie per Massimiliano Allegri dopo l'allenamento mattutino del Napoli, in vista della sfida di sabato contro il Lecce al Maradona.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/napoli-di-lorenzo-de-bruyne-lecce-tempi-di-recupero-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/f328651b-99cf-4ab8-8c21-8f72db8b7ebe-63cae916b5c2-e1796217735918.jpeg",
+   "date": "2026-12-02T14:45:58+00:00"
+  },
+  {
+   "title": "Inter, Bonny oggi parzialmente in gruppo: cosa filtra sul suo ritorno in campo! Per Bastoni e Calhanoglu...",
+   "summary": "Arrivano buone notizie in casa Inter in vista della sfida di sabato contro il Frosinone: Bonny si è allenato parzialmente in gruppo",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/inter-bonny-gruppo-quando-torna-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/bonny-1cd492d98b06.jpg",
+   "date": "2026-12-02T14:30:36+00:00"
+  },
+  {
+   "title": "FLASH - Fiorentina, Dodo può dire addio al fantacalcio: contatti in corso con questo club per gennaio",
+   "summary": "Attenzione al futuro di Dodo. Quattro presenze e tanta panchina per il brasiliano in questo inizio di stagione con la Fiorentina.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/fiorentina-dodo-mercato-gennaio-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/09/Dodo-8a6d48593f0a-e1789031789669.jpg",
+   "date": "2026-12-02T14:15:40+00:00"
+  },
+  {
+   "title": "Lazio, gli ultimi aggiornamenti sull'infortunio di Taylor: come verrà gestito e cosa filtra sul suo ritorno",
+   "summary": "Tutti gli aggiornamenti sulle condizioni del centrocampista della Lazio e quando potrebbe tornare in campo.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/lazio-gli-ultimi-aggiornamenti-sullinfortunio-di-taylor-come-sta-e-cosa-filtra-sul-suo-ritorno-in-campo/",
+   "image": "https://static.sosfanta.com/2026/10/GettyImages-2294026117-04233044c7e4-e1792851344899.jpeg",
+   "date": "2026-12-02T14:00:56+00:00"
+  },
+  {
+   "title": "Genoa, decisione obbligata su Osmajic per il mercato di gennaio: Fabrizio Romano fa chiarezza sul suo futuro",
+   "summary": "Riflettori puntati sull'attaccante che ha già segnato 6 gol in Serie A con il Genoa: Fabrizio Romano fa chiarezza sul suo futuro in vista del mercato di genn...",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/osmajic-mercato-gennaio-genoa-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2306362039-27e8aa138bd2-e1796204434953.jpg",
+   "date": "2026-12-02T13:45:52+00:00"
+  },
+  {
+   "title": "NEWS - Koné, Raspadori, Modric, Yildiz, KDB, De Gea, Malen, Taylor, Diao, Alisson, Cacciamani e novità Davis",
+   "summary": "Fra gli impegni di Coppa Italia e il lavoro in vista della 14^ giornata: ecco le novità più importanti che arrivano dai campi dei club di Serie A sul fronte...",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/kone-raspadori-modric-yildiz-kdb-de-gea-malen-taylor-diao-alisson-cacciamani-davis-infortunio-tempi-di-recupero-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/10/GettyImages-2292673353-81496e9765ed-e1791823954597.jpg",
+   "date": "2026-12-02T13:15:05+00:00"
+  },
+  {
+   "title": "Atalanta, come sta Krstovic in vista della Lazio, Raspadori, Kossounou e Carnesecchi...",
+   "summary": "Gli aggiornamenti su Krstovic in vista della sfida contro la Lazio: novità anche su Raspadori e Kossounou che potrebbero rientrare a breve",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/atalanta-krstovic-raspadori-carnesecchi-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/krstovic-e7b84deb5b8a.jpg",
+   "date": "2026-12-02T13:00:01+00:00"
+  },
+  {
    "title": "Bobcek: \"Pioggia di messaggi per il fantacalcio! Non ci gioco, ma io avrei preso Malen e Paz. Sui 10 gol...\"",
    "summary": "L'attaccante del Frosinone, Tomas Bobcek, conquista tutti al fantacalcio: si è fatto attendere anche a causa dell'esplosione di Raimondo.",
    "author": "Daniele Najjar",
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/news/bobcek-fantacalcio-frosinone-malen-paz/",
    "image": "https://static.sosfanta.com/2026/11/GettyImages-2307249077-0385c939a483-e1795880970111.jpg",
-   "date": "2026-12-02T07:40:17+00:00"
+   "date": "2026-12-02T12:45:17+00:00"
+  },
+  {
+   "title": "D'Aversa: \"Volpato salta la Juve: il motivo e quando torna! Sul rigorista, Bakola, Berardi ed Esposito...\"",
+   "summary": "In attesa della 14^ giornata della Serie A si giocano le sfide valide per gli ottavi di finale della Coppa Italia. Domani, giovedì 3 dicembre, alle 21 Juve-S...",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/daversa-juve-sassuolo-volpato/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2306347596-0f676a91f543-e1796206240613.jpeg",
+   "date": "2026-12-02T12:30:33+00:00"
+  },
+  {
+   "title": "Juve, riecco Yildiz: la data cerchiata in rosso per il ritorno in campo e l'ipotesi da non escludere",
+   "summary": "\"La data cerchiata in rosso è quella della trasferta dello stadio Olimpico di sabato 19 dicembre, in casa della Roma\": così La Gazzetta dello Sport su Yildiz.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/yildiz-infortunio-tempi-di-recupero-fantacalcio-juve/",
+   "image": "https://static.sosfanta.com/2026/09/GettyImages-2291800656-cc98c67e17e4-e1790693608532.jpeg",
+   "date": "2026-12-02T12:00:56+00:00"
+  },
+  {
+   "title": "Como, dalla gestione di Diao e Addai a Nico, Caqueret e Baturina: le ultime di formazione per la Coppa Itatlia",
+   "summary": "Il Como torna in campo questa sera per sfidare la Cremonese negli ottavi di finale di Coppa Italia. Una possibile occasione per chi ha giocato meno.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/como-probabile-formazione-coppa-italia-diao-addai-caqueret-baturina/",
+   "image": "https://static.sosfanta.com/2026/10/GettyImages-2294672285-57f8aac6a7a0-e1792217730668.jpeg",
+   "date": "2026-12-02T11:00:02+00:00"
   },
   {
    "title": "Chivu: \"Provedel o Martinez? Le scelte le faccio io! Stankovic, Diouf, Jones e il lavoro di Spence...\"",
@@ -49730,7 +50027,34 @@
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/news/chivu-inter-genoa-coppa-italia-conferenza-provedel-martinez-scelte-stankovic-jones-diouf-fantacalcio/",
    "image": "https://static.sosfanta.com/2026/12/chivu-5c25fc8d73e1.jpg",
-   "date": "2026-12-02T07:35:08+00:00"
+   "date": "2026-12-02T10:45:08+00:00"
+  },
+  {
+   "title": "Milan, come stanno Modric e Pavlovic: le ultime e cosa filtra sul loro ritorno in campo",
+   "summary": "I rossoneri preparano la sfida di campionato contro il Parma: il punto sugli infortunati.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/milan/milan-come-stanno-modric-pavlovic-ultime-e-cosa-filtra-sul-ritorno-in-campo/",
+   "image": "https://static.sosfanta.com/2026/10/GettyImages-2293839213-e9cd84ece474-e1791353280381.jpg",
+   "date": "2026-12-02T10:00:39+00:00"
+  },
+  {
+   "title": "Udinese, le ultime sulle condizioni di Davis: come sta e quando può tornare in campo",
+   "summary": "Gli ultimi aggiornamenti sulle condizioni di David che ha saltato anche il match tra Udinese e Fiorentina: ecco quando potrebbe tornare.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/udinese-ultime-condizioni-davis-come-sta-quando-puo-tornare-in-campo/",
+   "image": "https://static.sosfanta.com/2026/10/Davis-3fe5e790a5cb-e1792140788543.jpg",
+   "date": "2026-12-02T09:00:36+00:00"
+  },
+  {
+   "title": "Mkhitaryan: \"Nessuno mi ha garantito il posto! Si vede il talento di Jones e a Stankovic chiedo questo\"",
+   "summary": "Le parole di Mkhitaryan dopo Inter-Genoa, ottavo di finale di Coppa Italia: ecco le dichiarazioni del centrocampista armeno",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/inter/mkhitaryan-inter-utile-capitano-stankovic-jones/",
+   "image": "https://static.sosfanta.com/2026/12/mkhitaryan-ae25cdda1207.jpg",
+   "date": "2026-12-02T08:00:07+00:00"
   },
   {
    "title": "Con un giallo salteranno la 15a giornata: ecco i nove diffidati in Serie A, non solo Carlos Augusto",
@@ -49749,330 +50073,6 @@
    "url": "https://www.sosfanta.com/squadra/genoa/de-rossi-inter-genoa-coppa-italia/",
    "image": "https://static.sosfanta.com/2026/11/de-rossi-26e98c2eaa1d.jpg",
    "date": "2026-12-01T22:45:51+00:00"
-  },
-  {
-   "title": "DAI CAMPI - Novità Di Lorenzo! Malen, Kvernadze, Ostigard, Bonny, Davis, Miranda, Taylor, Tavares, Krstovic…",
-   "summary": "Da Di Lorenzo a Malen: ecco le ultime novità sui giocatori infortunati e recuperati in vista della prossima giornata di campionato",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news-formazioni/news-di-lorenzo-bonny-kvernadze-miranda-krstovic/",
-   "image": "https://static.sosfanta.com/2026/12/di-lorenzo-b96654a7a7f4.jpeg",
-   "date": "2026-12-01T22:30:16+00:00"
-  },
-  {
-   "title": "Genoa, intervento micro invasivo ok per Ostigard: ecco quando può rientrare",
-   "summary": "Intervento ok per Leo Ostigard: il difensore del Genoa resta comunque ancora ricoverato al Policlinico San Martino di Genova",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/genoa-ostigard-intervento-rientro/",
-   "image": "https://static.sosfanta.com/2026/12/ostigard-e9a22f1778e2.jpg",
-   "date": "2026-12-01T22:15:11+00:00"
-  },
-  {
-   "title": "Lazio, cosa filtra su Taylor e Tavares in vista dell'Atalanta. Sutalo e Marusic...",
-   "summary": "Ecco gli aggiornamenti sulla Lazio in vista della sfida contro l'Atalanta: novità su Taylor e Tavares da Formello, le ultime",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/lazio-tavares-taylor-atalanta-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2306818950-c58ce88ad1fe-e1795700121186.jpeg",
-   "date": "2026-12-01T22:00:31+00:00"
-  },
-  {
-   "title": "BREAKING - Fiorentina, c’è l’esito degli esami per De Gea: cosa filtra sui tempi di recupero",
-   "summary": "Aggiornamenti su David De Gea: il portiere aveva chiesto il cambio in Udinese-Fiorentina per un problema al polpaccio, ecco le novità",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/fiorentina-de-gea-esito-esami-recupero/",
-   "image": "https://static.sosfanta.com/2026/12/de-gea-dcf060339243.jpg",
-   "date": "2026-12-01T21:45:20+00:00"
-  },
-  {
-   "title": "Rabiot non si ferma più: otto gare di fila con bonus, Kaká superato! E il dato super che lo accomuna a Yamal",
-   "summary": "Adrien Rabiot continua a regalare bonus al fantacalcio: dopo l'assist contro il Cagliari, spicca un nuovo straordinario dato statistico.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/milan/rabiot-non-si-ferma-piu-otto-gare-di-fila-con-bonus-kaka-superato-dato-super-che-lo-accomuna-yamal-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2306379925-75d49bc2b313-e1796076553307.jpg",
-   "date": "2026-12-01T21:30:36+00:00"
-  },
-  {
-   "title": "Udinese, le ultime sull'infortunio di Piotrowski e cosa filtra sulle condizioni e sul rientro di Davis",
-   "summary": "Le ultime dall'infermeria dell'Udinese: gli aggiornamenti sulle condizioni di Piotrowski e Davis e sui rispettivi tempi di recupero.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/udinese/udinese-ultime-infortunio-piotrowski-cosa-filtra-sulle-condizioni-rientro-davis-infortunati-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2302419478-b59c824d0f3a-e1795348453111.jpeg",
-   "date": "2026-12-01T21:00:05+00:00"
-  },
-  {
-   "title": "Parma, ecco i tempi di recupero di Britschgi dopo la distrazione muscolare: quali partite salterà",
-   "summary": "Piove sul bagnato in casa Parma: ieri si è fermato Sascha Britschgi, per lui una distrazione di basso grado al flessore della coscia destra.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/parma-ecco-tempi-recupero-britschgi/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2293066947-52f9d1571717-e1796059555563.jpeg",
-   "date": "2026-12-01T20:45:31+00:00"
-  },
-  {
-   "title": "Marotta: \"Interventi in difesa nel mercato di gennaio? Rispondo così! E su Stankovic dico questo\"",
-   "summary": "Giuseppe Marotta, presidente dell'Inter, ha parlato poco prima del fischio d'inizio di Inter-Genoa, match valido per gli ottavi di finale di Coppa Italia.",
-   "author": "Tommaso Lerro",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/inter/marotta-interventi-in-difesa-nel-mercato-di-gennaio-rispondo-cosi-e-su-stankovic-dico-questo/",
-   "image": "https://static.sosfanta.com/2026/09/GettyImages-2292910590-b600f82f24d4-e1788879477683.jpeg",
-   "date": "2026-12-01T20:30:35+00:00"
-  },
-  {
-   "title": "CFO Genoa: \"Rispondo così sull'interesse del Napoli per Osmajic! Con De Rossi...\"",
-   "summary": "François Modesto, Chief of Football del Genoa, ha parlato anche del futuro di Milutin Osmajić: ecco le sue dichiarazioni",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/modesto-genoa-osmajic-napoli-mercato/",
-   "image": "https://static.sosfanta.com/2026/12/osmajic-ab9691a01152.jpg",
-   "date": "2026-12-01T19:45:59+00:00"
-  },
-  {
-   "title": "Inter-Genoa, formazioni ufficiali in Coppa Italia: la scelta su Stones, Lautaro, Zielinski, Jones e Osmajic",
-   "summary": "Stasera torna la Coppa Italia, cominciano gli ottavi di finale: in campo l'Inter di Cristian Chivu e il Genoa di Daniele De Rossi. Ecco le formazioni ufficiali.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/inter/inter-genoa-formazioni-ufficiali-coppa-italia-stones-jones-el-shaa/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2293678328-d3dfac118dd2-e1796116328169.jpg",
-   "date": "2026-12-01T19:15:37+00:00"
-  },
-  {
-   "title": "Fiorentina, cosa filtra sui tempi di recupero di Pongracic e le ultime sul possibile rientro di Viery",
-   "summary": "Novità in casa Fiorentina sul fronte infortunati: il punto sulle condizioni di Pongracic e Viery in vista dei prossimi impegni di campionato.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/fiorentina/fiorentina-cosa-filtra-sui-tempi-recupero-pongracic-ultime-possibile-rientro-viery-infortunati-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/10/GettyImages-2300303287-f878ba747902-e1792932345170.jpeg",
-   "date": "2026-12-01T19:00:03+00:00"
-  },
-  {
-   "title": "Cardinale: “Non venderò mai il Milan! Farò di tutto per tenere a lungo Maignan e Rabiot, il mercato…”",
-   "summary": "Gerry Cardinale ha parlato in conferenza stampa durante la presentazione di Krosche come Head of Football del Milan: le parole del numero 1 di RedBird",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/cardinale-mai-vendero-milan-krosche-mercato-rabiot-maignan/",
-   "image": "https://static.sosfanta.com/2026/12/cardinale-56237fa9bef7.jpg",
-   "date": "2026-12-01T18:45:28+00:00"
-  },
-  {
-   "title": "Frosinone, Kvernadze in dubbio per l'Inter: le ultime sulle sue condizioni e sul possibile recupero",
-   "summary": "Giorgi Kvernadze è in dubbio per la sfida contro l'Inter: le ultime sulle condizioni dell'esterno del Frosinone dopo gli esami strumentali.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/frosinone/frosinone-kvernadze-dubbio-per-inter-ultime-sulle-sue-condizioni-possibile-recupero-infortunati-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2293818704-5ca1655b8efc-e1794490629694.jpg",
-   "date": "2026-12-01T18:00:45+00:00"
-  },
-  {
-   "title": "Roma, le ultime verso Bologna: personalizzato per Malen! Koné, Gollini e Castro...",
-   "summary": "Dopo la vittoria contro il Monza, la Roma è già proiettata alla prossima sfida di campionato: le ultime su Malen, Castro e Koné",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/roma-personalizzato-malen-kone-febbre-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/11/Malen-cd2865eaec48-e1795974618581.jpeg",
-   "date": "2026-12-01T17:00:41+00:00"
-  },
-  {
-   "title": "Krosche: \"Seguo il Milan da mesi, ecco la sfida più grande! Su Amorim, Endrick e il rinnovo di Rabiot...\"",
-   "summary": "Le parole di Krosche, in conferenza stampa, nel giorno di presentazione come Head of Football del Milan: dal mercato ad Amorim, le sue dichiarazioni",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/krosche-milan-sfida-rabiot-amorim/",
-   "image": "https://static.sosfanta.com/2026/12/krosche-a42f6c1ca4d8.jpg",
-   "date": "2026-12-01T16:30:09+00:00"
-  },
-  {
-   "title": "Inter, Bonny verso il recupero: quando torna in gruppo e le possibilità di convocazione per Frosinone",
-   "summary": "Buone notizie in casa Inter sul fronte infortunati: le ultime sulle condizioni di Ange-Yoan Bonny in vista della trasferta contro il Frosinone.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/inter/inter-bonny-verso-recupero-quando-torna-in-gruppo-possibilita-convocazione-per-frosinone-infortunati-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/10/Bonny-86074a571aa0-e1793096724964.jpeg",
-   "date": "2026-12-01T16:00:05+00:00"
-  },
-  {
-   "title": "UFFICIALE - Torino, ecco l'esito degli esami per Cacciamani: i tempi di recupero",
-   "summary": "Elongazione al bicipite femorale della coscia sinistra per Alessio Cacciamani: ecco cosa filtra sui tempi di recupero per l'esterno del Torino",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/focus/torino-cacciamani-esito-esami-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/cacciamani-2029d45dacb2.jpg",
-   "date": "2026-12-01T15:45:46+00:00"
-  },
-  {
-   "title": "CEO Roma: \"Gasperini? Spero batta il record di permanenza. Sul mercato di gennaio vi dico...\"",
-   "summary": "Il CEO della Roma John Galantic ha parlato a Sky Sport del possibile rinnovo di Gasperini e del mercato di gennaio: le sue dichiarazioni.",
-   "author": "Daniele Burigana",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/roma/galantic-roma-gasperini-rinnovo-mercato-gennaio-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/11/Gasperini-f982ad943e4c-e1795639605139.jpg",
-   "date": "2026-12-01T15:30:41+00:00"
-  },
-  {
-   "title": "Napoli, Di Lorenzo in gruppo! Cosa filtra sul suo rientro, Badiashile e De Bruyne...",
-   "summary": "Benoit Badiashile e Giovanni Di Lorenzo hanno svolto parte della sessione di allenamento con il gruppo: le ultime verso la sfida al Lecce anche su De Bruyne",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/napoli-di-lorenzo-de-bruyne-badiashile-lecce/",
-   "image": "https://static.sosfanta.com/2026/12/di-lorenzo-30f66af01d76.jpg",
-   "date": "2026-12-01T15:15:45+00:00"
-  },
-  {
-   "title": "Bologna, riecco Miranda: le novità sulle sue condizioni e la gestione in vista della Roma",
-   "summary": "Buone notizie in casa Bologna sul fronte infortunati: le ultime sulle condizioni di Juan Miranda in vista della sfida di venerdì contro la Roma.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/bologna/bologna-riecco-miranda-novita-sulle-sue-condizioni-gestione-in-vista-della-roma-fantacalcio/",
-   "image": "https://static.sosfanta.com/202602/f28181d841ced099432464fb56905ce6-e1772024653329.jpeg",
-   "date": "2026-12-01T15:00:00+00:00"
-  },
-  {
-   "title": "Moretto - Scamacca via a gennaio? L'agente si muove: questi tre club cercano un attaccante, cosa filtra",
-   "summary": "Occhio al futuro di Gianluca Scamacca: il centravanti classe '99 potrebbe lasciare l'Atalanta già nel mercato di gennaio. Lo spiega Matteo Moretto.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/atalanta/moretto-scamacca-via-gennaio-cosa-filtra/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2304261283-9c696abdadc3-e1796061587894.jpg",
-   "date": "2026-12-01T14:45:36+00:00"
-  },
-  {
-   "title": "Atalanta, frattura delle ossa nasali per Krstovic ma non preoccupa: le novità verso la Lazio",
-   "summary": "Il punto sulle condizioni di Nikola Krstovic dopo il problema accusato contro il Lecce e le indicazioni in vista della prossima giornata.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/atalanta/atalanta-frattura-delle-ossa-nasali-per-krstovic-ma-non-preoccupa-novita-verso-la-lazio-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/11/Krstovic-2842a6f9fe47-e1795702419686.jpg",
-   "date": "2026-12-01T14:30:19+00:00"
-  },
-  {
-   "title": "BREAKING - Giudice Sportivo, ecco la decisione sulla squalifica di Kolo Muani e quante giornate salterà",
-   "summary": "E' arrivato il comunicato del Giudice Sportivo, che ha ufficializzato le giornate di squalifica per Randal Kolo Muani dopo il pugno ad Alex Valle in Como-Juve.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/juventus/breaking-giudice-sportivo-decisione-squalifica-kolo-muani/",
-   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-01-10-14-47-fe48d97e7405-e1796116529381.jpg",
-   "date": "2026-12-01T14:15:50+00:00"
-  },
-  {
-   "title": "Inter-Genoa anche in Coppa Italia, le probabili formazioni: da Stankovic a Pio e Osmajic. Il rientro di Ostigard...",
-   "summary": "Ecco le probabili formazioni di Inter-Genoa di Coppa Italia: le scelte dei due allenatori e quando torna Ostigard.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/inter/inter-genoa-coppa-italia-probabili-formazioni-scelte/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2299553192-8cbfa9cbda30-e1794331876491.jpg",
-   "date": "2026-12-01T14:00:12+00:00"
-  },
-  {
-   "title": "Tabella indisponibili Serie A, tutti gli infortunati e i tempi di recupero per il fantacalcio: da Kean a Calhanoglu",
-   "summary": "Ecco la tabella indisponibili di SOS Fanta per la stagione 2026-2027, sempre aggiornata: tutti gli infortunati, gli squalificati e i diffidati di Serie A.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/indisponibili-e-squalificati/tabella-indisponibili-seriea-fantacalcio-asta-infortunati-tempi-recupero-squalificati-diffidati/",
-   "image": "https://static.sosfanta.com/2026/11/Kean-e55059b0c47b-e1794906102172.jpeg",
-   "date": "2026-12-01T13:30:42+00:00"
-  },
-  {
-   "title": "Torino, i tempi di recupero minimi per Cacciamani dopo l'infortunio! E per rivedere Belghali...",
-   "summary": "Si è fermato Alessio Cacciamani nel Torino: i tempi minimi di recupero per lui e quando potrà tornare Belghali.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/probabili-formazioni/infortunati/torino-tempi-recupero-infortunati-cacciamani-belghali-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2306250771-43ac91118175-e1795891659307.jpeg",
-   "date": "2026-12-01T13:00:55+00:00"
-  },
-  {
-   "title": "NEWS - Novità Yildiz! Tavares, Taylor, Krstovic, KDB, Di Lorenzo, Cacciamani, De Gea e quando torna Ostigard",
-   "summary": "Archiviata la 13a giornata di campionato, stasera riparte la Coppa Italia. Ecco le ultime su infortunati e non solo in ottica fantacalcio.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/probabili-formazioni/infortunati/news-novita-yildiz-tavares-taylor-krstovic-kdb-di-lorenzo-cacciamani-de-gea-quando-torna-ostigard/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2305821199-62cbf034674b-e1796111029869.jpg",
-   "date": "2026-12-01T12:45:43+00:00"
-  },
-  {
-   "title": "Lazio, i tempi di recupero (diversi) per Taylor e Tavares dopo i controlli di queste ore. Sutalo out più a lungo",
-   "summary": "Giornata di controlli ieri in casa Lazio per gli infortunati verso i prossimi, cruciali, impegni di campionato: i tempi per Taylor, Tavares e Sutalo.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/lazio/infortunati-lazio-tempi-recupero-fantacalcio-taylor-tavares-sutalo/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2292738512-e5a7a2d390dd-e1794303729568.jpg",
-   "date": "2026-12-01T12:00:58+00:00"
-  },
-  {
-   "title": "Pisacane: \"Spiego Mina in tribuna: nuova visita! L'errore di Caprile, Trepy e su Maldini sempre sostituito...\"",
-   "summary": "Termina l'ultimo dei posticipi del lunedì sera per la 13^ giornata di Serie A. Allo stadio Unipol Domus si è giocata la sfida fra Cagliari e Milan: parla Pis...",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/cagliari/pisacane-cagliari-milan-parole/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2307574420-c90dc948c95d-e1796075496912.jpg",
-   "date": "2026-12-01T11:15:58+00:00"
-  },
-  {
-   "title": "Fiorentina, oggi il primo responso sulle condizioni di De Gea: cosa trapela sull'infortunio al polpaccio",
-   "summary": "Il primo responso atteso oggi in casa Fiorentina riguarderà le condizioni di David De Gea: cosa trapela sull'infortunio al polpaccio.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/fiorentina/fiorentina-primo-responso-infortunio-de-gea-sensazioni-fantacalcio-tempi-recupero/",
-   "image": "https://static.sosfanta.com/2026/11/de-gea-0be7689bb0c9.jpg",
-   "date": "2026-12-01T11:00:56+00:00"
-  },
-  {
-   "title": "Amorim: \"Ramos faccia cose semplici! Rabiot, Moreira, Pulisic e datemi 5 anni per tornare grandi\"",
-   "summary": "Termina l'ultimo dei posticipi del lunedì sera per la 13^ giornata di Serie A. Allo stadio Unipol Domus si è giocata la sfida fra Cagliari e Milan.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/amorim-milan-cagliari-rabiot-moreira-pulisic/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2307551925-988997e261cc-e1796072155911.jpg",
-   "date": "2026-12-01T10:15:10+00:00"
-  },
-  {
-   "title": "Napoli, quando può tornare De Bruyne dopo l'affaticamento muscolare! I rientri di Di Lorenzo e Badiashile...",
-   "summary": "Riprendono oggi gli allenamenti del Napoli dopo il pareggio di domenica contro il Sassuolo: le novità su De Bruyne, Di Lorenzo e Badiashile.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/probabili-formazioni/infortunati/napoli-infortuni-de-bruyne-dilorenzo-badiashile-rientri-fantacalcio-tempi-recupero/",
-   "image": "https://static.sosfanta.com/2026/11/De-Bruyne-1c887272b447-e1794763017585.jpg",
-   "date": "2026-12-01T10:00:56+00:00"
-  },
-  {
-   "title": "Atalanta, naso fratturato per Krstovic? Le ultimissime sulle condizioni dell'attaccante",
-   "summary": "Da tenere monitorate in casa Atalanta le condizioni di Nikola Krstovic: cosa trapela dopo quanto accaduto ieri a Lecce.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/atalanta/atalanta-krstovic-naso-fratturato-ultimissime-fantacalcio-tempi-recupero/",
-   "image": "https://static.sosfanta.com/2026/11/Krstovic-3205f5160887.jpg",
-   "date": "2026-12-01T09:30:26+00:00"
-  },
-  {
-   "title": "Roma, niente di grave per Malen: oggi e domani palestra, come sarà gestito tra Bologna e derby",
-   "summary": "La contusione con taglio sul tallone rimediata nel primo tempo della sfida contro il Monza costringerà Donyell Malen a restare fermo uno o due giorni.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/roma-niente-grave-malen-gestione-bologna-derby/",
-   "image": "https://static.sosfanta.com/202603/c1df3d6bff2237b9977d3d5f285e1d47-e1772997017417.jpeg",
-   "date": "2026-12-01T09:15:41+00:00"
-  },
-  {
-   "title": "Da Torino - Juve, Yildiz torna ad allenarsi in parte col gruppo: quando può tornare tra i convocati! Riecco Nico",
-   "summary": "Importantissime novità dall'allenamento di ieri della Juventus: Nico Gonzalez e soprattutto Kenan Yildiz sono tornati a lavorare con il gruppo.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/juventus/juve-yildiz-gruppo-quando-puo-tornare-convocati/",
-   "image": "https://static.sosfanta.com/2026/09/GettyImages-2291800656-cc98c67e17e4-e1790693608532.jpeg",
-   "date": "2026-12-01T09:00:50+00:00"
-  },
-  {
-   "title": "UFFICIALE - Markus Krosche nuovo CEO del Milan: il comunicato, le sue parole e quelle di Cardinale",
-   "summary": "All'indomani della vittoria contro il Cagliari per 1-0, arriva un comunicato ufficiale del Milan che riguarda gli alti piani dirigenziali.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/milan/ufficiale-krosche-nuovo-ceo-milan-comunicato-parole-cardinale/",
-   "image": "https://static.sosfanta.com/202606/45cf57f72b1ab06c90ac459aa2cf352d-e1781697341558.jpg",
-   "date": "2026-12-01T08:15:42+00:00"
   }
  ],
  "marketDifficulty": {
