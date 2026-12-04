@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T21:37:01+00:00",
+ "generatedAt": "2026-12-04T08:06:55+00:00",
  "season": "2026-27",
  "gameweek": 14,
  "note": "Stime calcolate con la sola storia precedente alla giornata 14 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento.",
@@ -2020,8 +2020,8 @@
    },
    "quotazione": 3.0,
    "fvm": 10.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 5.0,
+   "lineupSlot": null,
+   "startingProbability": null,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -25717,7 +25717,7 @@
    "appearances": 5,
    "gameweeksElapsed": 13,
    "estimatedVote": 6.05,
-   "playProbability": 0.35,
+   "playProbability": 0.285,
    "events": {
     "gf": 0.0947,
     "rf": 0.0006,
@@ -25738,7 +25738,7 @@
     "q90": 6.26
    },
    "learnedVote": 6.21,
-   "learnedPlayProbability": 0.35,
+   "learnedPlayProbability": 0.285,
    "learnedEvents": {
     "gf": 0.0954,
     "rf": 0.0051,
@@ -25778,8 +25778,8 @@
    },
    "quotazione": 1.0,
    "fvm": 4.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 40.0,
+   "lineupSlot": null,
+   "startingProbability": null,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -25970,7 +25970,7 @@
    "appearances": 8,
    "gameweeksElapsed": 13,
    "estimatedVote": 6.03,
-   "playProbability": 0.524,
+   "playProbability": 0.83,
    "events": {
     "gf": 0.091,
     "rf": 0.0007,
@@ -25991,7 +25991,7 @@
     "q90": 6.54
    },
    "learnedVote": 6.21,
-   "learnedPlayProbability": 0.524,
+   "learnedPlayProbability": 0.83,
    "learnedEvents": {
     "gf": 0.0776,
     "rf": 0.0061,
@@ -26032,7 +26032,7 @@
    "quotazione": 8.0,
    "fvm": 18.0,
    "lineupSlot": "titolare",
-   "startingProbability": 60.0,
+   "startingProbability": 95.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -49361,22 +49361,6 @@
     {
      "opzioni": [
       {
-       "player_id": "5520",
-       "giocatore": "Cambiaso",
-       "titolarita_pct": 60,
-       "ruolo": "D"
-      },
-      {
-       "player_id": "6039",
-       "giocatore": "Cabal",
-       "titolarita_pct": 40,
-       "ruolo": "D"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
        "player_id": "4911",
        "giocatore": "Douglas Luiz",
        "titolarita_pct": 51,
@@ -49747,13 +49731,85 @@
  ],
  "news": [
   {
+   "title": "Spence: \"Che sfortuna l'infortunio! Jones mi aiuta, la scelta dell'Inter e non so molto del Frosinone\"",
+   "summary": "L'esterno dell'Inter, Djed Spence, ha parlato in collegamento con CBS Sports dell'inserimento che sta perfezionando nella squadra di Chivu.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/spence-inter-jones-frosinone/",
+   "image": "https://static.sosfanta.com/2026/11/Spence-2-a3476bfaa355.jpg",
+   "date": "2026-12-04T08:00:19+00:00"
+  },
+  {
+   "title": "Chi schierare in difesa alla quattordicesima giornata al fantacalcio: la divisione fascia per fascia",
+   "summary": "Nuova giornata di Serie A e fantacalcio, non possono mancare le indicazioni per i difensori: ecco le nostre fasce e chi schierare, ma anche chi evitare.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/chi-schierare-difesa-fantacalcio-14a-giornata-seriea-consigli-difensori/",
+   "image": "https://static.sosfanta.com/2026/12/Bremer-58d54e3c169e-e1796290695377.jpeg",
+   "date": "2026-12-04T07:40:54+00:00"
+  },
+  {
+   "title": "Douglas Luiz: \"Contento per il gol, essere protagonista è importante! Sull'Europa League...\"",
+   "summary": "Il centrocampista della Juventus Douglas Luiz ha parlato a Mediaset dopo il successo per 2-1 sul Sassuolo in Coppa Italia: le sue dichiarazioni.",
+   "author": "Daniele Burigana",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/douglas-luiz-juventus-sassuolo-coppa-italia-dichiarazioni-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2305827749-8b5764af459a-e1796336406413.jpg",
+   "date": "2026-12-04T07:00:23+00:00"
+  },
+  {
+   "title": "Spalletti: \"Muani impressionante! Vicario, Koop, Luiz, Cabal, Zhegrova e vorrei 3 McKennie\". Come sta Ekhator",
+   "summary": "Le dichiarazioni di Luciano Spalletti ai microfoni di Mediaset e in conferenza stampa dopo la sfida di Coppa Italia tra Juventus e Sassuolo.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/juventus/spalletti-muani-impressionante-vicario-koop-luiz-cabal-zhegrova-e-vorrei-3-mckennie-come-sta-ekhator/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2308123669-b22eab60e0c4-e1796335559774.jpeg",
+   "date": "2026-12-03T23:00:57+00:00"
+  },
+  {
+   "title": "D'Aversa: \"Vi spiego perché Berardi e Thorstvedt erano in tribuna! Come sta Turati\"",
+   "summary": "Roberto D'Aversa ha parlato ai microfoni di Mediaset e in conferenza stampa al termine della sfida di Coppa Italia contro la Juventus.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/sassuolo/daversa-vi-spiego-perche-berardi-e-thostvedt-erano-in-tribuna-su-come-sta-turati/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2308125054-769fcfcb31a9-e1796337879127.jpg",
+   "date": "2026-12-03T22:45:54+00:00"
+  },
+  {
+   "title": "Kolo Muani: \"Errore molto stupido contro il Como! Sono stato male per il rosso, ma i miei compagni...\"",
+   "summary": "Pur senza brillare, la Juve accede ai quarti di finale di Coppa Italia dopo aver battuto 2-1 il Sassuolo, allo Juventus Stadium di Torino.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/kolo-muani-como-juve-rosso-sassuolo/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2307494866-ed8c699d6936-e1796336528894.jpeg",
+   "date": "2026-12-03T22:30:48+00:00"
+  },
+  {
+   "title": "Chi schierare a centrocampo alla quattordicesima giornata al fantacalcio: la divisione fascia per fascia",
+   "summary": "Nuova giornata di Serie A e fantacalcio, non possono mancare le indicazioni per i centrocampisti: ecco le nostre fasce e chi schierare, ma anche chi evitare.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/chi-schierare-centrocampo-14a-giornata-seriea-fantacalcio-consigli/",
+   "image": "https://static.sosfanta.com/2026/12/Moreira-45d5c33777db-e1796290623888.jpeg",
+   "date": "2026-12-03T22:20:56+00:00"
+  },
+  {
    "title": "BREAKING - Juve, problemi per Ekhator e Cabal: doppio cambio obbligato con il Sassuolo in Coppa Italia",
    "summary": "Doppia sostituzione obbligata anche fra le fila dei bianconeri in Juve-Sassuolo. Il tecnico Luciano Spalletti deve sostituire sia Ekhator che Cabal.",
    "author": "Daniele Najjar",
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/news/juve-ekhator-cabal-infortunio-tempi-di-recupero-fantacalcio-coppa-italia-sassuolo/",
    "image": "https://static.sosfanta.com/2026/12/GettyImages-2307489752-09f974981ace-e1796332067751.jpeg",
-   "date": "2026-12-03T21:15:19+00:00"
+   "date": "2026-12-03T22:15:19+00:00"
+  },
+  {
+   "title": "Inter, rumors su Pio Esposito nel mirino del Bayern: la situazione e cosa risulta a Fabrizio Romano",
+   "summary": "Nella giornata di ieri, si è diffusa la notizia di un interesse del Bayern Monaco per Francesco Pio Esposito: ecco che cosa risulta a Fabrizio Romano.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/inter/inter-rumors-su-pio-esposito-nel-mirino-del-bayern-la-situazione-e-cosa-risulta-a-fabrizio-romano/",
+   "image": "https://static.sosfanta.com/2026/11/Pio-Esposito-a7e69767a2b8.jpg",
+   "date": "2026-12-03T22:00:20+00:00"
   },
   {
    "title": "FLASH - Sassuolo, Turati esce in barella: va in ospedale dopo lo scontro con Ekhator, cos'è successo. Muric...",
@@ -49762,7 +49818,16 @@
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/news/sassuolo-turati-infortunio-juve-sassuolo-barella-muric-tempi-di-recupero-fantacalcio/",
    "image": "https://static.sosfanta.com/2026/12/GettyImages-2308130387-cea66f526bd8-e1796331452751.jpeg",
-   "date": "2026-12-03T21:10:25+00:00"
+   "date": "2026-12-03T21:45:25+00:00"
+  },
+  {
+   "title": "Chi schierare in attacco alla quattordicesima giornata al fantacalcio: la divisione fascia per fascia",
+   "summary": "Nuova giornata di Serie A e fantacalcio, non possono mancare le indicazioni per gli attaccanti: ecco le nostre fasce e chi schierare, ma anche chi evitare.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/chi-schierare-fantacalcio-attaccanti-14a-giornata-seriea-consigli/",
+   "image": "https://static.sosfanta.com/2026/12/Varela-3c3973f1ab59-e1796290569807.jpeg",
+   "date": "2026-12-03T21:15:46+00:00"
   },
   {
    "title": "Da Udine - Le ultime sul possibile rientro di Davis! Ancora prudenza con Alaba e un altro giocatore",
@@ -49774,22 +49839,13 @@
    "date": "2026-12-03T21:00:19+00:00"
   },
   {
-   "title": "Chi schierare in attacco alla quattordicesima giornata al fantacalcio: la divisione fascia per fascia",
-   "summary": "Nuova giornata di Serie A e fantacalcio, non possono mancare le indicazioni per gli attaccanti: ecco le nostre fasce e chi schierare, ma anche chi evitare.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/chi-schierare-fantacalcio-attaccanti-14a-giornata-seriea-consigli/",
-   "image": "https://static.sosfanta.com/2026/12/Varela-3c3973f1ab59-e1796290569807.jpeg",
-   "date": "2026-12-03T20:45:46+00:00"
-  },
-  {
    "title": "La preview della quattordicesima giornata al fantacalcio: partita per partita, chi mettere e chi no",
    "summary": "Partita per partita, ecco chi schierare alla quattordicesima giornata al fantacalcio 2026-2027 con la nostra preview con tutti i giocatori.",
    "author": "Francesco Mangiagli",
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/preview-14a-giornata-seriea-campionato-fantacalcio-tutti-consigli-chi-schierare/",
    "image": "https://static.sosfanta.com/2026/12/Frattesi-08b01868e412-e1796295283218.jpeg",
-   "date": "2026-12-03T20:15:05+00:00"
+   "date": "2026-12-03T20:45:05+00:00"
   },
   {
    "title": "Genoa, le condizioni di Ostigard dopo l'operazione: come sta e la data del possibile ritorno in campo",
@@ -50033,78 +50089,6 @@
    "url": "https://www.sosfanta.com/squadra/como/fabregas-formazione-non-cambierei-nulla-ecco-perche-caqueret-diao-come-ho-visto-addai-liberali-fantacalcio/",
    "image": "https://static.sosfanta.com/2026/12/fabregas-acd6ba4c73a9.jpg",
    "date": "2026-12-03T07:15:37+00:00"
-  },
-  {
-   "title": "Romano - Juve, Sorloth è ancora un potenziale candidato per il mercato invernale: cosa risulta",
-   "summary": "La Juve continua a considerare Alexander Sorloth un potenziale candidato per il mercato invernale. Ora è infortunato, ma la Juve su di lui fa ragionamenti da...",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/romano-juve-sorloth-candidato-gennaio/",
-   "image": "https://static.sosfanta.com/202606/5e28ff199e09f2e676adcd1794dbb4aa.jpg",
-   "date": "2026-12-03T07:00:39+00:00"
-  },
-  {
-   "title": "Casi al fanta e cosa fare: da Muani, J. Martinez, Raspadori e De Bruyne a Mina, Dybala, Orsolini e Scamacca",
-   "summary": "Cosa fare al fantacalcio con questi giocatori dopo l'ultimo turno di Serie A: da Kolo Muani, De Bruyne e J. Martinez a Dybala, Orsolini e Scamacca.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/consigli-fantacalcio/casi-fantacalcio-cosa-fare-con-questi-giocatori-kolo-muani-martinez-debruyne-dybala-orsolini-scamacca-mina-raspadori/",
-   "image": "https://static.sosfanta.com/2026/12/Kolo-Muani-e4c6ec95389a-e1796128629522.jpg",
-   "date": "2026-12-02T22:15:54+00:00"
-  },
-  {
-   "title": "Genoa, oggi Ostigard dimesso dall'ospedale: le ultime. Colombo domani operato, per Baldanzi...",
-   "summary": "Come comunicato dal club rossoblu, \"Ostigard osserverà pochi giorni di riposo dopo essere stato dimesso (oggi) dall’Ospedale San Martino",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/genoa-oggi-ostigard-dimesso-colombo-baldanzi/",
-   "image": "https://static.sosfanta.com/202605/41b4f42998b70debd07071eec62a862b.jpg",
-   "date": "2026-12-02T22:00:51+00:00"
-  },
-  {
-   "title": "DAI CAMPI - Novità Tavares, Taylor, Bonny, Malen e Koné! Pavlovic, Belghali, J. Martinez, Ostigard, Kvernadze...",
-   "summary": "Dalle indicazioni della Coppa Italia alle ultime sugli infortunati in vista della 14^ giornata: le novità dai campi di Serie A in ottica fantacalcio.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/dai-campi-novita-taylor-tavares-bonny-kone-malen/",
-   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-02-20-41-05-edd4a036b08c.jpg",
-   "date": "2026-12-02T21:15:58+00:00"
-  },
-  {
-   "title": "Bologna, De Silvestri in gruppo ed esami per Vitik! Cosa filtra verso la sfida con la Roma",
-   "summary": "Gli aggiornamenti sul Bologna a due giorni dalla sfida di campionato contro la Roma: scalpita Darmian che potrebbe essere titolare",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/bologna-vitik-darmian-fantacalcio-palladino/",
-   "image": "https://static.sosfanta.com/2026/12/vitik-e803914c78ef.jpg",
-   "date": "2026-12-02T21:00:32+00:00"
-  },
-  {
-   "title": "Ds Como: “Varela non è un giocatore per noi, vi spiego perché! Fiduciosi su Kean, il rientro…”",
-   "summary": "Nel prepartita di Como-Cremonese di Coppa Italia, Carlalberto Ludi, ds del Como, ha parlato così in vista del mercato di gennaio ai microfoni di Mediaset.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/como/ds-como-varela-non-per-noi-vi-spiego-perche-fiduciosi-kean-rientro/",
-   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-02-20-57-54-04da43eee8f3.jpg",
-   "date": "2026-12-02T20:45:24+00:00"
-  },
-  {
-   "title": "Parma, c'è la data del possibile rientro di Romero! Britschgi, Drobnic e Diego Carlos...",
-   "summary": "Gli aggiornamenti sugli infortunati in casa Parma: le ultime su Britschgi ,Romero e Drobnic verso la sfida al Milan e chi può giocare in difesa",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/parma-rientro-romero-britschgi-drobnic-diego-carlos/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2301130982-a7ebe8061a22-e1794854912964.jpeg",
-   "date": "2026-12-02T20:30:55+00:00"
-  },
-  {
-   "title": "Lazio, le ultimissime sul recupero di Tavares e Taylor tra Atalanta e Roma! Per Sutalo...",
-   "summary": "Arrivano importanti novità sul fronte infortunati in casa Lazio, in vista della partita contro l'Atalanta dell'ex Sarri ma con uno sguardo anche verso il derby",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/lazio-rientro-tavares-taylor-sutalo/",
-   "image": "https://static.sosfanta.com/2026/12/nuno-tavares-f986c6101c46.jpg",
-   "date": "2026-12-02T20:00:59+00:00"
   }
  ],
  "marketDifficulty": {
