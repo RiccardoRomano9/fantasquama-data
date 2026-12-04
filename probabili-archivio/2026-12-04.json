@@ -1,7 +1,7 @@
 {
  "fonte": "sosfanta.com — probabili formazioni serie a",
  "url": "https://www.sosfanta.com/lista-formazioni/probabili-formazioni-serie-a/",
- "scraped_at_utc": "2026-12-04T11:06:27+00:00",
+ "scraped_at_utc": "2026-12-04T16:57:37+00:00",
  "giornata": "2026-12-04T19:45:00.000Z",
  "partite": [
   {
@@ -152,7 +152,7 @@
      {
       "giocatore": "El Azzouzi O.",
       "stato": "infortunato",
-      "nota": "Lesione all’adduttore della coscia sinistra, in dubbio per la 14a."
+      "nota": "Lesione all’adduttore della coscia sinistra, in dubbio per la 15a."
      },
      {
       "giocatore": "Happonen",
@@ -162,7 +162,7 @@
      {
       "giocatore": "Enem",
       "stato": "infortunato",
-      "nota": "Problema al tendine d'Achille, in dubbio per la 14a."
+      "nota": "Problema al tendine d'Achille, in dubbio per la 15a."
      },
      {
       "giocatore": "Holm",
@@ -190,10 +190,10 @@
      },
      {
       "giocatore": "Hermoso",
-      "titolarita_pct": 95
+      "titolarita_pct": 51
      },
      {
-      "giocatore": "Lulli",
+      "giocatore": "Molina N.",
       "titolarita_pct": 51
      },
      {
@@ -217,19 +217,11 @@
       "titolarita_pct": 95
      },
      {
-      "giocatore": "Castro S.",
+      "giocatore": "Malen",
       "titolarita_pct": 51
      }
     ],
     "panchina": [
-     {
-      "giocatore": "Molina N.",
-      "titolarita_pct": 49
-     },
-     {
-      "giocatore": "Malen",
-      "titolarita_pct": 49
-     },
      {
       "giocatore": "Mora",
       "titolarita_pct": 49
@@ -239,15 +231,23 @@
       "titolarita_pct": 49
      },
      {
+      "giocatore": "Lulli",
+      "titolarita_pct": 49
+     },
+     {
+      "giocatore": "Castro S.",
+      "titolarita_pct": 49
+     },
+     {
+      "giocatore": "Balerdi",
+      "titolarita_pct": 49
+     },
+     {
       "giocatore": "De Marzi",
       "titolarita_pct": 5
      },
      {
       "giocatore": "Gollini",
-      "titolarita_pct": 5
-     },
-     {
-      "giocatore": "Balerdi",
       "titolarita_pct": 5
      },
      {
@@ -267,11 +267,11 @@
      {
       "opzioni": [
        {
-        "giocatore": "Castro S.",
+        "giocatore": "Malen",
         "titolarita_pct": 51
        },
        {
-        "giocatore": "Malen",
+        "giocatore": "Castro S.",
         "titolarita_pct": 49
        }
       ]
@@ -303,11 +303,23 @@
      {
       "opzioni": [
        {
-        "giocatore": "Lulli",
+        "giocatore": "Molina N.",
         "titolarita_pct": 51
        },
        {
-        "giocatore": "Molina N.",
+        "giocatore": "Lulli",
+        "titolarita_pct": 49
+       }
+      ]
+     },
+     {
+      "opzioni": [
+       {
+        "giocatore": "Hermoso",
+        "titolarita_pct": 51
+       },
+       {
+        "giocatore": "Balerdi",
         "titolarita_pct": 49
        }
       ]
@@ -326,7 +338,7 @@
      },
      {
       "giocatore": "Vasquez D.",
-      "stato": "infortunato"
+      "stato": "indisponibile"
      }
     ],
     "ufficiale": false
@@ -521,16 +533,6 @@
      {
       "giocatore": "Ciurria",
       "stato": "indisponibile"
-     },
-     {
-      "giocatore": "Maye",
-      "stato": "infortunato",
-      "nota": "Problema fisico, in dubbio per la 14a."
-     },
-     {
-      "giocatore": "Folorunsho",
-      "stato": "infortunato",
-      "nota": "Problema al polpaccio, in dubbio per la 14a."
      },
      {
       "giocatore": "Forson O.",
@@ -874,6 +876,11 @@
       "giocatore": "Birligea",
       "stato": "infortunato",
       "nota": "Lesione del bicipite femorale destro, in dubbio per la 15a."
+     },
+     {
+      "giocatore": "Kvernadze",
+      "stato": "infortunato",
+      "nota": "Risentimento del muscolo peroneo lungo di sinistra, in dubbio per la 15a."
      }
     ],
     "ufficiale": false
@@ -887,7 +894,7 @@
       "titolarita_pct": 95
      },
      {
-      "giocatore": "Bisseck",
+      "giocatore": "Pavard",
       "titolarita_pct": 95
      },
      {
@@ -946,10 +953,6 @@
      },
      {
       "giocatore": "Martinez Jo.",
-      "titolarita_pct": 5
-     },
-     {
-      "giocatore": "Pavard",
       "titolarita_pct": 5
      },
      {
@@ -1025,14 +1028,19 @@
     ],
     "indisponibili": [
      {
-      "giocatore": "Calhanoglu",
-      "stato": "infortunato",
-      "nota": "Risentimento muscolare ai flessori della coscia destra, in dubbio per la 16a."
-     },
-     {
       "giocatore": "Bastoni",
       "stato": "infortunato",
       "nota": "Risentimento al quadricipite della coscia sinistra, in dubbio per la 16a."
+     },
+     {
+      "giocatore": "Bisseck",
+      "stato": "infortunato",
+      "nota": "Problema alla caviglia, in dubbio per la 15a."
+     },
+     {
+      "giocatore": "Calhanoglu",
+      "stato": "infortunato",
+      "nota": "Risentimento muscolare ai flessori della coscia destra, in dubbio per la 16a."
      }
     ],
     "ufficiale": false
@@ -1132,24 +1140,24 @@
      {
       "opzioni": [
        {
-        "giocatore": "Zambo Anguissa",
-        "titolarita_pct": 51
-       },
-       {
-        "giocatore": "Marin R.",
-        "titolarita_pct": 49
-       }
-      ]
-     },
-     {
-      "opzioni": [
-       {
         "giocatore": "Politano",
         "titolarita_pct": 70
        },
        {
         "giocatore": "Neres",
         "titolarita_pct": 30
+       }
+      ]
+     },
+     {
+      "opzioni": [
+       {
+        "giocatore": "Zambo Anguissa",
+        "titolarita_pct": 51
+       },
+       {
+        "giocatore": "Marin R.",
+        "titolarita_pct": 49
        }
       ]
      },
@@ -1197,7 +1205,7 @@
      {
       "giocatore": "De Bruyne",
       "stato": "infortunato",
-      "nota": "Affaticamento muscolare, in dubbio per la 14a."
+      "nota": "Affaticamento muscolare, in dubbio per la 15a."
      },
      {
       "giocatore": "Meret",
@@ -1222,7 +1230,7 @@
      },
      {
       "giocatore": "Dembelè A.",
-      "titolarita_pct": 51
+      "titolarita_pct": 95
      },
      {
       "giocatore": "Gaspar K.",
@@ -1258,10 +1266,14 @@
      },
      {
       "giocatore": "Monteiro J.",
-      "titolarita_pct": 95
+      "titolarita_pct": 55
      }
     ],
     "panchina": [
+     {
+      "giocatore": "Fatah",
+      "titolarita_pct": 45
+     },
      {
       "giocatore": "Stulic",
       "titolarita_pct": 45
@@ -1283,10 +1295,6 @@
       "titolarita_pct": 5
      },
      {
-      "giocatore": "Gandelman",
-      "titolarita_pct": 5
-     },
-     {
       "giocatore": "Gorter",
       "titolarita_pct": 5
      },
@@ -1303,11 +1311,11 @@
      {
       "opzioni": [
        {
-        "giocatore": "Geubbels",
+        "giocatore": "Monteiro J.",
         "titolarita_pct": 55
        },
        {
-        "giocatore": "Stulic",
+        "giocatore": "Fatah",
         "titolarita_pct": 45
        }
       ]
@@ -1315,12 +1323,12 @@
      {
       "opzioni": [
        {
-        "giocatore": "Dembelè A.",
-        "titolarita_pct": 51
+        "giocatore": "Geubbels",
+        "titolarita_pct": 55
        },
        {
-        "giocatore": "Ndaba",
-        "titolarita_pct": 49
+        "giocatore": "Stulic",
+        "titolarita_pct": 45
        }
       ]
      }
@@ -1350,13 +1358,18 @@
       "nota": "Lesione di primo grado al bicipite femorale della coscia destra, in dubbio per la 16a."
      },
      {
+      "giocatore": "Tiago Gabriel",
+      "stato": "infortunato",
+      "nota": "Problema al ginocchio, in dubbio per la 15a."
+     },
+     {
       "giocatore": "Veiga D.",
       "stato": "squalificato"
      },
      {
-      "giocatore": "Fatah",
+      "giocatore": "Gandelman",
       "stato": "infortunato",
-      "nota": "Problema muscolare, in dubbio per la 14a."
+      "nota": "Problema alla schiena, in dubbio per la 15a."
      }
     ],
     "ufficiale": false
@@ -2151,6 +2164,11 @@
      {
       "giocatore": "Kolo Muani",
       "stato": "squalificato"
+     },
+     {
+      "giocatore": "Cabal",
+      "stato": "infortunato",
+      "nota": "Intervento chirurgico per disinserzione parziale del tendine del muscolo lungo adduttore. in dubbio per la 27a."
      }
     ],
     "ufficiale": false
@@ -2226,10 +2244,6 @@
       "titolarita_pct": 5
      },
      {
-      "giocatore": "Zanoli",
-      "titolarita_pct": 5
-     },
-     {
       "giocatore": "Chakvetadze",
       "titolarita_pct": 5
      },
@@ -2283,12 +2297,17 @@
      {
       "giocatore": "Davis K.",
       "stato": "infortunato",
-      "nota": "Problema muscolare, in dubbio per la 14a."
+      "nota": "Lesione al bicipite femorale destro, in dubbio per la 17a."
      },
      {
       "giocatore": "Piotrowski",
       "stato": "infortunato",
       "nota": "Trauma distrattivo al polpaccio sinistro, in dubbio per la 16a."
+     },
+     {
+      "giocatore": "Zanoli",
+      "stato": "infortunato",
+      "nota": "Lesione all’adduttore sinistro, in dubbio per la 16a."
      }
     ],
     "ufficiale": false
@@ -2327,7 +2346,7 @@
      },
      {
       "giocatore": "Jashari",
-      "titolarita_pct": 95
+      "titolarita_pct": 51
      },
      {
       "giocatore": "Moreira",
@@ -2347,6 +2366,10 @@
      }
     ],
     "panchina": [
+     {
+      "giocatore": "Modric",
+      "titolarita_pct": 49
+     },
      {
       "giocatore": "Pavlovic",
       "titolarita_pct": 45
@@ -2394,6 +2417,18 @@
        {
         "giocatore": "Cissè A.",
         "titolarita_pct": 40
+       }
+      ]
+     },
+     {
+      "opzioni": [
+       {
+        "giocatore": "Jashari",
+        "titolarita_pct": 51
+       },
+       {
+        "giocatore": "Modric",
+        "titolarita_pct": 49
        }
       ]
      },
@@ -2502,14 +2537,6 @@
       "titolarita_pct": 45
      },
      {
-      "giocatore": "Almqvist",
-      "titolarita_pct": 5
-     },
-     {
-      "giocatore": "Bernabè",
-      "titolarita_pct": 5
-     },
-     {
       "giocatore": "Corvi",
       "titolarita_pct": 5
      },
@@ -2519,6 +2546,14 @@
      },
      {
       "giocatore": "Diego Carlos",
+      "titolarita_pct": 5
+     },
+     {
+      "giocatore": "Almqvist",
+      "titolarita_pct": 5
+     },
+     {
+      "giocatore": "Bernabè",
       "titolarita_pct": 5
      },
      {
@@ -3030,6 +3065,10 @@
       "titolarita_pct": 49
      },
      {
+      "giocatore": "De Gea",
+      "titolarita_pct": 49
+     },
+     {
       "giocatore": "Beto",
       "titolarita_pct": 40
      },
@@ -3103,6 +3142,18 @@
        },
        {
         "giocatore": "Valdepenas",
+        "titolarita_pct": 49
+       }
+      ]
+     },
+     {
+      "opzioni": [
+       {
+        "giocatore": "Christensen O.",
+        "titolarita_pct": 51
+       },
+       {
+        "giocatore": "De Gea",
         "titolarita_pct": 49
        }
       ]
@@ -3275,7 +3326,7 @@
      {
       "giocatore": "Kofler",
       "stato": "infortunato",
-      "nota": "Infortunio al ginocchio destro, in dubbio per la 14a."
+      "nota": "Infortunio al ginocchio destro, in dubbio per la 15a."
      }
     ],
     "ufficiale": false
