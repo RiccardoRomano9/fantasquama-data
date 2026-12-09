@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-09T21:24:18+00:00",
+ "generatedAt": "2026-12-09T23:25:26+00:00",
  "season": "2026-27",
  "gameweek": 15,
- "note": "Stime calcolate con la sola storia precedente alla giornata 15 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento. Probabilita' partita aggiornate con le quote 1X2 (10 partite).",
+ "note": "Stime calcolate con la sola storia precedente alla giornata 15 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento.",
  "players": [
   {
    "id": "7484",
@@ -2154,7 +2154,7 @@
    "appearances": 12,
    "gameweeksElapsed": 14,
    "estimatedVote": 6.23,
-   "playProbability": 0.349,
+   "playProbability": 0.829,
    "events": {
     "gf": 0.7859,
     "rf": 0.005,
@@ -2175,7 +2175,7 @@
     "q90": 10.82
    },
    "learnedVote": 6.53,
-   "learnedPlayProbability": 0.349,
+   "learnedPlayProbability": 0.829,
    "learnedEvents": {
     "gf": 0.4969,
     "rf": 0.0101,
@@ -2216,8 +2216,8 @@
    },
    "quotazione": 17.0,
    "fvm": 105.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 40.0,
+   "lineupSlot": "titolare",
+   "startingProbability": 95.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -4285,7 +4285,7 @@
    "appearances": 8,
    "gameweeksElapsed": 14,
    "estimatedVote": 6.23,
-   "playProbability": 0.524,
+   "playProbability": 0.829,
    "events": {
     "gf": 1.3795,
     "rf": 0.0069,
@@ -4306,7 +4306,7 @@
     "q90": 13.23
    },
    "learnedVote": 6.44,
-   "learnedPlayProbability": 0.524,
+   "learnedPlayProbability": 0.829,
    "learnedEvents": {
     "gf": 0.2982,
     "rf": 0.0254,
@@ -4348,7 +4348,7 @@
    "quotazione": 33.0,
    "fvm": 361.0,
    "lineupSlot": "titolare",
-   "startingProbability": 60.0,
+   "startingProbability": 95.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -6579,7 +6579,7 @@
    "appearances": 13,
    "gameweeksElapsed": 14,
    "estimatedVote": 6.3,
-   "playProbability": 0.524,
+   "playProbability": 0.0,
    "events": {
     "gf": 0.9003,
     "rf": 0.0046,
@@ -6600,7 +6600,7 @@
     "q90": 13.41
    },
    "learnedVote": 6.62,
-   "learnedPlayProbability": 0.524,
+   "learnedPlayProbability": 0.0,
    "learnedEvents": {
     "gf": 0.5277,
     "rf": 0.0243,
@@ -6641,9 +6641,9 @@
    },
    "quotazione": 28.0,
    "fvm": 249.0,
-   "lineupSlot": "titolare",
-   "startingProbability": 60.0,
-   "status": null,
+   "lineupSlot": "indisponibile",
+   "startingProbability": 0.0,
+   "status": "infortunato",
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -49866,38 +49866,6 @@
     {
      "opzioni": [
       {
-       "player_id": "4871",
-       "giocatore": "Thuram",
-       "titolarita_pct": 60,
-       "ruolo": "A"
-      },
-      {
-       "player_id": "7071",
-       "giocatore": "Esposito F.P.",
-       "titolarita_pct": 40,
-       "ruolo": "A"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "2764",
-       "giocatore": "Martinez L.",
-       "titolarita_pct": 60,
-       "ruolo": "A"
-      },
-      {
-       "player_id": "7071",
-       "giocatore": "Esposito F.P.",
-       "titolarita_pct": 40,
-       "ruolo": "A"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
        "player_id": "2529",
        "giocatore": "Mkhitaryan",
        "titolarita_pct": 51,
@@ -50315,13 +50283,58 @@
  ],
  "news": [
   {
+   "title": "Chivu: \"Thuram? Speriamo bene, come sta e cos'ha sentito! Molto contenti di Stankovic, il rigore...\"",
+   "summary": "Cristian Chivu commenta il risultato finale di Borussia Dortmund-Inter e si sofferma anche su alcuni singoli: ecco le parole dell'allenatore nerazzurro",
+   "author": "Alessandro Cosattini",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/inter/chivu-dortmund-inter-post-partita-champions-parole/",
+   "image": "https://static.sosfanta.com/2026/12/Chivu-b0ab8fbe050c-e1796810025662.jpeg",
+   "date": "2026-12-09T23:00:56+00:00"
+  },
+  {
+   "title": "FLASH - Inter, piove sul bagnato: stop anche per Thuram e c'è preoccupazione, cos’è successo",
+   "summary": "Altro problema in casa Inter: problema fisico per Marcus Thuram, costretto al cambio forzato nel corso del match contro il Borussia Dortmund",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/flash-inter-piove-sul-bagnato-stop-anche-per-thuram-e-ce-preoccupazione-cose-successo/",
+   "image": "https://static.sosfanta.com/2026/12/thurma-ea8778915eaa.jpg",
+   "date": "2026-12-09T22:45:14+00:00"
+  },
+  {
+   "title": "Dimarco: \"Inter forte ma va dimostrato sul campo, non a parole! Frosinone e il rigore di oggi...\"",
+   "summary": "Le parole di Federico Dimarco a Prime Video dopo il KO dell'Inter contro il Borussia Dortmund in Champions League: le sue dichiarazioni",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/dimarco-inter-parole-dortmund-prime/",
+   "image": "https://static.sosfanta.com/2026/12/dimarco-8514cfcd29ee.jpg",
+   "date": "2026-12-09T22:30:23+00:00"
+  },
+  {
    "title": "Fabregas: “Douvikas non si sentiva bene per giocarla tutta, come sta ora! Nico Paz e così ho visto Diao\"",
    "summary": "Cesc Fabregas commenta il risultato finale di Real Betis-Como e si sofferma anche su alcuni singoli: ecco le parole dell'allenatore a Sky e in conferenza.",
    "author": "Alessandro Cosattini",
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/squadra/como/fabregas-betis-como-champions-league-parole-post-partita/",
    "image": "https://static.sosfanta.com/2026/12/Fabregas-50d31c50a448-e1796810188427.jpeg",
-   "date": "2026-12-09T21:05:33+00:00"
+   "date": "2026-12-09T22:15:33+00:00"
+  },
+  {
+   "title": "Torino, migliorano le condizioni di Cacciamani: cosa filtra sul recupero per l'Inter",
+   "summary": "Migliorano le condizioni di Alessio Cacciamani dopo l'infortunio muscolare: le possibilità di recupero in vista della sfida contro l'Inter.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/torino/torino-migliorano-condizioni-cacciamani-cosa-filtra-sul-recupero-per-inter-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2306250771-43ac91118175-e1795891659307.jpeg",
+   "date": "2026-12-09T22:00:31+00:00"
+  },
+  {
+   "title": "ULTIM'ORA - Inter, tegola a centrocampo: si ferma Zielinski col Dortmund, le sue condizioni",
+   "summary": "Continua l'emergenza in casa Inter, con un nuovo stop contro il Borussia Dortmund in Champions League: a fermarsi stavolta è Piotr Zielinski.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/inter/ultimora-inter-si-ferma-zielinski-dortmund-condizioni/",
+   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-09-21-25-39-6710441ac80c.jpg",
+   "date": "2026-12-09T21:45:12+00:00"
   },
   {
    "title": "Sassuolo, come sono cambiate le gerarchie per S. Esposito: la posizione di D'Aversa e lo scenario per gennaio",
@@ -50331,15 +50344,6 @@
    "url": "https://www.sosfanta.com/squadra/sassuolo/sassuolo-come-sono-cambiate-gerarchie-per-sebastiano-esposito-posizione-daversa-scenario-per-gennaio-fantacalcio/",
    "image": "https://static.sosfanta.com/2026/09/Seba-Esposito-ba9764447c14-e1789335635180.png",
    "date": "2026-12-09T21:00:09+00:00"
-  },
-  {
-   "title": "ULTIM'ORA - Inter, tegola a centrocampo: si ferma Zielinski col Dortmund, le sue condizioni",
-   "summary": "Continua l'emergenza in casa Inter, con un nuovo stop contro il Borussia Dortmund in Champions League: a fermarsi stavolta è Piotr Zielinski.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/inter/ultimora-inter-si-ferma-zielinski-dortmund-condizioni/",
-   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-09-21-25-39-6710441ac80c.jpg",
-   "date": "2026-12-09T20:45:12+00:00"
   },
   {
    "title": "BREAKING - Roma, stop in allenamento per Mancini: le sue condizioni e cosa filtra verso il derby",
@@ -50637,42 +50641,6 @@
    "url": "https://www.sosfanta.com/news/mckennie-futuro-mercato-juve-yildiz-elkann/",
    "image": "https://static.sosfanta.com/2026/10/McKennie-d89e7c31048e-e1792063091534.jpeg",
    "date": "2026-12-09T08:00:00+00:00"
-  },
-  {
-   "title": "Allegri: \"Hojlund? Ogni tanto un po’ di casino ci vuole! Il futuro di De Bruyne e l'incontro con De Laurentiis...\"",
-   "summary": "Le parole di Massimiliano Allgri al termine di Napoli-Bruges, match valido per la sesta giornata della League Phase di Champions",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/allegri-napoli-bruges-champions-fantacalcio-hojlund-esultanza-debruyne-delaurentiis/",
-   "image": "https://static.sosfanta.com/2026/12/Allegri-1e20aa8086e0-e1796763734751.jpg",
-   "date": "2026-12-09T07:30:05+00:00"
-  },
-  {
-   "title": "Tresoldi capocannoniere in Champions: \"Sapete che squadra tifo in Serie A! Un mio arrivo in Italia a gennaio...\"",
-   "summary": "Segna ancora Nicolò Tresoldi, anche contro il Napoli: queste le sue parole sul futuro e su un possibile approdo in Serie A.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/milan/tresoldi-capocannoniere-champions-arrivo-seriea-gennaio-fede-calcistica/",
-   "image": "https://static.sosfanta.com/2026/12/Tresoldi-df9bd9db6a84-e1796769524139.jpg",
-   "date": "2026-12-09T07:00:05+00:00"
-  },
-  {
-   "title": "Gasperini: “Gestisco così Dybala e Soulé! Koné, Cristante, Pisilli e da stanotte penso al derby”",
-   "summary": "Le parole di Gian Piero Gasperini dopo Roma-Sporting, match valido per la sesta giornata della League Phase di Champions",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/gasperini-roma-sporting-conferenza-sky-fantacalcio-malen-dybala-soule-kone-cristante-pisilli-de-roon/",
-   "image": "https://static.sosfanta.com/2026/12/Gasperini-26178553d040-e1796763813940.jpg",
-   "date": "2026-12-08T23:00:40+00:00"
-  },
-  {
-   "title": "Hojlund fa chiarezza: \"Vi spiego verso chi era la mia esultanza! Cosa mi dice Allegri ogni giorno\"",
-   "summary": "A Sky Sport, Rasmus Hojlund ha parlato così della vittoria del Napoli contro il Club Brugge in Champions League e della sua esultanza dopo il gol.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/napoli/hojlund-esultanza-napoli-brugge-spiegazione/",
-   "image": "https://static.sosfanta.com/2026/10/GettyImages-2301197267-1-3b968b45ed56-e1793197512677.jpg",
-   "date": "2026-12-08T22:30:06+00:00"
   }
  ],
  "marketDifficulty": {
