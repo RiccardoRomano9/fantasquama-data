@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T23:44:54+00:00",
+ "generatedAt": "2026-12-14T01:45:01+00:00",
  "season": "2026-27",
  "gameweek": 15,
  "note": "Stime calcolate con la sola storia precedente alla giornata 15 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento.",
@@ -7876,7 +7876,7 @@
    "appearances": 10,
    "gameweeksElapsed": 14,
    "estimatedVote": 6.14,
-   "playProbability": 0.285,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0378,
     "rf": 0.0035,
@@ -7897,7 +7897,7 @@
     "q90": 6.23
    },
    "learnedVote": 6.16,
-   "learnedPlayProbability": 0.285,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.0542,
     "rf": 0.0026,
@@ -7938,8 +7938,8 @@
    },
    "quotazione": 7.0,
    "fvm": 11.0,
-   "lineupSlot": null,
-   "startingProbability": null,
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -24505,7 +24505,7 @@
    "appearances": 1,
    "gameweeksElapsed": 14,
    "estimatedVote": 5.84,
-   "playProbability": 0.0,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0252,
     "rf": 0.0003,
@@ -24526,7 +24526,7 @@
     "q90": 6.0
    },
    "learnedVote": 5.86,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.0291,
     "rf": 0.0012,
@@ -24567,9 +24567,9 @@
    },
    "quotazione": 1.0,
    "fvm": 2.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "indisponibile",
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -25456,7 +25456,7 @@
    "appearances": 9,
    "gameweeksElapsed": 14,
    "estimatedVote": 6.03,
-   "playProbability": 0.044,
+   "playProbability": 0.35,
    "events": {
     "gf": 0.0669,
     "rf": 0.0009,
@@ -25477,7 +25477,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.11,
-   "learnedPlayProbability": 0.044,
+   "learnedPlayProbability": 0.35,
    "learnedEvents": {
     "gf": 0.0677,
     "rf": 0.0027,
@@ -25519,7 +25519,7 @@
    "quotazione": 6.0,
    "fvm": 18.0,
    "lineupSlot": "panchina",
-   "startingProbability": 5.0,
+   "startingProbability": 40.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -39926,7 +39926,7 @@
    "appearances": 12,
    "gameweeksElapsed": 14,
    "estimatedVote": 6.09,
-   "playProbability": 0.83,
+   "playProbability": 0.524,
    "events": {
     "gf": 0.0906,
     "rf": 0.0007,
@@ -39947,7 +39947,7 @@
     "q90": 7.24
    },
    "learnedVote": 6.31,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.524,
    "learnedEvents": {
     "gf": 0.0713,
     "rf": 0.0028,
@@ -39989,7 +39989,7 @@
    "quotazione": 8.0,
    "fvm": 19.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 60.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -49892,6 +49892,22 @@
    "formation": "4-2-3-1",
    "isOfficial": false,
    "ballottaggi": [
+    {
+     "opzioni": [
+      {
+       "player_id": "554",
+       "giocatore": "Zappacosta",
+       "titolarita_pct": 60,
+       "ruolo": "D"
+      },
+      {
+       "player_id": "7219",
+       "giocatore": "Bernasconi",
+       "titolarita_pct": 40,
+       "ruolo": "D"
+      }
+     ]
+    },
     {
      "opzioni": [
       {
