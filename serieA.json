@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T01:45:01+00:00",
+ "generatedAt": "2026-12-14T14:32:53+00:00",
  "season": "2026-27",
  "gameweek": 15,
  "note": "Stime calcolate con la sola storia precedente alla giornata 15 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento.",
@@ -5790,7 +5790,7 @@
    "appearances": 0,
    "gameweeksElapsed": 12,
    "estimatedVote": 6.05,
-   "playProbability": 0.044,
+   "playProbability": 0.0,
    "events": {
     "gf": 0.0868,
     "rf": 0.0044,
@@ -5811,7 +5811,7 @@
     "q90": 6.0
    },
    "learnedVote": 5.89,
-   "learnedPlayProbability": 0.044,
+   "learnedPlayProbability": 0.0,
    "learnedEvents": {
     "gf": 0.1703,
     "rf": 0.0065,
@@ -5850,9 +5850,9 @@
    },
    "quotazione": 1.0,
    "fvm": 3.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 5.0,
-   "status": null,
+   "lineupSlot": "indisponibile",
+   "startingProbability": 0.0,
+   "status": "indisponibile",
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": false
@@ -7269,7 +7269,7 @@
    "appearances": 1,
    "gameweeksElapsed": 14,
    "estimatedVote": 6.18,
-   "playProbability": 0.0,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.3593,
     "rf": 0.0076,
@@ -7290,7 +7290,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.4,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.2243,
     "rf": 0.1728,
@@ -7331,9 +7331,9 @@
    },
    "quotazione": 22.0,
    "fvm": 100.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -12374,7 +12374,7 @@
    "appearances": 13,
    "gameweeksElapsed": 14,
    "estimatedVote": 6.22,
-   "playProbability": 0.831,
+   "playProbability": 0.446,
    "events": {
     "gf": 0.125,
     "rf": 0.0079,
@@ -12395,7 +12395,7 @@
     "q90": 6.56
    },
    "learnedVote": 6.45,
-   "learnedPlayProbability": 0.831,
+   "learnedPlayProbability": 0.446,
    "learnedEvents": {
     "gf": 0.0708,
     "rf": 0.1558,
@@ -12437,7 +12437,7 @@
    "quotazione": 12.0,
    "fvm": 46.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 51.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -21581,7 +21581,7 @@
    "appearances": 12,
    "gameweeksElapsed": 14,
    "estimatedVote": 6.08,
-   "playProbability": 0.446,
+   "playProbability": 0.429,
    "events": {
     "gf": 0.174,
     "rf": 0.0078,
@@ -21602,7 +21602,7 @@
     "q90": 7.86
    },
    "learnedVote": 6.26,
-   "learnedPlayProbability": 0.446,
+   "learnedPlayProbability": 0.429,
    "learnedEvents": {
     "gf": 0.1396,
     "rf": 0.0065,
@@ -21643,8 +21643,8 @@
    },
    "quotazione": 10.0,
    "fvm": 40.0,
-   "lineupSlot": "titolare",
-   "startingProbability": 51.0,
+   "lineupSlot": "panchina",
+   "startingProbability": 49.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -23486,7 +23486,7 @@
    "appearances": 12,
    "gameweeksElapsed": 14,
    "estimatedVote": 6.35,
-   "playProbability": 0.429,
+   "playProbability": 0.446,
    "events": {
     "gf": 0.1611,
     "rf": 0.0067,
@@ -23507,7 +23507,7 @@
     "q90": 6.43
    },
    "learnedVote": 6.69,
-   "learnedPlayProbability": 0.429,
+   "learnedPlayProbability": 0.446,
    "learnedEvents": {
     "gf": 0.1484,
     "rf": 0.0034,
@@ -23548,8 +23548,8 @@
    },
    "quotazione": 7.0,
    "fvm": 18.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 49.0,
+   "lineupSlot": "titolare",
+   "startingProbability": 51.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -49911,6 +49911,22 @@
     {
      "opzioni": [
       {
+       "player_id": "5792",
+       "giocatore": "Ederson D.S.",
+       "titolarita_pct": 51,
+       "ruolo": "C"
+      },
+      {
+       "player_id": "2077",
+       "giocatore": "Pasalic",
+       "titolarita_pct": 49,
+       "ruolo": "C"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
        "player_id": "1850",
        "giocatore": "Kessiè",
        "titolarita_pct": 51,
@@ -49927,14 +49943,14 @@
     {
      "opzioni": [
       {
-       "player_id": "6844",
-       "giocatore": "Rowe",
+       "player_id": "5422",
+       "giocatore": "Zalewski",
        "titolarita_pct": 51,
        "ruolo": "C"
       },
       {
-       "player_id": "5422",
-       "giocatore": "Zalewski",
+       "player_id": "6844",
+       "giocatore": "Rowe",
        "titolarita_pct": 49,
        "ruolo": "C"
       }
@@ -50045,13 +50061,130 @@
  ],
  "news": [
   {
-   "title": "Gila: \"Ora sto bene! Scudetto? Il pensiero c'è nella testa, ma non ce l'abbiamo molto presente perché...\"",
-   "summary": "Mario Gila è stato intervistato da DAZN dopo il pareggio contro il Napoli. Queste le dichiarazioni del difensore del Milan.",
+   "title": "Napoli al lavoro dopo il pareggio contro il Milan: il report sull'allenamento e le ultime su Neres",
+   "summary": "Napoli al lavoro dopo il pareggio del Maradona contro il Milan: ecco le ultime su David Neres.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/napoli/napoli-allenamento-report-neres-condizioni/",
+   "image": "https://static.sosfanta.com/202605/d36d052d6ddb6a203ab9fb822e0ff4b1.jpg",
+   "date": "2026-12-14T14:00:25+00:00"
+  },
+  {
+   "title": "Inter, ecco la posizione del club sulla panchina e sul futuro di Chivu: cosa risulta a Fabrizio Romano",
+   "summary": "il 3-3 di ieri contro il Torino a San Siro ha messo al centro delle polemiche anche Cristian Chivu, dati i grandi problemi difensivi della sua squadra.",
    "author": "Marco Astori",
    "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/gila-ora-sto-bene-scudetto-pensiero/",
-   "image": "https://static.sosfanta.com/2026/12/Gila-ba8d3e2f70ed-e1796986779975.jpg",
-   "date": "2026-12-13T22:30:55+00:00"
+   "url": "https://www.sosfanta.com/squadra/inter/inter-posizione-panchina-futuro-chivu-fabrizio-romano/",
+   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-14-12-38-34-b29954a15b52-e1797248341874.jpg",
+   "date": "2026-12-14T13:55:55+00:00"
+  },
+  {
+   "title": "BREAKING - Juve, i convocati di Spalletti per la sfida col Monza: ecco la decisione su Kenan Yildiz",
+   "summary": "Riecco finalmente Kenan Yildiz nella Juventus: il fantasista turco ha smaltito del tutto l'infortunio ed è ufficialmente convocato per stasera.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/juventus/breaking-juve-convocati-decisione-kenan-yildiz/",
+   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-14-09-07-12-e28e7f3d0fb5.jpg",
+   "date": "2026-12-14T13:45:31+00:00"
+  },
+  {
+   "title": "Le probabili formazioni dei posticipi: da Varela, Kessie e Conceicao a Rowe, El Shaarawy, Thiam, Ederson e Kelly",
+   "summary": "Le probabili formazioni dei posticipi: da Varela, Kessie e Conceicao a Rowe, El Shaarawy, Thiam, Ederson e Kelly.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/probabili-formazioni-dei-posticipi-da-varela-kessie-conceicao-rowe-elshaarawy-thiam-ederson-kelly-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-14-10-23-27-43c589bd225d.jpg",
+   "date": "2026-12-14T13:15:26+00:00"
+  },
+  {
+   "title": "Torino, Perri ha lasciato San Siro zoppicando: le condizioni del ginocchio e la decisione sugli esami",
+   "summary": "Torino, apprensione per le condizioni di Lucas Perri dopo lo scontro con Barella: le ultime da Tuttosport e la decisione sugli esami strumentali.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/torino/torino-perri-ha-lasciato-san-siro-zoppicando-cosa-filtra-sulle-condizioni-del-ginocchio-esami-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/11/Perri-8e3785f16e17-e1793867514806.jpg",
+   "date": "2026-12-14T13:00:48+00:00"
+  },
+  {
+   "title": "Bologna, cosa filtra sulle condizioni di Ferguson in attesa degli esami: quanto rischia di stare fuori",
+   "summary": "Oggi gli esami strumentali per Lewis Ferguson dopo l'infortunio contro il Como: secondo il Corriere dello Sport, il centrocampista rischia un mese di stop.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/bologna/bologna-cosa-filtra-condizioni-lewis-ferguson-attesa-esami-quanto-rischia-stare-fuori-infortunati-fantacalcio/",
+   "image": "https://static.sosfanta.com/202605/abacb7431241ac9d218176c61274b1b5-scaled-e1778502447540.jpg",
+   "date": "2026-12-14T12:00:25+00:00"
+  },
+  {
+   "title": "NEWS - Stop per Diouf e Perri! Bisseck, Molina, Beukema, Valdepenas, Goncalves, Ferguson e come sta KDB",
+   "summary": "Oggi si chiude la 15a giornata di Serie A: arrivano però importanti novità sugli infortunati delle varie squadre. Eccole in ottica fantacalcio.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/probabili-formazioni/infortunati/news-stop-perri-diouf-bisseck-molina-beukema-valdepenas-goncalves-ferguson-come-sta-de-bruyne/",
+   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-14-08-21-06-7b3c47ccb6cb.jpg",
+   "date": "2026-12-14T11:45:11+00:00"
+  },
+  {
+   "title": "De Bruyne, la conferma dell'allenatore del PSV: \"Ho già parlato con Kevin, non so se la trattativa possa...\"",
+   "summary": "Peter Bosz, allenatore del PSV Eindhoven, conferma i contatti con Kevin De Bruyne e risponde sulla possibile chiusura della trattativa prima di Natale.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/napoli/debruyne-la-conferma-allenatore-del-psv-ho-gia-parlato-con-kevin-trattativa-possa-mercato-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/11/De-Bruyne-ebd8fa4465ed-e1795255303323.jpeg",
+   "date": "2026-12-14T11:30:44+00:00"
+  },
+  {
+   "title": "Roma, emergenza sulle fasce dopo lo stop di Molina: l'entità del problema e gli esami previsti",
+   "summary": "Emergenza sulle fasce per Gasperini dopo l'infortunio di Molina nel derby: attesi nuovi esami per chiarire l'entità del problema muscolare.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/roma/roma-emergenza-sulle-fasce-dopo-lo-stop-molina-cosa-filtra-sulle-sue-condizioni-esami-previsti-infortunati-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/09/Molina-3b268527c113-e1789834691135.jpg",
+   "date": "2026-12-14T11:00:42+00:00"
+  },
+  {
+   "title": "Amorim: \"A Ramos manca la fame? Dipende, vi spiego! Voglio vincere lo Scudetto, ma devo dire...\"",
+   "summary": "Ruben Amorim ha parlato in conferenza stampa dopo Napoli-Milan: tutte le dichiarazioni del tecnico rossonero e le indicazioni per il fantacalcio.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/milan/amorim-ramos-manca-la-fame-dipende-vi-spiego-scudetto/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2308575016-e272175b4a7e-e1796921687802.jpg",
+   "date": "2026-12-14T10:15:47+00:00"
+  },
+  {
+   "title": "Napoli, occhi puntati su De Bruyne e Beukema dopo il Milan: le condizioni e cosa filtra sugli infortuni",
+   "summary": "Napoli, da valutare le condizioni di De Bruyne e Beukema dopo il Milan: le ultime sui due infortuni e gli accertamenti previsti nelle prossime ore.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/napoli/napoli-occhi-puntati-su-debruyne-beukema-dopo-milan-condizioni-cosa-filtra-sugli-infortuni-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/11/De-Bruyne-0ad3ecc85d9c-e1795510448474.jpeg",
+   "date": "2026-12-14T10:00:14+00:00"
+  },
+  {
+   "title": "Allegri vs Dazn, il video: prima urla mentre parla Amorim, poi saluta così Diletta Leotta",
+   "summary": "L'allenatore del Napoli Max Allegri si è rifiutato di rispondere alle domande dei colleghi di Dazn poichè ha ritenuto eccessiva l'attesa di 16 minuti.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/video/allegri-vs-dazn-il-video-prima-urla-mentre-parla-amorim-poi-saluta-cosi-diletta-leotta/",
+   "image": "https://static.sosfanta.com/2026/12/ea7ebaaa286c79d7648ca0b630403d95-24efd42c2b15.jpg",
+   "date": "2026-12-14T09:32:54+00:00"
+  },
+  {
+   "title": "Inter, la multa e la decisione su Bisseck dopo l'incidente! E occhio alle condizioni di Diouf",
+   "summary": "La Gazzetta dello Sport fa il punto sulla situazione di Bisseck dopo l'incidente stradale e sulle condizioni di Diouf dopo il problema muscolare.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/inter/inter-la-multa-decisione-su-bisseck-dopo-incidente-occhio-alle-condizioni-diouf-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2309055533-de9cc1bc12a9-e1797157278716.jpeg",
+   "date": "2026-12-14T09:00:51+00:00"
+  },
+  {
+   "title": "Moretto - Milan ascolterà offerte per Estupinan a gennaio: chi è interessato a lui! E per Comotto...",
+   "summary": "Occhio al futuro di Pervis Estupinan, che torna ad essere in uscita dal Milan nel mercato di gennaio. Ecco il punto da Matteo Moretto.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/moretto-milan-ascoltera-offerte-estupinan/",
+   "image": "https://static.sosfanta.com/202601/cdd04b4d0389d105f0d29ac7aaf1f64c-e1769622871374.jpeg",
+   "date": "2026-12-14T08:00:07+00:00"
   },
   {
    "title": "Allegri: \"De Bruyne meraviglioso e ho parlato con Hojlund!\". E sbotta con DAZN: \"Non vi rispondo perché...\"",
@@ -50060,7 +50193,25 @@
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/squadra/napoli/allegri-de-bruyne-meraviglioso-parlato-hojlund-sbotta-dazn-non-rispondo-perche/",
    "image": "https://static.sosfanta.com/2026/12/GettyImages-2309720825-72392f2c86ec-e1797200868774.jpg",
-   "date": "2026-12-13T22:25:24+00:00"
+   "date": "2026-12-14T07:30:24+00:00"
+  },
+  {
+   "title": "Rrahmani: \"Classifica disastrosa, ci fa male! Facciamo di tutto, serve scossa: seguiamo Allegri fino alla fine\"",
+   "summary": "Amir Rrahmani, difensore del Napoli, ha parlato ai microfoni di DAZN dopo il pareggio contro il Milan. Ecco le sue dichiarazioni.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/rrahmani-classifica-disastrosa-ci-fa-male-allegri/",
+   "image": "https://static.sosfanta.com/2026/10/GettyImages-2294389153-b9f77592621a-e1792851309493.jpeg",
+   "date": "2026-12-14T07:00:44+00:00"
+  },
+  {
+   "title": "Gila: \"Ora sto bene! Scudetto? Il pensiero c'è nella testa, ma non ce l'abbiamo molto presente perché...\"",
+   "summary": "Mario Gila è stato intervistato da DAZN dopo il pareggio contro il Napoli. Queste le dichiarazioni del difensore del Milan.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/gila-ora-sto-bene-scudetto-pensiero/",
+   "image": "https://static.sosfanta.com/2026/12/Gila-ba8d3e2f70ed-e1796986779975.jpg",
+   "date": "2026-12-13T22:30:55+00:00"
   },
   {
    "title": "I voti di Napoli-Milan: la scelta su Jashari! McTominay come Pulisic, Moreira meno di De Bruyne e per Ramos...",
@@ -50268,141 +50419,6 @@
    "url": "https://www.sosfanta.com/voti-fantacalcio/voti-lazio-roma-fantacalcio-tutte-decisioni/",
    "image": "https://static.sosfanta.com/2026/12/zaccagni-1000c5e67023.jpg",
    "date": "2026-12-13T14:15:02+00:00"
-  },
-  {
-   "title": "Inter, novità su Bastoni: le sue condizioni, quando può tornare e cosa filtra su Calhanoglu e Zielinski",
-   "summary": "Le ultime novità su Bastoni, Calhanoglu e Zielinski: ecco quando potrebbero tornare a disposizione di Chivu.",
-   "author": "Michael Di Chiaro",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/inter-novita-su-bastoni-le-sue-condizioni-quando-puo-tornare-e-cosa-filtra-su-calhanoglu-e-zielinski/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2306866158-7bd3ea8463c7-e1795783152807.jpeg",
-   "date": "2026-12-13T14:00:16+00:00"
-  },
-  {
-   "title": "Inter-Torino, formazioni ufficiali: la scelta su Diouf, Thuram, Simeone, Stankovic, Vlasic, Pio, Sucic e Adams",
-   "summary": "Alle 15 la giornata di Serie A prosegue con la sfida fra Inter e Torino, allo stadio San Siro. Sono state diramate le formazioni ufficiali.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/formazioni-ufficiali-inter-torino-diouf-stankovic-spence-sucic/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2309055533-de9cc1bc12a9-e1797157278716.jpeg",
-   "date": "2026-12-13T13:45:41+00:00"
-  },
-  {
-   "title": "Abate: \"Spiego perché non gioca Simeone! Zapata, Pellegri e Kulenovic...\"",
-   "summary": "Abate ha parlato anche delle scelte di formazione per la sfida contro l'Inter: in attacco gioca Zapata e non Simeone, Abate spiega il motivo",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/abate-simeone-inter-torino-zapata/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2303966909-fc42b0662556-e1795083681891.jpg",
-   "date": "2026-12-13T13:30:05+00:00"
-  },
-  {
-   "title": "FLASH - Roma, problemi per Molina: cambio obbligato al 45' nel derby, il motivo e le sue condizioni",
-   "summary": "Cambio obbligato nella Roma di Gian Piero Gasperini nel corso dell'intervallo. Nahuel Molina alza bandiera bianca.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/infortunio-molina-roma-lazio-tempi-di-recupero-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2299661828-6764471efd27-e1797165044643.jpeg",
-   "date": "2026-12-13T13:15:48+00:00"
-  },
-  {
-   "title": "Juve-Monza, ultimi dubbi di formazione: da Varela a Conceicao, Alajbegovic, McKennie e la speranza per Yildiz",
-   "summary": "Sospiro di sollievo per Juric che contro la Juventus potrà contare sul pieno recupero del suo bomber: Gustavo Varela. Le probabili formazioni.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/juve-monza-probabili-formazioni-varela-conceicao-alajbegovic-mckennie-yildiz/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2302583631-f7e16311afa7-e1795349570497.jpeg",
-   "date": "2026-12-13T13:00:51+00:00"
-  },
-  {
-   "title": "Parma-Fiorentina, le ultime di formazione: da Goncalves a Njie, Elphege, Joao Mario, Touré, Oulai e Romero",
-   "summary": "A guidare l'attacco della Fiorentina sarà il grande ex di giornata, ovvero Mateo Pellegrino: le probabili formazioni della sfida con il Parma.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/probabili-formazioni-parma-fiorentina-goncalves-njie-elphege-joao-mario-toure-oulai-romero/",
-   "image": "https://static.sosfanta.com/2026/11/Njie-3d41517fcfa6-e1795254276527.jpg",
-   "date": "2026-12-13T12:00:49+00:00"
-  },
-  {
-   "title": "NEWS - Stankovic, Mkhitaryan, Sucic, Gila, Hutchinson, Cisse, Badiashile, Varela e le ultime su Yildiz",
-   "summary": "La quindicesima giornata di Serie A prosegue con il ricchissimo programma della domenica: si parte alle 12.30 con il derby tra Lazio e Roma, e si chiude alle...",
-   "author": "Michael Di Chiaro",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/news-stankovic-mkhitaryan-sucic-gila-hutchinson-cisse-badiashile-varela-e-le-ultime-su-yildiz/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2302403720-1-dbf4b52055f6.jpg",
-   "date": "2026-12-13T11:45:54+00:00"
-  },
-  {
-   "title": "Lazio-Roma, le formazioni ufficiali: la scelta su Dybala e Tavares! Mora, Leite, Soulé, Taylor, Balerdi…",
-   "summary": "Arriva il derby della Capitale, che vale un pezzo di stagione per Lazio e Roma. Sono state diramate le formazioni ufficiali.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/formazioni-ufficiali-lazio-roma-dybala-tavares-mora-doekhi-soule/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2308312561-00d85a26850a-e1797152778280.jpeg",
-   "date": "2026-12-13T11:15:18+00:00"
-  },
-  {
-   "title": "Ds Roma: \"Rispondo così sulla possibilità di un rinforzo a gennaio! Su Dybala e Soulé...\"",
-   "summary": "Ecco il derby di Roma. Il direttore sportivo della Roma, Tony D'Amico, ha parlato della sfida che inizierà alle 12.30 ai microfoni di Dazn. Le sue parole.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/roma-mercato-gennaio-dybala-soule-lazio-derby/",
-   "image": "https://static.sosfanta.com/2026/10/GettyImages-2293187760-3052277aaa3f-e1792521312612.jpg",
-   "date": "2026-12-13T11:00:35+00:00"
-  },
-  {
-   "title": "C'è la prima diagnosi sull'infortunio di Ferguson, Palladino: \"Lo perdiamo per un po'! Perché ho tolto Orsolini\"",
-   "summary": "Le parole di Raffaele Palladino nel post-partita di Como-Bologna: le dichiarazioni del tecnico felsineo anche in ottica fantacalcio.",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/prima-diagnosi-infortunio-ferguson-palladino-perche-tolto-orsolini/",
-   "image": "https://static.sosfanta.com/2026/12/palladino-cb039ce3a7dd.jpg",
-   "date": "2026-12-13T10:15:14+00:00"
-  },
-  {
-   "title": "Inter-Torino, le probabili formazioni: le ultime su Stones, Sucic, Stankovic, Martinez, Casadei e Simeone",
-   "summary": "Inter contro Torino a San Siro in occasione della quindicesima giornata di Serie A: di seguito ecco le probabili scelte di formazione di Cristian Chivu e Ign...",
-   "author": "Michael Di Chiaro",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/inter-torino-le-probabili-formazioni-le-ultime-su-stones-sucic-stankovic-martinez-casadei-e-simeone/",
-   "image": "https://static.sosfanta.com/2026/09/GettyImages-2295277988-b1142ca50fbf-e1789416746632.jpeg",
-   "date": "2026-12-13T10:00:08+00:00"
-  },
-  {
-   "title": "Napoli-Milan, le ultime sulle probabili formazioni: cosa filtra su Lang, De Bruyne, Gila, Jashari e Cisse",
-   "summary": "La domenica di Serie A si accende con il big match del Maradona tra Napoli e Milan: di seguito le ultime sulle probabili scelte di formazione di Massimiliano...",
-   "author": "Michael Di Chiaro",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/napoli-milan-probabili-formazioni-lang-de-bruyne-gila-jashari-cisse/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2303682570-685cd3bc9c9f-e1795344676744.jpeg",
-   "date": "2026-12-13T09:00:45+00:00"
-  },
-  {
-   "title": "Milan, tra l'obiettivo numero uno Endrick e la verità su Tresoldi: cosa risulta a Matteo Moretto",
-   "summary": "Tutta la verità su Nicolò Tresoldi e l'interesse del Milan: queste le parole di Matteo Moretto sul canale YouTube di Fabrizio Romano",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/milan/moretto-verita-tresoldi-obiettivo-numero-uno-endrick/",
-   "image": "https://static.sosfanta.com/2026/12/Tresoldi-df9bd9db6a84-e1796769524139.jpg",
-   "date": "2026-12-13T08:00:18+00:00"
-  },
-  {
-   "title": "È il giorno di Lazio-Roma, le probabili formazioni del derby: da Tavares, Taylor e Leite a Dybala e Balerdi",
-   "summary": "È il giorno del derby di Roma, si gioca all'Olimpico alle ore 12.30: ecco le ultimissime sulle formazioni di Lazio e Roma.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/lazio/lazio-roma-derby-probabili-formazioni-ultimissime-fantacalcio-dybala-tavares/",
-   "image": "https://static.sosfanta.com/2026/10/Dybala-110a6ea1bdb4-e1793097588804.jpeg",
-   "date": "2026-12-13T07:00:11+00:00"
-  },
-  {
-   "title": "I voti di Como-Bologna al fanta: flop Baturina, Ramon da urlo! Miranda come Paz, Douvikas come Diao e Orsolini",
-   "summary": "Tutti i voti per la giornata al fantacalcio, queste sono le scelte della redazione di Leghe Fantacalcio: di seguito tutte le decisioni delle partite disputate.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/voti-fantacalcio/voti-como-bologna-fantacalcio-tutte-decisioni/",
-   "image": "https://static.sosfanta.com/2026/12/Nico-Paz-6fe1599ca254-e1797111480277.jpg",
-   "date": "2026-12-12T23:00:46+00:00"
   }
  ],
  "marketDifficulty": {
