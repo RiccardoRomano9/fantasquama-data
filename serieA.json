@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T20:33:08+00:00",
+ "generatedAt": "2026-12-18T23:52:22+00:00",
  "season": "2026-27",
  "gameweek": 16,
  "note": "Stime calcolate con la sola storia precedente alla giornata 16 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento.",
@@ -4110,7 +4110,7 @@
    "appearances": 10,
    "gameweeksElapsed": 15,
    "estimatedVote": 5.96,
-   "playProbability": 0.044,
+   "playProbability": 0.0,
    "events": {
     "gf": 0.1799,
     "rf": 0.0091,
@@ -4131,7 +4131,7 @@
     "q90": 6.0
    },
    "learnedVote": 5.98,
-   "learnedPlayProbability": 0.044,
+   "learnedPlayProbability": 0.0,
    "learnedEvents": {
     "gf": 0.1746,
     "rf": 0.0112,
@@ -4173,9 +4173,9 @@
    },
    "quotazione": 4.0,
    "fvm": 12.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 5.0,
-   "status": null,
+   "lineupSlot": "indisponibile",
+   "startingProbability": 0.0,
+   "status": "indisponibile",
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -10729,7 +10729,7 @@
    "appearances": 11,
    "gameweeksElapsed": 15,
    "estimatedVote": 6.27,
-   "playProbability": 0.087,
+   "playProbability": 0.446,
    "events": {
     "gf": 0.2385,
     "rf": 0.0067,
@@ -10750,7 +10750,7 @@
     "q90": 6.5
    },
    "learnedVote": 6.4,
-   "learnedPlayProbability": 0.087,
+   "learnedPlayProbability": 0.446,
    "learnedEvents": {
     "gf": 0.2165,
     "rf": 0.0065,
@@ -10792,8 +10792,8 @@
    },
    "quotazione": 5.0,
    "fvm": 24.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 10.0,
+   "lineupSlot": "titolare",
+   "startingProbability": 51.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -11758,9 +11758,9 @@
    },
    "quotazione": 17.0,
    "fvm": 108.0,
-   "lineupSlot": null,
-   "startingProbability": null,
-   "status": null,
+   "lineupSlot": "indisponibile",
+   "startingProbability": 0.0,
+   "status": "infortunato",
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -15738,7 +15738,7 @@
    "appearances": 10,
    "gameweeksElapsed": 15,
    "estimatedVote": 6.21,
-   "playProbability": 0.446,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.1115,
     "rf": 0.0059,
@@ -15759,7 +15759,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.33,
-   "learnedPlayProbability": 0.446,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.1123,
     "rf": 0.0045,
@@ -15801,8 +15801,8 @@
    },
    "quotazione": 5.0,
    "fvm": 13.0,
-   "lineupSlot": "titolare",
-   "startingProbability": 51.0,
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -35273,7 +35273,7 @@
    "appearances": 11,
    "gameweeksElapsed": 15,
    "estimatedVote": 5.99,
-   "playProbability": 0.446,
+   "playProbability": 0.83,
    "events": {
     "gf": 0.0363,
     "rf": 0.0005,
@@ -35294,7 +35294,7 @@
     "q90": 6.33
    },
    "learnedVote": 5.97,
-   "learnedPlayProbability": 0.446,
+   "learnedPlayProbability": 0.83,
    "learnedEvents": {
     "gf": 0.0439,
     "rf": 0.003,
@@ -35337,7 +35337,7 @@
    "quotazione": 5.0,
    "fvm": 13.0,
    "lineupSlot": "titolare",
-   "startingProbability": 51.0,
+   "startingProbability": 95.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -37164,7 +37164,7 @@
    "appearances": 14,
    "gameweeksElapsed": 15,
    "estimatedVote": 6.07,
-   "playProbability": 0.83,
+   "playProbability": 0.0,
    "events": {
     "gf": 0.054,
     "rf": 0.0004,
@@ -37185,7 +37185,7 @@
     "q90": 6.7
    },
    "learnedVote": 6.04,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.0,
    "learnedEvents": {
     "gf": 0.0543,
     "rf": 0.0033,
@@ -37227,9 +37227,9 @@
    },
    "quotazione": 15.0,
    "fvm": 51.0,
-   "lineupSlot": "titolare",
-   "startingProbability": 95.0,
-   "status": null,
+   "lineupSlot": "indisponibile",
+   "startingProbability": 0.0,
+   "status": "indisponibile",
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -38050,7 +38050,7 @@
    "appearances": 9,
    "gameweeksElapsed": 15,
    "estimatedVote": 6.03,
-   "playProbability": 0.428,
+   "playProbability": 0.83,
    "events": {
     "gf": 0.064,
     "rf": 0.0005,
@@ -38071,7 +38071,7 @@
     "q90": 6.36
    },
    "learnedVote": 5.9,
-   "learnedPlayProbability": 0.428,
+   "learnedPlayProbability": 0.83,
    "learnedEvents": {
     "gf": 0.0596,
     "rf": 0.0037,
@@ -38113,8 +38113,8 @@
    },
    "quotazione": 8.0,
    "fvm": 25.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 49.0,
+   "lineupSlot": "titolare",
+   "startingProbability": 95.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -50322,8 +50322,8 @@
     {
      "opzioni": [
       {
-       "player_id": "7203",
-       "giocatore": "Jashari",
+       "player_id": "6618",
+       "giocatore": "Cissè A.",
        "titolarita_pct": 51,
        "ruolo": "C"
       },
@@ -51081,27 +51081,83 @@
        "ruolo": "A"
       }
      ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "5840",
-       "giocatore": "Olivera",
-       "titolarita_pct": 51,
-       "ruolo": "D"
-      },
-      {
-       "player_id": "1852",
-       "giocatore": "Spinazzola",
-       "titolarita_pct": 49,
-       "ruolo": "D"
-      }
-     ]
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Bastoni: \"Ho dovuto smettere di giocare al fantacalcio per il nervosismo! Sulle mie condizioni...\"",
+   "summary": "Il difensore dell'Inter Alessandro Bastoni ha parlato a DAZN dopo il 5-1 sul Lecce: le sue dichiarazioni su gruppo, condizioni e sfida alla Lazio.",
+   "author": "Daniele Burigana",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/inter/bastoni-inter-lecce-dazn-fantacalcio-mela-marcia-lazio/",
+   "image": "https://static.sosfanta.com/2026/10/Bastoni-eb20f4f2eed3-e1792500869130.jpg",
+   "date": "2026-12-18T23:02:20+00:00"
+  },
+  {
+   "title": "Chivu: \"La Lazio è la squadra da battere! Rispondo così alle critiche e su Barella...\"",
+   "summary": "Le parole di Cristian Chivu nel post-partita di Lecce-Inter: ecco tutte le considerazioni del tecnico nerazzurro anche in ottica fanta.",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/chivu-la-lazio-e-la-squadra-da-battere-rispondo-cosi-alle-critiche-e-su-barella/",
+   "image": "https://static.sosfanta.com/2026/12/Chivu-b0ab8fbe050c-e1796810025662.jpeg",
+   "date": "2026-12-18T23:00:45+00:00"
+  },
+  {
+   "title": "I voti di Lecce-Inter: la scelta su Bastoni! Top Barella, Provedel e Bonny più di Lautaro. Dimarco e T. Gabriel...",
+   "summary": "Tutti i voti per la giornata al fantacalcio, queste sono le scelte della redazione di Leghe Fantacalcio: di seguito tutte le decisioni delle partite disputate.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/voti-fantacalcio/voti-fantacalcio-lecce-inter-autaro-bastoni-barella-provedel/",
+   "image": "https://static.sosfanta.com/2026/12/barella-b8b12b8f8753.jpg",
+   "date": "2026-12-18T22:45:20+00:00"
+  },
+  {
+   "title": "Gaspar: \"Critiche giuste, i tifosi meritano di più! Dobbiamo cambiare subito e rispondo sui fischi\"",
+   "summary": "Le parole di Gaspar nel post-partita di Lecce-Inter: ecco tutte le considerazioni del difensore sul momento dei salentini",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/gaspar-lecce-inter-fischi/",
+   "image": "https://static.sosfanta.com/2026/12/gaspar-3552fd011c47.jpg",
+   "date": "2026-12-18T22:30:27+00:00"
+  },
+  {
+   "title": "FLASH - Napoli, Rrahmani non è in ritiro: può partire sul mercato, ecco chi lo vuole! Out Lucca e De Bruyne",
+   "summary": "Napoli in ritiro e ci sono ben 8 assenze, tra le quali anche Lucca, de Bruyne e Rrahmani: quest'ultimo può andare in Turchia",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news-formazioni/napoli-rrahmani-mercato-addio-lucca-de-bruyne/",
+   "image": "https://static.sosfanta.com/2026/12/rrahmani-bce18dc1dfda.jpg",
+   "date": "2026-12-18T22:15:10+00:00"
+  },
+  {
+   "title": "Alvini: \"Chiediamo scusa ai tifosi per il punteggio! Su Kvernadze, il mercato e l'obiettivo stagionale...\"",
+   "summary": "Le parole di Alvini, tecnico del Frosinone, dopo il match dello Stirpe contro la Lazio: le sue dichiarazioni anche in ottica fanta.",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/alvini-chiediamo-scusa-ai-tifosi-per-il-punteggio-su-kvernadze-il-mercato-e-lobiettivo-stagionale/",
+   "image": "https://static.sosfanta.com/2026/12/alvini-f6527c4463ef.jpg",
+   "date": "2026-12-18T22:00:58+00:00"
+  },
+  {
+   "title": "Gattuso: \"Rispondo così su scudetto e Supercoppa! Rovella, Frattesi e le polemiche post derby...\"",
+   "summary": "Le parole di Gattuso dopo il match dello Stirpe contro il Frosinone: le dichiarazioni del tecnico della Lazio anche in ottica fanta.",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/gattuso-scudetto-supercoppa-polemiche-derby/",
+   "image": "https://static.sosfanta.com/2026/11/gattuso-f2cd457df352.jpg",
+   "date": "2026-12-18T21:00:18+00:00"
+  },
+  {
+   "title": "Tutti gli assist della 16a giornata al fantacalcio LIVE: la scelta e la spiegazione su Lautaro",
+   "summary": "Questi sono tutti gli assist della giornata al fantacalcio in aggiornamento in tempo reale. Ecco le scelte della redazione Leghe Fantacalcio sui +1.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/assist-fantacalcio/tutti-gli-assist-al-fantacalcio-della-16a-giornata-live/",
+   "image": "https://static.sosfanta.com/2026/12/lautaro-88a7f04f5286.jpg",
+   "date": "2026-12-18T20:45:49+00:00"
+  },
   {
    "title": "Ds Inter: \"Rispondo così su Bisseck e il rinnovo di Calhanoglu! Su Lautaro e il mecato...\"",
    "summary": "Il direttore sportivo dell'Inter Dario Baccin ha parlato a DAZN prima della sfida con il Lecce: Lautaro, Bisseck, mercato e rinnovo di Calhanoglu.",
@@ -51137,15 +51193,6 @@
    "url": "https://www.sosfanta.com/news/locatelli-rientro-campo-spalletti-juve/",
    "image": "https://static.sosfanta.com/2026/12/locatelli-3c6280581aa7.jpg",
    "date": "2026-12-18T19:00:29+00:00"
-  },
-  {
-   "title": "Tutti gli assist al fantacalcio della 16a giornata LIVE: +1 per Tavares, Frattesi, Isaksen, Dele-Bashiru e Zerbin",
-   "summary": "Questi sono tutti gli assist della giornata al fantacalcio in aggiornamento in tempo reale. Ecco le scelte della redazione Leghe Fantacalcio sui +1.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/assist-fantacalcio/tutti-gli-assist-al-fantacalcio-della-16a-giornata-live/",
-   "image": "https://static.sosfanta.com/2026/12/nuno-tavares-f986c6101c46.jpg",
-   "date": "2026-12-18T18:45:49+00:00"
   },
   {
    "title": "Lazio, stop per Dele-Bashiru e cambio forzato: ecco cos'è successo e cosa filtra verso la Supercoppa",
@@ -51398,69 +51445,6 @@
    "url": "https://www.sosfanta.com/news/zanetti-conferenza-genoa-udinese/",
    "image": "https://static.sosfanta.com/2026/12/GettyImages-2308555449-06ce8d3a10ea-e1797582842193.jpg",
    "date": "2026-12-18T10:15:26+00:00"
-  },
-  {
-   "title": "Chi schierare a centrocampo alla sedicesima giornata al fantacalcio: la divisione fascia per fascia",
-   "summary": "Nuova giornata di Serie A e fantacalcio, non possono mancare le indicazioni per i centrocampisti: ecco le nostre fasce e chi schierare, ma anche chi evitare.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/chi-schierare-centrocampo-16a-giornata-seriea-fantacalcio-consigli/",
-   "image": "https://static.sosfanta.com/2026/12/Elmas-1b83d31a49ea.jpeg",
-   "date": "2026-12-18T10:10:03+00:00"
-  },
-  {
-   "title": "Bologna, Bernardeschi e Miranda in dubbio per la Fiorentina: le loro condizioni. Quando torna Orsolini",
-   "summary": "Il Bologna si avvicina alla sfida del weekend contro la Fiorentina con due dubbi: Federico Bernardeschi e Juan Miranda. Ecco il punto sulle loro condizioni.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/bologna-bernardeschi-miranda-in-dubbio-quando-torna-orsolini/",
-   "image": "https://static.sosfanta.com/202603/55a7943fac30af042b08edb40ea94cdf-e1772460744518.jpg",
-   "date": "2026-12-18T10:00:48+00:00"
-  },
-  {
-   "title": "Chi schierare in difesa alla sedicesima giornata al fantacalcio: la divisione fascia per fascia",
-   "summary": "Nuova giornata di Serie A e fantacalcio, non possono mancare le indicazioni per i difensori: ecco le nostre fasce e chi schierare, ma anche chi evitare.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/chi-schierare-difesa-fantacalcio-16a-giornata-seriea-consigli-difensori/",
-   "image": "https://static.sosfanta.com/2026/12/Spence-bc3747588740-e1797458003952.jpeg",
-   "date": "2026-12-18T09:50:54+00:00"
-  },
-  {
-   "title": "Gilardino: \"Quando torna Diego Carlos! Come vedo Romero, Bernabé, Nicolussi, Almqvist e Frigan ha il gol nel DNA\"",
-   "summary": "Alberto Gilardino è intervenuto in conferenza stampa alla vigilia di Sassuolo-Parma. Di seguito ecco le dichiarazioni del tecnico dei ducali",
-   "author": "Michael Di Chiaro",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/gilardino-conferenza-sassuolo-parma/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2301131072-2254bf7a052e-e1797582242186.jpg",
-   "date": "2026-12-18T09:45:33+00:00"
-  },
-  {
-   "title": "Chi schierare in porta alla sedicesima giornata al fantacalcio: la divisione fascia per fascia",
-   "summary": "Nuova giornata di Serie A e fantacalcio, non possono mancare le indicazioni per i portieri: ecco le nostre fasce e chi schierare tra i pali.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/chi-schierare-porta-16a-giornata-seriea-fantacalcio-consigli-portieri/",
-   "image": "https://static.sosfanta.com/2026/12/Bijlow-1483f383b47e-e1797456460731.jpeg",
-   "date": "2026-12-18T09:40:34+00:00"
-  },
-  {
-   "title": "Fiorentina, come sta Njie dopo il Napoli e le indicazioni arrivate ieri verso il Bologna",
-   "summary": "Per Njie ieri solo terapie mentre da oggi si inizierà a capire se il dolore è passato e se Vanoli potrà averlo a disposizione già per il Bologna.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/fiorentina-come-sta-njie-bologna/",
-   "image": "https://static.sosfanta.com/2026/11/Njie-3d41517fcfa6-e1795254276527.jpg",
-   "date": "2026-12-18T09:30:01+00:00"
-  },
-  {
-   "title": "NEWS - Hermoso, Yildiz, Anguissa, KDB, Bernardeschi, Miranda, Orsolini, Njie, Mina, Carlos, Calha, Zielinski: le novità",
-   "summary": "Oggi comincia la 16a giornata di campionato: si parte con Frosinone-Lazio e Lecce-Inter. Ecco le ultimissime su infortunati e non solo in ottica fantacalcio.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/probabili-formazioni/news-hermoso-yildiz-anguissa-kdb-bernardeschi-miranda-orsolini-njie-mina-carlos-calha-zielinski-novita/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2310065134-f61faacc0b73-e1797581576713.jpg",
-   "date": "2026-12-18T09:15:41+00:00"
   }
  ],
  "marketDifficulty": {
