@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:16:49+00:00",
+ "generatedAt": "2026-12-19T23:12:18+00:00",
  "season": "2026-27",
  "gameweek": 16,
  "note": "Stime calcolate con la sola storia precedente alla giornata 16 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento.",
@@ -2801,7 +2801,7 @@
    "appearances": 10,
    "gameweeksElapsed": 13,
    "estimatedVote": 6.05,
-   "playProbability": 0.044,
+   "playProbability": 0.428,
    "events": {
     "gf": 0.1542,
     "rf": 0.0078,
@@ -2822,7 +2822,7 @@
     "q90": 6.37
    },
    "learnedVote": 5.96,
-   "learnedPlayProbability": 0.044,
+   "learnedPlayProbability": 0.428,
    "learnedEvents": {
     "gf": 0.1666,
     "rf": 0.0099,
@@ -2865,7 +2865,7 @@
    "quotazione": 7.0,
    "fvm": 25.0,
    "lineupSlot": "panchina",
-   "startingProbability": 5.0,
+   "startingProbability": 49.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -28810,7 +28810,7 @@
    "appearances": 5,
    "gameweeksElapsed": 15,
    "estimatedVote": 5.98,
-   "playProbability": 0.044,
+   "playProbability": 0.428,
    "events": {
     "gf": 0.0418,
     "rf": 0.0005,
@@ -28831,7 +28831,7 @@
     "q90": 6.0
    },
    "learnedVote": 5.84,
-   "learnedPlayProbability": 0.044,
+   "learnedPlayProbability": 0.428,
    "learnedEvents": {
     "gf": 0.0486,
     "rf": 0.0033,
@@ -28874,7 +28874,7 @@
    "quotazione": 9.0,
    "fvm": 20.0,
    "lineupSlot": "panchina",
-   "startingProbability": 5.0,
+   "startingProbability": 49.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -36814,7 +36814,7 @@
    "appearances": 8,
    "gameweeksElapsed": 15,
    "estimatedVote": 6.0,
-   "playProbability": 0.83,
+   "playProbability": 0.446,
    "events": {
     "gf": 0.0477,
     "rf": 0.0006,
@@ -36835,7 +36835,7 @@
     "q90": 6.54
    },
    "learnedVote": 5.91,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.446,
    "learnedEvents": {
     "gf": 0.0555,
     "rf": 0.0038,
@@ -36878,7 +36878,7 @@
    "quotazione": 3.0,
    "fvm": 10.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 51.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -50270,10 +50270,10 @@
        "ruolo": "C"
       },
       {
-       "player_id": "4947",
-       "giocatore": "Brescianini",
+       "player_id": "7623",
+       "giocatore": "Gnonto",
        "titolarita_pct": 49,
-       "ruolo": "C"
+       "ruolo": "A"
       }
      ]
     },
@@ -50298,6 +50298,22 @@
       {
        "player_id": "7175",
        "giocatore": "Joao Mario",
+       "titolarita_pct": 51,
+       "ruolo": "D"
+      },
+      {
+       "player_id": "5885",
+       "giocatore": "Dodò",
+       "titolarita_pct": 49,
+       "ruolo": "D"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "4378",
+       "giocatore": "Ranieri L.",
        "titolarita_pct": 51,
        "ruolo": "D"
       },
@@ -50777,13 +50793,22 @@
  ],
  "news": [
   {
-   "title": "Kolo Muani: \"Bello segnare dopo il rosso di Como! Vi spiego il gesto sul rigore di Woltemade\"",
-   "summary": "La Juve vince in maniera convincente allo stadio Olimpico: 3-0 alla Roma di Gasperini, protagonisti sia Kolo Muani che Woltemade.",
-   "author": "Daniele Najjar",
+   "title": "Vice Gasperini: \"Esagerato buttare la croce su Dybala! Mora, Soulé, Wesley e rispondo così alla contestazione\"",
+   "summary": "Ecco le parole di Gian Piero Gasperini al termine di Roma-Juventus: le considerazioni anche in ottica fantacalcio dopo il match dell'Olimpico",
+   "author": "Matteo Pifferi",
    "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/kolo-muani-juve-woltemade-roma/",
-   "image": "https://static.sosfanta.com/2026/12/Kolo-Muani-e4c6ec95389a-e1796128629522.jpg",
-   "date": "2026-12-19T22:00:09+00:00"
+   "url": "https://www.sosfanta.com/news/roma-dybala-juve-gritti-soule-mora-wesley/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2308312561-00d85a26850a-e1797152778280.jpeg",
+   "date": "2026-12-19T23:00:19+00:00"
+  },
+  {
+   "title": "Spalletti: \"Woltemade ci ha sistemato tante cose! Kolo Muani, Nico, Conceicao, Vicario, Celik e il mio futuro…\"",
+   "summary": "Queste le parole di Luciano Spalletti al termine di Roma-Juventus: ecco le sue considerazioni anche in ottica fantacalcio.",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/juventus/spalletti-woltemade-ci-ha-sistemato-tante-cose-kolomuani-nico-conceicao-vicario-celik-mio-futuro-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/spalletti-f507d854e50c.jpeg",
+   "date": "2026-12-19T22:50:03+00:00"
   },
   {
    "title": "I voti di Roma-Juve al fanta: la scelta su Mora! Super Woltemade e Muani, bocciati Malen, Dybala, Svilar e c'è un 4,5",
@@ -50792,7 +50817,16 @@
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/voti-fantacalcio/voti-fantacalcio-roma-juventus/",
    "image": "https://static.sosfanta.com/2026/12/GettyImages-2310734138-bf89b37f675e-e1797717388943.jpg",
-   "date": "2026-12-19T21:55:50+00:00"
+   "date": "2026-12-19T22:15:50+00:00"
+  },
+  {
+   "title": "Kolo Muani: \"Bello segnare dopo il rosso di Como! Vi spiego il gesto sul rigore di Woltemade\"",
+   "summary": "La Juve vince in maniera convincente allo stadio Olimpico: 3-0 alla Roma di Gasperini, protagonisti sia Kolo Muani che Woltemade.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/kolo-muani-juve-woltemade-roma/",
+   "image": "https://static.sosfanta.com/2026/12/Kolo-Muani-e4c6ec95389a-e1796128629522.jpg",
+   "date": "2026-12-19T22:00:09+00:00"
   },
   {
    "title": "ULTIM'ORA - Milan, la diagnosi per il grave infortunio di Gila: tempi di recupero lunghissimi",
@@ -51117,24 +51151,6 @@
    "url": "https://www.sosfanta.com/news/juve-mattinata-scelta-yildiz-roma/",
    "image": "https://static.sosfanta.com/202604/8948619e59cfb2b3840449c1ce0fd908-e1777236829420.jpg",
    "date": "2026-12-19T09:00:54+00:00"
-  },
-  {
-   "title": "Barella: \"Rispondo così sulla Supercoppa e la Lazio! Noi sempre in lotta e la cosa più difficile è...\"",
-   "summary": "Due gol e una grande prestazione di Nicolò Barella contro il Lecce. Il centrocampista dell'Inter ha parlato ai microfoni di Dazn",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/barella-supercoppa-lazio-lecce-doppietta/",
-   "image": "https://static.sosfanta.com/2026/12/barella-b8b12b8f8753.jpg",
-   "date": "2026-12-19T09:00:14+00:00"
-  },
-  {
-   "title": "Roma, Gasperini si prende ulteriore tempo per la decisione su Hermoso: le sue condizioni e cosa filtra",
-   "summary": "Il dubbio principale in casa Roma riguarda Mario Hermoso, sul quale Gasperini ha deciso di prendersi ulteriore tempo per la decisione definitiva.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/roma-gasperini-decisione-hermoso-cosa-filtra/",
-   "image": "https://static.sosfanta.com/2026/09/GettyImages-2293203572-2a0a6baa9071-e1789578087886.jpg",
-   "date": "2026-12-19T08:00:27+00:00"
   }
  ],
  "marketDifficulty": {
