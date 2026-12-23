@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T11:39:43+00:00",
+ "generatedAt": "2026-12-23T15:46:17+00:00",
  "season": "2026-27",
  "gameweek": 17,
  "note": "Stime calcolate con la sola storia precedente alla giornata 17 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento.",
@@ -11613,7 +11613,7 @@
    "appearances": 10,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.29,
-   "playProbability": 0.044,
+   "playProbability": 0.35,
    "events": {
     "gf": 0.1755,
     "rf": 0.0066,
@@ -11634,7 +11634,7 @@
     "q90": 6.42
    },
    "learnedVote": 6.58,
-   "learnedPlayProbability": 0.044,
+   "learnedPlayProbability": 0.35,
    "learnedEvents": {
     "gf": 0.1307,
     "rf": 0.0049,
@@ -11676,7 +11676,7 @@
    "quotazione": 5.0,
    "fvm": 13.0,
    "lineupSlot": "panchina",
-   "startingProbability": 5.0,
+   "startingProbability": 40.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -21047,7 +21047,7 @@
    "appearances": 6,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.23,
-   "playProbability": 0.429,
+   "playProbability": 0.525,
    "events": {
     "gf": 0.1768,
     "rf": 0.0066,
@@ -21068,7 +21068,7 @@
     "q90": 6.44
    },
    "learnedVote": 6.49,
-   "learnedPlayProbability": 0.429,
+   "learnedPlayProbability": 0.525,
    "learnedEvents": {
     "gf": 0.1204,
     "rf": 0.0049,
@@ -21111,8 +21111,8 @@
    },
    "quotazione": 7.0,
    "fvm": 16.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 49.0,
+   "lineupSlot": "titolare",
+   "startingProbability": 60.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -21978,7 +21978,7 @@
    "appearances": 13,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.29,
-   "playProbability": 0.446,
+   "playProbability": 0.285,
    "events": {
     "gf": 0.2211,
     "rf": 0.0066,
@@ -21999,7 +21999,7 @@
     "q90": 8.13
    },
    "learnedVote": 6.59,
-   "learnedPlayProbability": 0.446,
+   "learnedPlayProbability": 0.285,
    "learnedEvents": {
     "gf": 0.1313,
     "rf": 0.0049,
@@ -22042,8 +22042,8 @@
    },
    "quotazione": 13.0,
    "fvm": 53.0,
-   "lineupSlot": "titolare",
-   "startingProbability": 51.0,
+   "lineupSlot": null,
+   "startingProbability": null,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -39114,9 +39114,9 @@
    },
    "quotazione": 4.0,
    "fvm": 10.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": null,
+   "startingProbability": null,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true
@@ -49238,15 +49238,15 @@
     {
      "opzioni": [
       {
-       "player_id": "7314",
-       "giocatore": "Taylor K.",
-       "titolarita_pct": 51,
+       "player_id": "4459",
+       "giocatore": "Rovella",
+       "titolarita_pct": 60,
        "ruolo": "C"
       },
       {
-       "player_id": "4459",
-       "giocatore": "Rovella",
-       "titolarita_pct": 49,
+       "player_id": "6629",
+       "giocatore": "Dele-Bashiru",
+       "titolarita_pct": 40,
        "ruolo": "C"
       }
      ]
@@ -50010,6 +50010,87 @@
  ],
  "news": [
   {
+   "title": "Udinese, buone notizie per Zanetti: cosa filtra sul rientro dall'infortunio di Zanoli",
+   "summary": "Ripresa fissata lunedì, quando Alessandro Zanoli rientrerà in gruppo in coincidenza dell’inizio della settimana che porterà all’Atalanta ospite domenica 3 ge...",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/udinese-zanoli-infortunio-tempi-di-recupero-fantacalcio/",
+   "image": "https://static.sosfanta.com/202601/34f5f04871c53c6cea00fc9d8f155d96-scaled-e1769617449577.jpeg",
+   "date": "2026-12-23T15:00:55+00:00"
+  },
+  {
+   "title": "Fiorentina, da Valdepenas a Njie, Pedro Goncalves, Pongracic e Parisi: i tempi di recupero dagli infortuni",
+   "summary": "Buone notizie sul fronte degli altri acciaccati: sia Alieu Njie che Pedro Gonçalves sono attesi in gruppo il 27 dicembre, alla ripresa degli allenamenti.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/valdepenas-njie-pedro-goncalves-pongracic-parisi-tempi-di-recupero-infortuni-fantacalcio-fiorentina/",
+   "image": "https://static.sosfanta.com/2026/11/Njie-3d41517fcfa6-e1795254276527.jpg",
+   "date": "2026-12-23T14:00:27+00:00"
+  },
+  {
+   "title": "Moretto - Voci sul ritorno di Raimondo al Bologna: ecco cosa risulta al momento",
+   "summary": "Dal canale YouTube di Fabrizio Romano, Matteo Moretto ha però fatto capire che si tratti di uno scenario ad ora non valutato per il giocatore del Frosinone.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/bologna/raimondo-bologna-frosinone-prestito-gennaio-fantacalcio-mercato/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2309494616-cd8a7cfac45d-e1798025498601.jpeg",
+   "date": "2026-12-23T13:55:34+00:00"
+  },
+  {
+   "title": "Inter, dal futuro di Chivu e i rinnovi a Luis Henrique-Ghilardi e la possibile uscita di Stones: il punto da Fabrizio Romano",
+   "summary": "Diversi i temi caldi in casa nerazzurra, a partire dalle mosse di mercato, mentre non è in discussione il tecnico Cristian Chivu: di questo parla Fabrizio Ro...",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/inter/inter-chivu-stones-ghilardi-luis-henrique-fabrizio-romano/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2291576630-c935370ec2b6-e1798010443678.jpeg",
+   "date": "2026-12-23T13:45:33+00:00"
+  },
+  {
+   "title": "NEWS - Dimarco, Wesley, Pellegrini, Carlos, Gabbia, K. Thuram, Ostigard, Njie, Goncalves, Zapata: le novità",
+   "summary": "Serie A ferma per la pausa natalizia, ma arrivano comunque importanti novità su infortunati e non solo in ottica fantacalcio.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/probabili-formazioni/infortunati/news-dimarco-wesley-pellegrini-carlos-gabbia-k-thuram-ostigard-njie-goncalves-zapata-novita/",
+   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-23-09-42-43-55fa23632b8b-e1798015386502.jpg",
+   "date": "2026-12-23T13:15:43+00:00"
+  },
+  {
+   "title": "Genoa, Ostigard corre verso il ritorno in campo: l'idea di De Rossi per il rilancio da titolare",
+   "summary": "Il primo acquisto per De Rossi può essere Leo Ostigard: il difensore norvegese, segnala il Secolo XIX, \"continua ad allenarsi in gruppo.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/ostigard-genoa-tempi-di-recupero-fantacalcio-genoa/",
+   "image": "https://static.sosfanta.com/2026/08/Ostigard-b83c63415e1e-e1787384972578.jpg",
+   "date": "2026-12-23T13:00:43+00:00"
+  },
+  {
+   "title": "Milan, Gabbia vede la fine del tunnel: la speranza del club per il suo rientro dall'infortunio",
+   "summary": "L’infortunio di Matteo Gabbia risale all’11 ottobre: da allora è iniziata una lunga fase di recupero destinata a concludersi tra gennaio e febbraio.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/milan-gabbia-infortunio-tempi-di-recupero-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/07/GettyImages-2287491858-3e64146912df-scaled-e1785310432539.jpg",
+   "date": "2026-12-23T12:00:24+00:00"
+  },
+  {
+   "title": "Gattuso: \"Ecco il nostro segreto e a chi dedico il trofeo! Isaksen, Mandas, Tavares e le etichette su di me\"",
+   "summary": "Gennaro Gattuso ha parlato al termine del match di Supercoppa contro l'Inter: le dichiarazioni dell'allenatore biancoceleste.",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/gattuso-supercoppa-lazio-inter-mandas-tifosi/",
+   "image": "https://static.sosfanta.com/2026/12/gattuso-f934ff646888.jpg",
+   "date": "2026-12-23T11:45:08+00:00"
+  },
+  {
+   "title": "Sorpresa Raimondo, può salutare il Frosinone già a gennaio: ecco la squadra in Serie A che ci prova seriamente",
+   "summary": "Può cambiare tutto per Antonio Raimondo: prima dell'infortunio era una delle certezze del Frosinone di Alvini, ma ora può davvero cambiare squadra a gennaio.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/bologna/sorpresa-raimondo-puo-salutare-frosinonee-gennaio-squadra-provando-seriamente/",
+   "image": "https://static.sosfanta.com/2026/12/Screenshot-2026-12-23-alle-08.08.22-96de26e2c3c1-e1798009735889.jpg",
+   "date": "2026-12-23T11:15:08+00:00"
+  },
+  {
    "title": "Roma, tre rientri per Gasperini: dall'ultimo dubbio sulla data per Mancini al piano per Wesley e Pellegrini",
    "summary": "Arriva dall'edizione odierna de Il Messaggero un aggiornamento sugli infortunati in casa Roma verso la ripresa del campionato dopo le feste.",
    "author": "Daniele Najjar",
@@ -50019,40 +50100,22 @@
    "date": "2026-12-23T11:00:19+00:00"
   },
   {
-   "title": "Inter, condizioni da monitorare per Dimarco: cosa emerge sul problema avuto in Supercoppa",
+   "title": "Chivu: \"Campo disastroso, dico questo all'arbitro! Calhanoglu, l'errore di Diouf e abbiamo perso Dimarco\"",
+   "summary": "Le dichiarazioni di Chivu dopo la Supercoppa: ecco tutte le parole del tecnico interista al termine del match con la Lazio",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/inter-lazio-chivu-calhanoglu-dimarco-supercoppa-infortunio-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2311268277-50a120b829cc.jpeg",
+   "date": "2026-12-23T10:45:36+00:00"
+  },
+  {
+   "title": "Inter, condizioni da monitorare per Dimarco: cosa emerge sul problema avuto e quando farà i controlli",
    "summary": "Dimarco è stato sostituito da Chivu e si è recato in panchina con del ghiaccio applicato alla coscia sinistra: le ultime sulle sue condizioni.",
    "author": "Daniele Najjar",
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/news/inter-dimarco-infortunio-lazio-tempi-di-recupero-fantacalcio/",
    "image": "https://static.sosfanta.com/2026/10/GettyImages-2300052624-baa106fb7269-e1792232442468.jpeg",
    "date": "2026-12-23T10:00:55+00:00"
-  },
-  {
-   "title": "NEWS - Dimarco, Wesley, Pellegrini, Carlos, Gabbia, K. Thuram, Ostigard, Njie, Goncalves, Zapata: le novità",
-   "summary": "Serie A ferma per la pausa natalizia, ma arrivano comunque importanti novità su infortunati e non solo in ottica fantacalcio.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/probabili-formazioni/infortunati/news-dimarco-wesley-pellegrini-carlos-gabbia-k-thuram-ostigard-njie-goncalves-zapata-novita/",
-   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-23-09-42-43-55fa23632b8b-e1798015386502.jpg",
-   "date": "2026-12-23T09:50:43+00:00"
-  },
-  {
-   "title": "Gattuso: \"Ecco il nostro segreto e a chi dedico il trofeo! Isaksen, Mandas, Tavares e le etichette su di me\"",
-   "summary": "Gennaro Gattuso ha parlato al termine del match di Supercoppa contro l'Inter: le dichiarazioni dell'allenatore biancoceleste.",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/gattuso-supercoppa-lazio-inter-mandas-tifosi/",
-   "image": "https://static.sosfanta.com/2026/12/gattuso-f934ff646888.jpg",
-   "date": "2026-12-23T09:45:08+00:00"
-  },
-  {
-   "title": "Sorpresa Raimondo, può salutare il Frosinone già a gennaio: ecco la squadra in Serie A che ci prova seriamente",
-   "summary": "Può cambiare tutto per Antonio Raimondo: prima dell'infortunio era una delle certezze del Frosinone di Alvini, ma ora può davvero cambiare squadra a gennaio.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/bologna/sorpresa-raimondo-puo-salutare-frosinonee-gennaio-squadra-provando-seriamente/",
-   "image": "https://static.sosfanta.com/2026/12/Screenshot-2026-12-23-alle-08.08.22-96de26e2c3c1-e1798009735889.jpg",
-   "date": "2026-12-23T09:15:08+00:00"
   },
   {
    "title": "Juve, l'attesa per K. Thuram sta per terminare: ecco quando potrebbe rivedersi in campo",
@@ -50062,15 +50125,6 @@
    "url": "https://www.sosfanta.com/news/juve-thuram-infortunio-tempi-di-recupero-fantacalcio-quando-torna/",
    "image": "https://static.sosfanta.com/2026/07/GettyImages-2285877924-7fabd8345193.jpg",
    "date": "2026-12-23T09:00:03+00:00"
-  },
-  {
-   "title": "Chivu: \"Campo disastroso, dico questo all'arbitro! Calhanoglu, l'errore di Diouf e abbiamo perso Dimarco\"",
-   "summary": "Le dichiarazioni di Chivu dopo la Supercoppa: ecco tutte le parole del tecnico interista al termine del match con la Lazio",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/inter-lazio-chivu-calhanoglu-dimarco-supercoppa-infortunio-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2311268277-50a120b829cc.jpeg",
-   "date": "2026-12-23T08:45:36+00:00"
   },
   {
    "title": "Frattesi: \"Una grande emozione, ma non dobbiamo fermarci qui! Vi dico quale è il nostro segreto\"",
@@ -50314,60 +50368,6 @@
    "url": "https://www.sosfanta.com/indisponibili-e-squalificati/tabella-indisponibili-seriea-fantacalcio-asta-infortunati-tempi-recupero-squalificati-diffidati/",
    "image": "https://static.sosfanta.com/2026/10/Saelemaekers-9e310359410c-e1791273979118.jpg",
    "date": "2026-12-22T11:30:42+00:00"
-  },
-  {
-   "title": "Sky - Lucca dice addio al Napoli, ma può restare al fantacalcio! È vicino a questa squadra di Serie A",
-   "summary": "Pronta una nuova avventura per Lorenzo Lucca, ormai fuori dal progetto del Napoli. L'attaccante italiano è stato escluso dai convocati nell'ultima sfida.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/sky-lucca-dice-addio-al-napoli-ma-resta-al-fantacalcio-e-vicino-a-questa-squadra-di-serie-a/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2303361669-c016b78ae491-e1797892013915.jpeg",
-   "date": "2026-12-22T11:15:27+00:00"
-  },
-  {
-   "title": "Torino, ecco le novità sui tempi di recupero per Mandragora e Ismajli! Cosa filtra su Zapata",
-   "summary": "Nuovi aggiornamenti dalla Gazzetta dello Sport sui tempi di recupero degli infortunati di casa Torino: ecco le ultime su Mandragora e Ismajli.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/torino-tempi-recupero-mandragora-ismajli-zapata/",
-   "image": "https://static.sosfanta.com/2026/10/GettyImages-2301030857-ed6a5b58a39f-e1792785420752.jpg",
-   "date": "2026-12-22T11:00:17+00:00"
-  },
-  {
-   "title": "HERE WE GO - Frosinone, primo colpo per gennaio! Nuovo attaccante da 19 gol pagato 4 milioni, i dettagli",
-   "summary": "Come riporta Romano dal proprio canale Whatsapp infatti, il Frosinone ha preso l’attaccante Paulos Abraham. I dettagli.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/frosinone-calciomercato-gennaio-paulos-abraham-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-1241203391-e515c609023e-e1795030252517.jpg",
-   "date": "2026-12-22T10:15:20+00:00"
-  },
-  {
-   "title": "Napoli, da Buongiorno a Meret fino a Vergara: gli aggiornamenti sui tempi di recupero",
-   "summary": "Il punto sugli infortunati di casa Napoli arriva oggi dalla Gazzetta dello Sport: l'emergenza infatti è rientrata, anche se la rosa non è ancora al completo.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/napoli-buongiorno-meret-vergara-tempi-recupero/",
-   "image": "https://static.sosfanta.com/2026/07/Meret-00a79f8a7888.jpg",
-   "date": "2026-12-22T10:00:24+00:00"
-  },
-  {
-   "title": "Milan, novità Rabiot: ecco la possibile data del rientro. E i tempi per Gabbia, Chukwueze e Saelemaekers",
-   "summary": "I tempi di recupero degli infortunati di casa Milan. C'è una novità per quanto riguarda Adrien Rabiot.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/milan-novita-rabiot-rientro-tempi-recupero-gabbia-chukwueze-saelemaekers/",
-   "image": "https://static.sosfanta.com/202606/1aff7d5d74b29b007ed749af0ce02cb6.jpg",
-   "date": "2026-12-22T09:00:20+00:00"
-  },
-  {
-   "title": "Moretto - Milan, proposto Kovacic: il piano! Retroscena Tiago Gabriel e i soldi che può portare Nkunku",
-   "summary": "Dopo il grave infortunio di Mario Gila, in casa Milan si fanno riflessioni sul mercato di gennaio e sul profilo giusto da inserire per rinforzare la difesa.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/milan-calciomercato-kovacic-inter-tiago-gabriel-lecce-inacio-ghilardi-roma-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2308024723-3885a6776eb5-e1797882438435.jpeg",
-   "date": "2026-12-22T08:30:22+00:00"
   }
  ],
  "marketDifficulty": {
