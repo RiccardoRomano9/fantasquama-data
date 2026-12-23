@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T02:37:24+00:00",
+ "generatedAt": "2026-12-23T11:39:43+00:00",
  "season": "2026-27",
  "gameweek": 17,
  "note": "Stime calcolate con la sola storia precedente alla giornata 17 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento.",
@@ -11613,7 +11613,7 @@
    "appearances": 10,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.29,
-   "playProbability": 0.285,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.1755,
     "rf": 0.0066,
@@ -11634,7 +11634,7 @@
     "q90": 6.42
    },
    "learnedVote": 6.58,
-   "learnedPlayProbability": 0.285,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.1307,
     "rf": 0.0049,
@@ -11675,8 +11675,8 @@
    },
    "quotazione": 5.0,
    "fvm": 13.0,
-   "lineupSlot": null,
-   "startingProbability": null,
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -11779,7 +11779,7 @@
    "appearances": 12,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.32,
-   "playProbability": 0.429,
+   "playProbability": 0.831,
    "events": {
     "gf": 0.2021,
     "rf": 0.007,
@@ -11800,7 +11800,7 @@
     "q90": 7.93
    },
    "learnedVote": 6.52,
-   "learnedPlayProbability": 0.429,
+   "learnedPlayProbability": 0.831,
    "learnedEvents": {
     "gf": 0.0884,
     "rf": 0.0049,
@@ -11843,8 +11843,8 @@
    },
    "quotazione": 9.0,
    "fvm": 43.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 49.0,
+   "lineupSlot": "titolare",
+   "startingProbability": 95.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -18188,7 +18188,7 @@
    "appearances": 9,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.19,
-   "playProbability": 0.446,
+   "playProbability": 0.481,
    "events": {
     "gf": 0.2809,
     "rf": 0.007,
@@ -18209,7 +18209,7 @@
     "q90": 8.94
    },
    "learnedVote": 6.33,
-   "learnedPlayProbability": 0.446,
+   "learnedPlayProbability": 0.481,
    "learnedEvents": {
     "gf": 0.0899,
     "rf": 0.0049,
@@ -18253,7 +18253,7 @@
    "quotazione": 4.0,
    "fvm": 9.0,
    "lineupSlot": "titolare",
-   "startingProbability": 51.0,
+   "startingProbability": 55.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -21047,7 +21047,7 @@
    "appearances": 6,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.23,
-   "playProbability": 0.35,
+   "playProbability": 0.429,
    "events": {
     "gf": 0.1768,
     "rf": 0.0066,
@@ -21068,7 +21068,7 @@
     "q90": 6.44
    },
    "learnedVote": 6.49,
-   "learnedPlayProbability": 0.35,
+   "learnedPlayProbability": 0.429,
    "learnedEvents": {
     "gf": 0.1204,
     "rf": 0.0049,
@@ -21112,7 +21112,7 @@
    "quotazione": 7.0,
    "fvm": 16.0,
    "lineupSlot": "panchina",
-   "startingProbability": 40.0,
+   "startingProbability": 49.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -21978,7 +21978,7 @@
    "appearances": 13,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.29,
-   "playProbability": 0.525,
+   "playProbability": 0.446,
    "events": {
     "gf": 0.2211,
     "rf": 0.0066,
@@ -21999,7 +21999,7 @@
     "q90": 8.13
    },
    "learnedVote": 6.59,
-   "learnedPlayProbability": 0.525,
+   "learnedPlayProbability": 0.446,
    "learnedEvents": {
     "gf": 0.1313,
     "rf": 0.0049,
@@ -22043,7 +22043,7 @@
    "quotazione": 13.0,
    "fvm": 53.0,
    "lineupSlot": "titolare",
-   "startingProbability": 60.0,
+   "startingProbability": 51.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -23504,7 +23504,7 @@
    "appearances": 12,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.32,
-   "playProbability": 0.429,
+   "playProbability": 0.394,
    "events": {
     "gf": 0.3522,
     "rf": 0.007,
@@ -23525,7 +23525,7 @@
     "q90": 9.26
    },
    "learnedVote": 6.49,
-   "learnedPlayProbability": 0.429,
+   "learnedPlayProbability": 0.394,
    "learnedEvents": {
     "gf": 0.1468,
     "rf": 0.1008,
@@ -23569,7 +23569,7 @@
    "quotazione": 12.0,
    "fvm": 45.0,
    "lineupSlot": "panchina",
-   "startingProbability": 49.0,
+   "startingProbability": 45.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -27914,7 +27914,7 @@
    "appearances": 15,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.25,
-   "playProbability": 0.83,
+   "playProbability": 0.285,
    "events": {
     "gf": 0.2264,
     "rf": 0.001,
@@ -27935,7 +27935,7 @@
     "q90": 10.19
    },
    "learnedVote": 6.64,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.285,
    "learnedEvents": {
     "gf": 0.0701,
     "rf": 0.004,
@@ -27978,8 +27978,8 @@
    },
    "quotazione": 31.0,
    "fvm": 240.0,
-   "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "lineupSlot": null,
+   "startingProbability": null,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -35175,7 +35175,7 @@
    "appearances": 10,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.04,
-   "playProbability": 0.0,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0627,
     "rf": 0.0006,
@@ -35196,7 +35196,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.11,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.053,
     "rf": 0.004,
@@ -35239,9 +35239,9 @@
    },
    "quotazione": 6.0,
    "fvm": 14.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true
@@ -36867,7 +36867,7 @@
    "appearances": 7,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.05,
-   "playProbability": 0.446,
+   "playProbability": 0.83,
    "events": {
     "gf": 0.1076,
     "rf": 0.001,
@@ -36888,7 +36888,7 @@
     "q90": 6.86
    },
    "learnedVote": 6.09,
-   "learnedPlayProbability": 0.446,
+   "learnedPlayProbability": 0.83,
    "learnedEvents": {
     "gf": 0.0452,
     "rf": 0.004,
@@ -36932,7 +36932,7 @@
    "quotazione": 11.0,
    "fvm": 37.0,
    "lineupSlot": "titolare",
-   "startingProbability": 51.0,
+   "startingProbability": 95.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -49240,13 +49240,13 @@
       {
        "player_id": "7314",
        "giocatore": "Taylor K.",
-       "titolarita_pct": 60,
+       "titolarita_pct": 51,
        "ruolo": "C"
       },
       {
        "player_id": "4459",
        "giocatore": "Rovella",
-       "titolarita_pct": 40,
+       "titolarita_pct": 49,
        "ruolo": "C"
       }
      ]
@@ -49451,13 +49451,13 @@
       {
        "player_id": "2529",
        "giocatore": "Mkhitaryan",
-       "titolarita_pct": 51,
+       "titolarita_pct": 55,
        "ruolo": "C"
       },
       {
        "player_id": "152",
        "giocatore": "Zielinski",
-       "titolarita_pct": 49,
+       "titolarita_pct": 45,
        "ruolo": "C"
       }
      ]
@@ -49473,22 +49473,6 @@
       {
        "player_id": "6503",
        "giocatore": "Stankovic A.",
-       "titolarita_pct": 49,
-       "ruolo": "C"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "5982",
-       "giocatore": "Spence",
-       "titolarita_pct": 51,
-       "ruolo": "D"
-      },
-      {
-       "player_id": "6274",
-       "giocatore": "Diouf",
        "titolarita_pct": 49,
        "ruolo": "C"
       }
@@ -50026,13 +50010,85 @@
  ],
  "news": [
   {
+   "title": "Roma, tre rientri per Gasperini: dall'ultimo dubbio sulla data per Mancini al piano per Wesley e Pellegrini",
+   "summary": "Arriva dall'edizione odierna de Il Messaggero un aggiornamento sugli infortunati in casa Roma verso la ripresa del campionato dopo le feste.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/roma-mancini-wesley-pellegrini-infortunio-tempi-di-recupero-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/10/GettyImages-2300235202-95144838486a-e1792860880948.jpeg",
+   "date": "2026-12-23T11:00:19+00:00"
+  },
+  {
+   "title": "Inter, condizioni da monitorare per Dimarco: cosa emerge sul problema avuto in Supercoppa",
+   "summary": "Dimarco è stato sostituito da Chivu e si è recato in panchina con del ghiaccio applicato alla coscia sinistra: le ultime sulle sue condizioni.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/inter-dimarco-infortunio-lazio-tempi-di-recupero-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/10/GettyImages-2300052624-baa106fb7269-e1792232442468.jpeg",
+   "date": "2026-12-23T10:00:55+00:00"
+  },
+  {
+   "title": "NEWS - Dimarco, Wesley, Pellegrini, Carlos, Gabbia, K. Thuram, Ostigard, Njie, Goncalves, Zapata: le novità",
+   "summary": "Serie A ferma per la pausa natalizia, ma arrivano comunque importanti novità su infortunati e non solo in ottica fantacalcio.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/probabili-formazioni/infortunati/news-dimarco-wesley-pellegrini-carlos-gabbia-k-thuram-ostigard-njie-goncalves-zapata-novita/",
+   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-23-09-42-43-55fa23632b8b-e1798015386502.jpg",
+   "date": "2026-12-23T09:50:43+00:00"
+  },
+  {
+   "title": "Gattuso: \"Ecco il nostro segreto e a chi dedico il trofeo! Isaksen, Mandas, Tavares e le etichette su di me\"",
+   "summary": "Gennaro Gattuso ha parlato al termine del match di Supercoppa contro l'Inter: le dichiarazioni dell'allenatore biancoceleste.",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/gattuso-supercoppa-lazio-inter-mandas-tifosi/",
+   "image": "https://static.sosfanta.com/2026/12/gattuso-f934ff646888.jpg",
+   "date": "2026-12-23T09:45:08+00:00"
+  },
+  {
+   "title": "Sorpresa Raimondo, può salutare il Frosinone già a gennaio: ecco la squadra in Serie A che ci prova seriamente",
+   "summary": "Può cambiare tutto per Antonio Raimondo: prima dell'infortunio era una delle certezze del Frosinone di Alvini, ma ora può davvero cambiare squadra a gennaio.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/bologna/sorpresa-raimondo-puo-salutare-frosinonee-gennaio-squadra-provando-seriamente/",
+   "image": "https://static.sosfanta.com/2026/12/Screenshot-2026-12-23-alle-08.08.22-96de26e2c3c1-e1798009735889.jpg",
+   "date": "2026-12-23T09:15:08+00:00"
+  },
+  {
+   "title": "Juve, l'attesa per K. Thuram sta per terminare: ecco quando potrebbe rivedersi in campo",
+   "summary": "La lunga attesa di Khephren Thuram sta per finire: il francese inizia a intravedere la fine del tunnel e la Juve spera di ritrovarlo il più presto possibile.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/juve-thuram-infortunio-tempi-di-recupero-fantacalcio-quando-torna/",
+   "image": "https://static.sosfanta.com/2026/07/GettyImages-2285877924-7fabd8345193.jpg",
+   "date": "2026-12-23T09:00:03+00:00"
+  },
+  {
    "title": "Chivu: \"Campo disastroso, dico questo all'arbitro! Calhanoglu, l'errore di Diouf e abbiamo perso Dimarco\"",
    "summary": "Le dichiarazioni di Chivu dopo la Supercoppa: ecco tutte le parole del tecnico interista al termine del match con la Lazio",
    "author": "Matteo Pifferi",
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/news/inter-lazio-chivu-calhanoglu-dimarco-supercoppa-infortunio-fantacalcio/",
    "image": "https://static.sosfanta.com/2026/12/GettyImages-2311268277-50a120b829cc.jpeg",
-   "date": "2026-12-22T23:00:36+00:00"
+   "date": "2026-12-23T08:45:36+00:00"
+  },
+  {
+   "title": "Frattesi: \"Una grande emozione, ma non dobbiamo fermarci qui! Vi dico quale è il nostro segreto\"",
+   "summary": "Davide Frattesi ha parlato ai microfoni di Sportmediaset al termine della sfida tra Inter e Lazio, valsa la vittoria della Supercoppa italiana per la formazi...",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/frattesi-una-grande-emozione-ma-non-dobbiamo-fermarci-qui-vi-dico-quale-e-il-nostro-segreto/",
+   "image": "https://static.sosfanta.com/2026/12/Frattesi-08b01868e412-e1796295283218.jpeg",
+   "date": "2026-12-23T08:00:54+00:00"
+  },
+  {
+   "title": "Lotito: \"Isaksen lo chiamavo 'salmone' come Provstgaard, ora 'squalone'! Vi spiego perché indossavo la RefCam\"",
+   "summary": "Uno show quello di Claudio Lotito, presidente della Lazio, al termine della sfida vinta contro l'Inter che gli è valsa la vittoria della Supercoppa Italiana.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/lotito-isaksen-provstgaard-salmoni-refcam-inter-supercoppa/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2311269924-2757ab4e1e30-e1797983769207.jpeg",
+   "date": "2026-12-23T07:00:13+00:00"
   },
   {
    "title": "Isaksen: \"Che emozione vincere un trofeo con la Lazio! Il campionato? Ecco cosa dobbiamo fare\"",
@@ -50312,78 +50368,6 @@
    "url": "https://www.sosfanta.com/news/milan-calciomercato-kovacic-inter-tiago-gabriel-lecce-inacio-ghilardi-roma-fantacalcio/",
    "image": "https://static.sosfanta.com/2026/12/GettyImages-2308024723-3885a6776eb5-e1797882438435.jpeg",
    "date": "2026-12-22T08:30:22+00:00"
-  },
-  {
-   "title": "Inter, le ultimissime sul rinnovo di Hakan Calhanoglu: cosa risulta a Fabrizio Romano",
-   "summary": "Le ultimissime sul rinnovo di Hakan Calhanoglu in casa Inter: queste le informazioni di Fabrizio Romano sul centrocampista turco.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/inter/ultimissime-rinnovo-calhanoglu-inter-cosa-risulta-fabrizio-romano/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2302685091-621dcf62d97d-e1794643823839.jpg",
-   "date": "2026-12-22T08:00:59+00:00"
-  },
-  {
-   "title": "Varela sulle orme di… Altafini: il dato storico sui 13 gol dell’attaccante del Monza in Serie A",
-   "summary": "Gustavo Varela continua a stupire in Serie A con la maglia del Monza: OptaPaolo ha evidenziato una statistica storica sul rendimento dell'attaccante.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/monza/varela-sulle-orme-di-altafini-il-dato-storico-sui-13-gol-dellattaccante-del-monza-in-serie-a/",
-   "image": "https://static.sosfanta.com/2026/12/varela-7990b8998c12.jpg",
-   "date": "2026-12-22T07:00:09+00:00"
-  },
-  {
-   "title": "Torino, i tempi di recupero di Mandragora e Ismajli: ecco chi può rientrare per il derby con la Juve",
-   "summary": "Il punto sugli infortuni di Mandragora e Ismajli: ecco quanto dovranno stare ai box i due giocatori del Torino e quando potranno rientrare.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/torino/torino-tempi-di-recupero-mandragora-ismajli-ecco-chi-puo-rientrare-per-il-derby-juve-infortunati-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/08/Mandragora-d938a1d6411f-e1788363534658.jpg",
-   "date": "2026-12-21T22:00:34+00:00"
-  },
-  {
-   "title": "DAI CAMPI - Raspadori, Di Lorenzo, Njie, Dovbyk, Davis, Calha, Doekhi, Zielinski, Ferguson, Ostigard: le ultime",
-   "summary": "Ieri si è conclusa la 16° giornata, l'ultima del 2026 ma alcune squadre sono al lavoro prima della sosta natalizia: ecco le ultimissime dai campi",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news-formazioni/raspadori-di-lorenzo-njie-dovbyk-davis-calha-doekhi-zielinski-ferguson-ostigard-infortunio-tempi-di-recupero-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2293049486-c0148caf455e-e1797886004381.jpeg",
-   "date": "2026-12-21T21:45:50+00:00"
-  },
-  {
-   "title": "Romano - Napoli, mani su Thorstvedt! Le ultime su De Bruyne e la verità su Marin, Rrahmani, Lang e Lucca",
-   "summary": "Fabrizio Romano, su Youtube, ha fatto il punto della situazione in casa Napoli: dal futuro di Lang e Lucca fino a Thorstvedt e André",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/romano-napoli-thorstvedt-de-bruyne-lang-lucca/",
-   "image": "https://static.sosfanta.com/2026/12/Thorstvedt-66d0d9044291.jpg",
-   "date": "2026-12-21T21:15:34+00:00"
-  },
-  {
-   "title": "Zaccagni: “Sto vivendo un momento incredibile! Il sogno Nazionale, la promessa ai tifosi e l’Inter...”",
-   "summary": "Mattia Zaccagni ha parlato in conferenza stampa alla vigilia della Supercoppa contro l'Inter: dal momento personale al sogno della Nazionale.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/lazio/zaccagni-sto-vivendo-un-momento-incredibile-il-sogno-nazionale-la-promessa-ai-tifosi-inter-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/zaccagni-1000c5e67023.jpg",
-   "date": "2026-12-21T21:00:15+00:00"
-  },
-  {
-   "title": "Chivu: \"Provedel o Martinez? Rispondo così! La dipendenza da Calha, la narrazione sull'Inter e ricordate i 100 gol\"",
-   "summary": "Inter e Lazio martedì a San Siro si giocano la Supercoppa Italiana: ecco le parole dell'allenatore nerazzurro Cristian Chivu in conferenza.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/inter/supercoppa-italiana-inter-lazio-conferenza-chivu-parole-vigilia/",
-   "image": "https://static.sosfanta.com/2026/12/Chivu-60b58ab0ed15-e1797852875712.jpg",
-   "date": "2026-12-21T20:45:47+00:00"
-  },
-  {
-   "title": "UFFICIALE - L’esito degli esami e i tempi di recupero per Mandragora e Ismajli: il comunicato del Torino",
-   "summary": "La nota del Torino sugli esami svolti da Rolando Mandragora e Ardian Ismajli. Ecco il comunicato del club granata:",
-   "author": "Michael Di Chiaro",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/torino/ufficiale-lesito-degli-esami-e-i-tempi-di-recupero-per-mandragora-e-ismajli-il-comunicato-del-torino/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2306259125-cf8922d1f615-e1797868779522.jpg",
-   "date": "2026-12-21T20:15:35+00:00"
   }
  ],
  "marketDifficulty": {
