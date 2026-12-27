@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27T09:00:35+00:00",
+ "generatedAt": "2026-12-27T15:17:59+00:00",
  "season": "2026-27",
  "gameweek": 17,
- "note": "Stime calcolate con la sola storia precedente alla giornata 17 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento. Probabilita' partita aggiornate con le quote 1X2 (10 partite).",
+ "note": "Stime calcolate con la sola storia precedente alla giornata 17 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento.",
  "players": [
   {
    "id": "7484",
@@ -26450,9 +26450,9 @@
    },
    "quotazione": 6.0,
    "fvm": 20.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": null,
+   "startingProbability": null,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true
@@ -49584,116 +49584,6 @@
    ]
   },
   {
-   "name": "Udinese",
-   "formation": "3-4-2-1",
-   "isOfficial": false,
-   "ballottaggi": [
-    {
-     "opzioni": [
-      {
-       "player_id": "7161",
-       "giocatore": "Bayo V.",
-       "titolarita_pct": 51,
-       "ruolo": "A"
-      },
-      {
-       "player_id": "7272",
-       "giocatore": "Gueye",
-       "titolarita_pct": 49,
-       "ruolo": "A"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "6925",
-       "giocatore": "Palma",
-       "titolarita_pct": 55,
-       "ruolo": "D"
-      },
-      {
-       "player_id": "4994",
-       "giocatore": "Vojvoda",
-       "titolarita_pct": 45,
-       "ruolo": "D"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Atalanta",
-   "formation": "4-2-3-1",
-   "isOfficial": false,
-   "ballottaggi": [
-    {
-     "opzioni": [
-      {
-       "player_id": "5422",
-       "giocatore": "Zalewski",
-       "titolarita_pct": 60,
-       "ruolo": "C"
-      },
-      {
-       "player_id": "6844",
-       "giocatore": "Rowe",
-       "titolarita_pct": 40,
-       "ruolo": "C"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "4479",
-       "giocatore": "Elmas",
-       "titolarita_pct": 60,
-       "ruolo": "C"
-      },
-      {
-       "player_id": "6844",
-       "giocatore": "Rowe",
-       "titolarita_pct": 40,
-       "ruolo": "C"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "1850",
-       "giocatore": "Kessiè",
-       "titolarita_pct": 51,
-       "ruolo": "C"
-      },
-      {
-       "player_id": "5792",
-       "giocatore": "Ederson D.S.",
-       "titolarita_pct": 49,
-       "ruolo": "C"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "2077",
-       "giocatore": "Pasalic",
-       "titolarita_pct": 51,
-       "ruolo": "C"
-      },
-      {
-       "player_id": "5792",
-       "giocatore": "Ederson D.S.",
-       "titolarita_pct": 49,
-       "ruolo": "C"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "name": "Como 1907",
    "formation": "4-2-3-1",
    "isOfficial": false,
@@ -49798,6 +49688,116 @@
        "giocatore": "N'Dri",
        "titolarita_pct": 49,
        "ruolo": "A"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Udinese",
+   "formation": "3-4-2-1",
+   "isOfficial": false,
+   "ballottaggi": [
+    {
+     "opzioni": [
+      {
+       "player_id": "7161",
+       "giocatore": "Bayo V.",
+       "titolarita_pct": 51,
+       "ruolo": "A"
+      },
+      {
+       "player_id": "7272",
+       "giocatore": "Gueye",
+       "titolarita_pct": 49,
+       "ruolo": "A"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "6925",
+       "giocatore": "Palma",
+       "titolarita_pct": 55,
+       "ruolo": "D"
+      },
+      {
+       "player_id": "4994",
+       "giocatore": "Vojvoda",
+       "titolarita_pct": 45,
+       "ruolo": "D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Atalanta",
+   "formation": "4-2-3-1",
+   "isOfficial": false,
+   "ballottaggi": [
+    {
+     "opzioni": [
+      {
+       "player_id": "5422",
+       "giocatore": "Zalewski",
+       "titolarita_pct": 60,
+       "ruolo": "C"
+      },
+      {
+       "player_id": "6844",
+       "giocatore": "Rowe",
+       "titolarita_pct": 40,
+       "ruolo": "C"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "4479",
+       "giocatore": "Elmas",
+       "titolarita_pct": 60,
+       "ruolo": "C"
+      },
+      {
+       "player_id": "6844",
+       "giocatore": "Rowe",
+       "titolarita_pct": 40,
+       "ruolo": "C"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "1850",
+       "giocatore": "Kessiè",
+       "titolarita_pct": 51,
+       "ruolo": "C"
+      },
+      {
+       "player_id": "5792",
+       "giocatore": "Ederson D.S.",
+       "titolarita_pct": 49,
+       "ruolo": "C"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "2077",
+       "giocatore": "Pasalic",
+       "titolarita_pct": 51,
+       "ruolo": "C"
+      },
+      {
+       "player_id": "5792",
+       "giocatore": "Ederson D.S.",
+       "titolarita_pct": 49,
+       "ruolo": "C"
       }
      ]
     }
@@ -50010,13 +50010,85 @@
  ],
  "news": [
   {
-   "title": "Moretto - Napoli, due club spagnoli hanno chiesto informazioni per Beukema: la formula e la posizione del club",
-   "summary": "Due società della Liga si sono informate per Beukema. Ecco quanto riferito da Matteo Moretto e la posizione del club azzurro.",
-   "author": "Francesco Mangiagli",
+   "title": "Torino, sondaggi dall'estero per Vlasic: cosa risulta e la posizione del club granata",
+   "summary": "Le ultime sul fantasista del Torino: dalle voci sul suo futuro ai sondaggi da parte di alcuni club esteri, la situazione.",
+   "author": "Michael Di Chiaro",
    "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/napoli/moretto-napoli-due-club-spagnoli-hanno-chiesto-informazioni-per-beukema-formula-posizione-del-club-mercato-fantacalcio/",
-   "image": "https://static.sosfanta.com/202512/bc734797dc0b902f9f83398a77372522-e1766315519380.jpeg",
-   "date": "2026-12-27T09:00:25+00:00"
+   "url": "https://www.sosfanta.com/news/torino-sondaggi-sullestero-per-vlasic-cosa-risulta-e-la-posizione-del-club-granata/",
+   "image": "https://static.sosfanta.com/2026/09/Vlasic-b2465c5ad2c5-e1790242501424.jpg",
+   "date": "2026-12-27T15:00:27+00:00"
+  },
+  {
+   "title": "BREAKING - Roma, buone notizie per Gasperini: oggi Wesley e Pellegrini parzialmente in gruppo! Mancini e Molina…",
+   "summary": "Buone notizie per Gian Piero Gasperini alla ripresa degli allenamenti dopo le vacanze di Natale: ecco tutti gli aggiornamenti da Trigoria.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/breaking-roma-buone-notizie-per-gasperini-oggi-wesley-e-pellegrini-parzialmente-in-gruppo-mancini-e-molina/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2303385519-c57e28424122-e1798383771631.jpg",
+   "date": "2026-12-27T14:45:42+00:00"
+  },
+  {
+   "title": "La Juventus vuole un attaccante: da Varela a Sorloth e Mateta, il punto di Matteo Moretto",
+   "summary": "I bianconeri pensano ad un attaccante da regalare a Spalletti a gennaio: ecco cosa risulta a Matteo Moretto.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/juventus/la-juventus-vuole-un-attaccante-da-varela-sorloth-e-mateta-il-punto-di-matteo-moretto/",
+   "image": "https://static.sosfanta.com/202602/7e443cde51f5a2aa1de4a69cc8395eff-e1770035705953.jpg",
+   "date": "2026-12-27T14:30:11+00:00"
+  },
+  {
+   "title": "Moretto - Yildiz, la verità sul sondaggio concreto del PSG e la posizione della Juve! E a gennaio...",
+   "summary": "Il PSG è davvero su Kenan Yildiz? E come si porrebbe la Juve in caso di assalto dei francesi per il trequartista turco? Ecco cosa risulta a Matteo Moretto.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/juventus/moretto-yildiz-la-verita-sul-sondaggio-concreto-del-psg-e-la-posizione-della-juve-e-a-gennaio/",
+   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-27-14-37-39-2cb274c049d8-e1798378692358.jpg",
+   "date": "2026-12-27T14:15:59+00:00"
+  },
+  {
+   "title": "Cagliari, il futuro di Mina è tutto da scrivere: dall'ultimo infortunio al mercato, lo scenario",
+   "summary": "Situazione da monitorare in casa Cagliari per quanto riguarda Mina: dall'ultimo infortunio ai possibili scenari di mercato.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/cagliari/cagliari-il-futuro-di-mina-e-tutto-da-scrivere-dallultimo-infortunio-al-mercato-lo-scenario/",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2301109973-d16ee678570b-e1793538654622.jpeg",
+   "date": "2026-12-27T14:00:42+00:00"
+  },
+  {
+   "title": "Romano - Donnarumma, l'addio al City a giugno sempre più concreto: cosa risulta sull'Inter! E a gennaio…",
+   "summary": "Occhio al futuro di Gigio Donnarumma, che può davvero tornare in Serie A la prossima stagione: eco cosa risulta a Fabrizio Romano.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/inter/romano-donnarumma-addio-city-inter/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2311820449-75e6b5f83cd8-e1798365248633.jpg",
+   "date": "2026-12-27T13:45:08+00:00"
+  },
+  {
+   "title": "NEWS - Novità Carlos! Orsolini, Di Lorenzo, Taylor, Doekhi, Goncalves, Njie, Yildiz, K. Thuram, Vlasic, Mina...",
+   "summary": "Prosegue la pausa per le feste natalizie, col campionato che ricomincerà sabato prossimo: ecco le novità su infortunati e non solo in ottica fantacalcio.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/probabili-formazioni/infortunati/news-novita-carlos-orsolini-di-lorenzo-taylor-doekhi-goncalves-njie-yildiz-k-thuram-vlasic-mina/",
+   "image": "https://static.sosfanta.com/2026/12/Screenshot-2026-12-26-alle-22.18.04-6259cee74776-e1798359435878.jpg",
+   "date": "2026-12-27T13:15:46+00:00"
+  },
+  {
+   "title": "Fiorentina, oggi allenamento al Viola Park: cosa filtra sulle condizioni di Njie e Gonçalves",
+   "summary": "Fissata per stamattina la ripresa degli allenamenti in casa Fiorentina verso la sfida del weekend con la Lazio: le ultime su Njie, Gonçalves e Pongracic.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/fiorentina-oggi-allenamento-al-viola-park-cosa-filtra-sulle-condizioni-di-njie-e-goncalves/",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2293125966-79b1d578c28d-e1793629084666.jpg",
+   "date": "2026-12-27T13:00:56+00:00"
+  },
+  {
+   "title": "Juventus, domani la ripresa alla Continassa: cosa filtra su Yildiz verso Bologna e quando può tornare Thuram",
+   "summary": "Domani la ripresa degli allenamenti alla Continassa agli ordini di Spalletti: ecco le ultime su Yildiz verso Bologna e cosa filtra sul ritorno in campo di Th...",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/juventus-domani-la-ripresa-alla-continassa-cosa-filtra-su-yildiz-verso-bologna-e-quando-puo-tornare-thuram/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2308430928-685eec7923ba-e1797235524612.jpg",
+   "date": "2026-12-27T12:00:20+00:00"
   },
   {
    "title": "Le Normand può lasciare l'Atletico e ci sono voci sull'Inter per gennaio: il punto di Fabrizio Romano! E per Stones...",
@@ -50025,7 +50097,25 @@
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/news/le-normand-inter-atletico-mercato-romano-stones/",
    "image": "https://static.sosfanta.com/2026/12/le-normand-09db034d6714.jpg",
-   "date": "2026-12-27T08:35:20+00:00"
+   "date": "2026-12-27T11:45:20+00:00"
+  },
+  {
+   "title": "Lazio, oggi la ripresa degli allenamenti: Taylor da valutare, le ultime su Doekhi e Sutalo",
+   "summary": "Questo pomeriggio la Lazio riprenderà gli allenamenti a Formello dopo la vittoria di martedì in Supercoppa: le ultime su Taylor, Doekhi e Sutalo.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/lazio-oggi-la-ripresa-degli-allenamenti-taylor-da-valutare-le-ultime-su-doekhi-e-sutalo/",
+   "image": "https://static.sosfanta.com/2026/12/Taylor-f5db3a14f5e6-e1796393980393.jpeg",
+   "date": "2026-12-27T11:00:17+00:00"
+  },
+  {
+   "title": "Bologna, come sta Orsolini: le sue condizioni e cosa filtra sul suo ritorno in campo",
+   "summary": "Occhi puntati su Riccardo Orsolini alla ripresa degli allenamenti domani in casa Bologna dopo lo spavento in Coppa Italia: ecco che cosa filtra sull'esterno...",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/bologna-orsolini-come-sta-condizioni-cosa-filtra-ritorno/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2292290771-5538d19ba052-e1797373833348.jpg",
+   "date": "2026-12-27T10:00:32+00:00"
   },
   {
    "title": "Zaniolo: \"Ora sono il Nicolò migliore! La verità sulla Lazio, Gasperini e non amo fare promesse ma sul futuro dico...\"",
@@ -50034,7 +50124,16 @@
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/squadra/udinese/zaniolo-nicolo-migliore-verita-lazio-gasperini-futuro/",
    "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-27-08-26-13-2d53f13dacbc.jpg",
-   "date": "2026-12-27T08:15:10+00:00"
+   "date": "2026-12-27T09:45:10+00:00"
+  },
+  {
+   "title": "Moretto - Napoli, due club spagnoli hanno chiesto informazioni per Beukema: la formula e la posizione del club",
+   "summary": "Due società della Liga si sono informate per Beukema. Ecco quanto riferito da Matteo Moretto e la posizione del club azzurro.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/napoli/moretto-napoli-due-club-spagnoli-hanno-chiesto-informazioni-per-beukema-formula-posizione-del-club-mercato-fantacalcio/",
+   "image": "https://static.sosfanta.com/202512/bc734797dc0b902f9f83398a77372522-e1766315519380.jpeg",
+   "date": "2026-12-27T09:00:25+00:00"
   },
   {
    "title": "Inter, Carlos Augusto è ormai recuperato: va verso la convocazione col Sassuolo, come sarà gestito",
@@ -50269,105 +50368,6 @@
    "url": "https://www.sosfanta.com/focus/mercato-varela-romano-inter-juve-napoli-dortmund/",
    "image": "https://static.sosfanta.com/2026/12/Varela-3c3973f1ab59-e1796290569807.jpeg",
    "date": "2026-12-26T09:15:19+00:00"
-  },
-  {
-   "title": "Inter, dalla speranza per Dimarco alle ultime sul rientro di Carlos Augusto e la gestione di Calhanoglu",
-   "summary": "Il Corriere dello Sport dal proprio portale web aggiorna in merito alla situazione degli infortunati dell'Inter: da Dimarco a Carlos Augusto, le ultime.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/inter-dimarco-carlos-augusto-calhanoglu-infortunio-tempi-di-recupero-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/10/GettyImages-2300052624-baa106fb7269-e1792232442468.jpeg",
-   "date": "2026-12-26T09:00:45+00:00"
-  },
-  {
-   "title": "BREAKING - Lecce, arriva la risposta di Bonucci alla chiamata per la panchina",
-   "summary": "Leonardo Bonucci al Lecce? È arrivata la decisione dell'ex difensore della Juventus che ha scelto tra la prima panchina in Serie A e l'Italia",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/bonucci-lecce-risposta-italia-mancini/",
-   "image": "https://static.sosfanta.com/2026/12/bonucci-09d5ce7abb58.jpg",
-   "date": "2026-12-26T08:15:28+00:00"
-  },
-  {
-   "title": "Napoli, cosa manca per André e la posizione del Sassuolo su Thorstvedt per gennaio: le ultime",
-   "summary": "Il Napoli si muove nel mercato in entrata in vista di gennaio e lo fa su più piste. Dal Brasile prosegue la trattativa con il Corinthians per André.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/andre-thorstvedt-napoli-sassuolo-calciomercato-gennaio-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/10/GettyImages-2293174410-74d3984ac8e7-e1793131046343.jpeg",
-   "date": "2026-12-26T08:00:03+00:00"
-  },
-  {
-   "title": "Zirkzee, non c’è solo il Como in corsa in Serie A: un’altra squadra alla finestra per gennaio",
-   "summary": "Non c'è soltanto il Como sulle tracce di Joshua Zirkzee in vista del mercato invernale: gli aggiornamenti di Matteo Moretto, c'è un'altra italiana in corsa.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/como/zirkzee-non-ce-solo-il-como-in-corsa-in-serie-a-unaltra-squadra-alla-finestra-per-gennaio/",
-   "image": "https://static.sosfanta.com/2026/07/Zirkzee-39bb80da1570.jpg",
-   "date": "2026-12-26T07:00:47+00:00"
-  },
-  {
-   "title": "Curtis Jones, il rischio da non correre al fanta: il consiglio sugli scambi e sull'ipotesi di svincolarlo",
-   "summary": "L'esperienza italiana di Curtis Jones non è iniziata nel migliore dei modi. L'ex Liverpool ha collezionato appena due presenze da titolare in Serie A.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/curtis-jones-inter-fantacalcio-svincolo-scambi-asta-di-riparazione-cosa-fare/",
-   "image": "https://static.sosfanta.com/2026/10/GettyImages-2299926907-d42794070cf3-e1792513596153.jpeg",
-   "date": "2026-12-25T22:00:18+00:00"
-  },
-  {
-   "title": "Tabella indisponibili Serie A, tutti gli infortunati e i tempi di recupero per il fantacalcio: da Molina a Mandragora",
-   "summary": "Ecco la tabella indisponibili di SOS Fanta per la stagione 2026-2027, sempre aggiornata: tutti gli infortunati, gli squalificati e i diffidati di Serie A.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/indisponibili-e-squalificati/tabella-indisponibili-seriea-fantacalcio-asta-infortunati-tempi-recupero-squalificati-diffidati/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2306259125-cf8922d1f615-e1797868779522.jpg",
-   "date": "2026-12-25T21:30:42+00:00"
-  },
-  {
-   "title": "Napoli, le ultime su Vergara, Meret, Giovane e Buongiorno: i tempi di recupero e la gestione al fantacalcio",
-   "summary": "Il punto sugli infortunati di casa Napoli: ecco come stanno, quando possono tornare a disposizione di Allegri e cosa fare in chiave fantacalcio.",
-   "author": "Michael Di Chiaro",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/napoli-ultime-su-vergara-meret-giovane-buongiorno-tempi-recupero-gestione-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2305733853-f857c07f4add-e1795335782423.jpeg",
-   "date": "2026-12-25T21:00:56+00:00"
-  },
-  {
-   "title": "Da Kean a Saelemaekers, Belghali e Davis: tredici lungodegenti, i tempi di recupero e cosa fare al fantacalcio",
-   "summary": "Da Kean e Locatelli a Chukwueze, Saelemaekers e Davis: quando tornano tredici infortunati e cosa fare tra scambi e asta di riparazione al fantacalcio.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/probabili-formazioni/infortunati/infortunati-fantacalcio-kean-saelemaekers-belghali-davis-tempi-recupero-cosa-fare-fantacalcio-consigli-scambi/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2294647111-d65b11878edf-e1798043387457.jpg",
-   "date": "2026-12-25T20:45:25+00:00"
-  },
-  {
-   "title": "Dodò può salutare la Serie A e il fanta già a gennaio? Cosa risulta a Fabrizio Romano",
-   "summary": "Dodo ha un contratto in scadenza a giugno 2027 e l'Atletico Madrid si è mosso già per gennaio: cosa risulta a Fabrizio Romano",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/romano-dodo-serie-a-fanta-atletico/",
-   "image": "https://static.sosfanta.com/2026/12/dodo-3eca3a149767.jpg",
-   "date": "2026-12-25T20:30:00+00:00"
-  },
-  {
-   "title": "Buon Natale da SOS Fanta: ecco i cinque regali che vi siete fatti all’asta e vi ritrovate sotto l’albero",
-   "summary": "Buon Natale da SOS Fanta! Ecco cinque giocatori che, per rendimento e rapporto qualità-prezzo, si sono rivelati dei veri regali al fantacalcio.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/consigli-fantacalcio/buon-natale-da-sos-fanta-ecco-cinque-regali-che-vi-siete-fatti-asta-ritrovate-sotto-albero-fantacalcio-isaksen/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2311258924-a1f83e4ad9bc-e1798044087867.jpg",
-   "date": "2026-12-25T20:15:34+00:00"
-  },
-  {
-   "title": "Rigorista Juve, ecco la gerarchia dopo la prima parte di stagione: la situazione tra Woltemade e Kolo Muani",
-   "summary": "Tre su tre per Nick Woltemade, due su due per Randal Kolo Muani: questo il bilancio stagionale dei due attaccanti della Juventus dagli undici metri.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/juventus/rigorista-juve-gerarchia-fantacalcio-woltemade-kolomuani/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2305827651-cbb5591e3982-e1795353718999.jpeg",
-   "date": "2026-12-25T20:00:40+00:00"
   }
  ],
  "marketDifficulty": {
