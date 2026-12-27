@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T15:17:59+00:00",
+ "generatedAt": "2026-12-27T21:21:42+00:00",
  "season": "2026-27",
  "gameweek": 17,
  "note": "Stime calcolate con la sola storia precedente alla giornata 17 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento.",
@@ -19795,7 +19795,7 @@
    "appearances": 2,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.21,
-   "playProbability": 0.0,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.2073,
     "rf": 0.0078,
@@ -19816,7 +19816,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.36,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.1053,
     "rf": 0.0316,
@@ -19859,9 +19859,9 @@
    },
    "quotazione": 9.0,
    "fvm": 20.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true
@@ -21047,7 +21047,7 @@
    "appearances": 6,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.23,
-   "playProbability": 0.525,
+   "playProbability": 0.263,
    "events": {
     "gf": 0.1846,
     "rf": 0.0069,
@@ -21068,7 +21068,7 @@
     "q90": 6.44
    },
    "learnedVote": 6.49,
-   "learnedPlayProbability": 0.525,
+   "learnedPlayProbability": 0.263,
    "learnedEvents": {
     "gf": 0.1257,
     "rf": 0.0052,
@@ -21111,8 +21111,8 @@
    },
    "quotazione": 7.0,
    "fvm": 16.0,
-   "lineupSlot": "titolare",
-   "startingProbability": 60.0,
+   "lineupSlot": "panchina",
+   "startingProbability": 30.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -21978,7 +21978,7 @@
    "appearances": 13,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.29,
-   "playProbability": 0.285,
+   "playProbability": 0.613,
    "events": {
     "gf": 0.2308,
     "rf": 0.0069,
@@ -21999,7 +21999,7 @@
     "q90": 8.13
    },
    "learnedVote": 6.59,
-   "learnedPlayProbability": 0.285,
+   "learnedPlayProbability": 0.613,
    "learnedEvents": {
     "gf": 0.137,
     "rf": 0.0052,
@@ -22042,8 +22042,8 @@
    },
    "quotazione": 13.0,
    "fvm": 53.0,
-   "lineupSlot": null,
-   "startingProbability": null,
+   "lineupSlot": "titolare",
+   "startingProbability": 70.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -28084,7 +28084,7 @@
    "appearances": 8,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.14,
-   "playProbability": 0.285,
+   "playProbability": 0.0,
    "events": {
     "gf": 0.0666,
     "rf": 0.0006,
@@ -28105,7 +28105,7 @@
     "q90": 6.44
    },
    "learnedVote": 6.33,
-   "learnedPlayProbability": 0.285,
+   "learnedPlayProbability": 0.0,
    "learnedEvents": {
     "gf": 0.0455,
     "rf": 0.0042,
@@ -28148,9 +28148,9 @@
    },
    "quotazione": 8.0,
    "fvm": 16.0,
-   "lineupSlot": null,
-   "startingProbability": null,
-   "status": null,
+   "lineupSlot": "indisponibile",
+   "startingProbability": 0.0,
+   "status": "infortunato",
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true
@@ -35428,7 +35428,7 @@
    "appearances": 3,
    "gameweeksElapsed": 16,
    "estimatedVote": 5.94,
-   "playProbability": 0.0,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0251,
     "rf": 0.0003,
@@ -35449,7 +35449,7 @@
     "q90": 6.0
    },
    "learnedVote": 5.74,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.0558,
     "rf": 0.0032,
@@ -35490,9 +35490,9 @@
    },
    "quotazione": 4.0,
    "fvm": 8.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true
@@ -35849,7 +35849,7 @@
    "appearances": 7,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.0,
-   "playProbability": 0.83,
+   "playProbability": 0.428,
    "events": {
     "gf": 0.0995,
     "rf": 0.0008,
@@ -35870,7 +35870,7 @@
     "q90": 7.7
    },
    "learnedVote": 6.13,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.428,
    "learnedEvents": {
     "gf": 0.0449,
     "rf": 0.0044,
@@ -35913,8 +35913,8 @@
    },
    "quotazione": 4.0,
    "fvm": 14.0,
-   "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "lineupSlot": "panchina",
+   "startingProbability": 49.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -38965,7 +38965,7 @@
    "appearances": 12,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.2,
-   "playProbability": 0.0,
+   "playProbability": 0.446,
    "events": {
     "gf": 0.1447,
     "rf": 0.0008,
@@ -38986,7 +38986,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.58,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.446,
    "learnedEvents": {
     "gf": 0.0484,
     "rf": 0.0044,
@@ -39029,9 +39029,9 @@
    },
    "quotazione": 18.0,
    "fvm": 87.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": "titolare",
+   "startingProbability": 51.0,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true
@@ -49238,15 +49238,15 @@
     {
      "opzioni": [
       {
-       "player_id": "4459",
-       "giocatore": "Rovella",
-       "titolarita_pct": 60,
+       "player_id": "7314",
+       "giocatore": "Taylor K.",
+       "titolarita_pct": 70,
        "ruolo": "C"
       },
       {
-       "player_id": "6629",
-       "giocatore": "Dele-Bashiru",
-       "titolarita_pct": 40,
+       "player_id": "4459",
+       "giocatore": "Rovella",
+       "titolarita_pct": 30,
        "ruolo": "C"
       }
      ]
@@ -49271,6 +49271,22 @@
        "giocatore": "Dybala",
        "titolarita_pct": 49,
        "ruolo": "A"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "7181",
+       "giocatore": "Wesley",
+       "titolarita_pct": 51,
+       "ruolo": "D"
+      },
+      {
+       "player_id": "6986",
+       "giocatore": "Rensch",
+       "titolarita_pct": 49,
+       "ruolo": "D"
       }
      ]
     },
@@ -50010,13 +50026,49 @@
  ],
  "news": [
   {
-   "title": "Torino, sondaggi dall'estero per Vlasic: cosa risulta e la posizione del club granata",
-   "summary": "Le ultime sul fantasista del Torino: dalle voci sul suo futuro ai sondaggi da parte di alcuni club esteri, la situazione.",
-   "author": "Michael Di Chiaro",
+   "title": "FLASH - Lazio, Taylor subito in gruppo! Cosa filtra verso la Fiorentina, per Sutalo e Doekhi...",
+   "summary": "Taylor era uscito dolorante in Supercoppa per un fastidio alla coscia: oggi si è allenato con la squadra. Sutalo e Doekhi ancora out",
+   "author": "Matteo Pifferi",
    "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/torino-sondaggi-sullestero-per-vlasic-cosa-risulta-e-la-posizione-del-club-granata/",
-   "image": "https://static.sosfanta.com/2026/09/Vlasic-b2465c5ad2c5-e1790242501424.jpg",
-   "date": "2026-12-27T15:00:27+00:00"
+   "url": "https://www.sosfanta.com/news-formazioni/lazio-taylor-allenamento-sutalo-doekhi-fiorentina/",
+   "image": "https://static.sosfanta.com/2026/12/Taylor-f5db3a14f5e6-e1796393980393.jpeg",
+   "date": "2026-12-27T21:05:48+00:00"
+  },
+  {
+   "title": "Galliani: \"Con Mancini non ancora scattata la scintilla: lo chiamo tre volte al giorno per dirgli…\"",
+   "summary": "Il presidente della FIGC, Adriano Galliani, nel corso di un'intervista rilasciata ai microfoni di Sky ha parlato anche del suo rapporto con il commissario te...",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/galliani-mancini-nazionale-figc/",
+   "image": "https://static.sosfanta.com/202402/b3420734ce7b78c05ed17202757b4f51.jpg",
+   "date": "2026-12-27T21:00:24+00:00"
+  },
+  {
+   "title": "FLASH - Napoli, trattativa in corso per la cessione di Rrahmani e nuovi contatti in queste ore: le ultimissime",
+   "summary": "Si potrebbe presto delineare il futuro lontano da Napoli per Amir Rrahmani. Come riporta Sky, prosegue ed entra nel vivo la trattativa tra il club azzurro ed...",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/napoli-rrahmani-besiktas-calciomercato-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2309721550-bfb84252af32-e1798399720168.jpeg",
+   "date": "2026-12-27T20:45:21+00:00"
+  },
+  {
+   "title": "Moretto - Garnacho fuori dai piani dell’Aston Villa: tenete a mente il nome per questa big italiana",
+   "summary": "Tra i tanti nomi che hanno iniziato a circolare in ottica Roma c'è anche quello di Alejandro Garnacho, destinato a lasciare l'Aston Villa a gennaio",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/garnacho-aston-villa-gennaio-mercato-big-italia/",
+   "image": "https://static.sosfanta.com/2026/12/garnacho-ed1c74edcdd3.jpg",
+   "date": "2026-12-27T20:15:51+00:00"
+  },
+  {
+   "title": "Endrick, ecco la verità dietro al suo silenzio e quello del Milan: cosa risulta a Fabrizio Romano",
+   "summary": "Cosa c'è dietro il silenzio di Endrick e del Milan di questi giorni? Lo spiega Fabrizio Romano, che parla così del futuro del brasiliano.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/endrick-verita-silenzio-milan/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2303333659-a3969c845e3d-e1797431330385.jpg",
+   "date": "2026-12-27T20:00:10+00:00"
   },
   {
    "title": "BREAKING - Roma, buone notizie per Gasperini: oggi Wesley e Pellegrini parzialmente in gruppo! Mancini e Molina…",
@@ -50025,7 +50077,97 @@
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/news/breaking-roma-buone-notizie-per-gasperini-oggi-wesley-e-pellegrini-parzialmente-in-gruppo-mancini-e-molina/",
    "image": "https://static.sosfanta.com/2026/12/GettyImages-2303385519-c57e28424122-e1798383771631.jpg",
-   "date": "2026-12-27T14:45:42+00:00"
+   "date": "2026-12-27T19:45:42+00:00"
+  },
+  {
+   "title": "Romano - Donnarumma, l'addio al City a giugno sempre più concreto: cosa risulta sull'Inter! E a gennaio…",
+   "summary": "Occhio al futuro di Gigio Donnarumma, che può davvero tornare in Serie A la prossima stagione: eco cosa risulta a Fabrizio Romano.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/inter/romano-donnarumma-addio-city-inter/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2311820449-75e6b5f83cd8-e1798365248633.jpg",
+   "date": "2026-12-27T19:15:08+00:00"
+  },
+  {
+   "title": "Simone Inzaghi, futuro da definire: le ultime sul possibile ritorno in Italia e cosa risulta a Fabrizio Romano",
+   "summary": "Il contratto di Simone Inzaghi con l'Al-Nassr scadrà il prossimo 30 giugno: ecco le ultime indiscrezioni sul suo futuro.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/simone-inzaghi-futuro-da-definire-le-ultime-sul-possibile-ritorno-in-italia-e-cosa-risulta-a-fabrizio-romano/",
+   "image": "https://static.sosfanta.com/202604/43626f96b1defe27ae650a393a6282cc-scaled-e1775384522167.jpeg",
+   "date": "2026-12-27T19:00:04+00:00"
+  },
+  {
+   "title": "Tabella indisponibili Serie A, tutti gli infortunati e i tempi di recupero per il fantacalcio: da Molina a Mandragora",
+   "summary": "Ecco la tabella indisponibili di SOS Fanta per la stagione 2026-2027, sempre aggiornata: tutti gli infortunati, gli squalificati e i diffidati di Serie A.",
+   "author": "Alessandro Cosattini",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/indisponibili-e-squalificati/tabella-indisponibili-seriea-fantacalcio-asta-infortunati-tempi-recupero-squalificati-diffidati/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2306259125-cf8922d1f615-e1797868779522.jpg",
+   "date": "2026-12-27T18:30:42+00:00"
+  },
+  {
+   "title": "Romano - Cosa filtra sul futuro di Jashari: la situazione e la posizione del Milan e di Amorim",
+   "summary": "In casa rossonera tiene banco la questione relativa al futuro del centrocampista svizzero: le ultime da Fabrizio Romano.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/romano-cosa-filtra-sul-futuro-di-jashari-la-situazione-e-la-posizione-del-milan-e-di-amorim/",
+   "image": "https://static.sosfanta.com/2026/12/Jashari-01b2b664cdf9-e1796593040461.jpg",
+   "date": "2026-12-27T18:00:17+00:00"
+  },
+  {
+   "title": "Moretto - Questo club estero spinge per Dovbyk: la situazione, l'offerta e la posizione di Roma e Bologna",
+   "summary": "L'attaccante ucraino di proprietà della Roma ma in prestito al Bologna potrebbe lasciare la Serie A già a gennaio: ecco che cosa sta succedendo.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/roma/moretto-questo-club-estero-spinge-per-dovbyk-la-situazione-le-cifre-e-la-posizione-di-roma-e-bologna/",
+   "image": "https://static.sosfanta.com/2026/12/Dovbyk-370d878dcd22-e1797325711725.jpg",
+   "date": "2026-12-27T17:30:33+00:00"
+  },
+  {
+   "title": "Moretto - Yildiz, la verità sul sondaggio concreto del PSG e la posizione della Juve! E a gennaio...",
+   "summary": "Il PSG è davvero su Kenan Yildiz? E come si porrebbe la Juve in caso di assalto dei francesi per il trequartista turco? Ecco cosa risulta a Matteo Moretto.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/juventus/moretto-yildiz-la-verita-sul-sondaggio-concreto-del-psg-e-la-posizione-della-juve-e-a-gennaio/",
+   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-27-14-37-39-2cb274c049d8-e1798378692358.jpg",
+   "date": "2026-12-27T17:15:59+00:00"
+  },
+  {
+   "title": "Kelly può lasciare la Juventus a gennaio: le voci sulla Premier e cosa risulta a Fabrizio Romano",
+   "summary": "Riflettori puntati sul difensore inglese della Juve che sta trovando poco spazio con Spalletti: gli scenari per il mercato di gennaio.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/kelly-puo-lasciare-la-juve-a-gennaio-le-voci-sulla-premier-e-cosa-risulta-a-fabrizio-romano/",
+   "image": "https://static.sosfanta.com/202504/7cb0ab53b1d6a1819874e6d59f30bc00-e1745910520288.jpg",
+   "date": "2026-12-27T16:30:40+00:00"
+  },
+  {
+   "title": "Fiorentina, Vanoli sorride: Njie e Pongracic in gruppo, le ultime su Pedro Gonçalves",
+   "summary": "La Fiorentina è tornata al lavoro al Viola Park agli ordini di Paolo Vanoli: ecco tutte le ultime dall'allenamento della viola.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/fiorentina/fiorentina-njie-pongracic-allenamento-gruppo-ultime-goncalves/",
+   "image": "https://static.sosfanta.com/2026/11/njie-29a0ba1f6357.jpg",
+   "date": "2026-12-27T16:00:31+00:00"
+  },
+  {
+   "title": "Inter, voci su Stankovic nel mirino di questo club di Serie A! Ecco che cosa risulta a Matteo Moretto",
+   "summary": "Le ultime sul futuro del centrocampista dell'Inter dopo l'accostamento ad un'altra squadra italiana: ecco cosa risulta a Matteo Moretto.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/inter/inter-voci-su-stankovic-nel-mirino-del-bologna-ecco-che-cosa-risulta-a-matteo-moretto/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2302403720-1-dbf4b52055f6.jpg",
+   "date": "2026-12-27T15:30:37+00:00"
+  },
+  {
+   "title": "Torino, sondaggi dall'estero per Vlasic: cosa risulta e la posizione del club granata",
+   "summary": "Le ultime sul fantasista del Torino: dalle voci sul suo futuro ai sondaggi da parte di alcuni club esteri, la situazione.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/torino-sondaggi-sullestero-per-vlasic-cosa-risulta-e-la-posizione-del-club-granata/",
+   "image": "https://static.sosfanta.com/2026/09/Vlasic-b2465c5ad2c5-e1790242501424.jpg",
+   "date": "2026-12-27T15:00:27+00:00"
   },
   {
    "title": "La Juventus vuole un attaccante: da Varela a Sorloth e Mateta, il punto di Matteo Moretto",
@@ -50037,15 +50179,6 @@
    "date": "2026-12-27T14:30:11+00:00"
   },
   {
-   "title": "Moretto - Yildiz, la verità sul sondaggio concreto del PSG e la posizione della Juve! E a gennaio...",
-   "summary": "Il PSG è davvero su Kenan Yildiz? E come si porrebbe la Juve in caso di assalto dei francesi per il trequartista turco? Ecco cosa risulta a Matteo Moretto.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/juventus/moretto-yildiz-la-verita-sul-sondaggio-concreto-del-psg-e-la-posizione-della-juve-e-a-gennaio/",
-   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-27-14-37-39-2cb274c049d8-e1798378692358.jpg",
-   "date": "2026-12-27T14:15:59+00:00"
-  },
-  {
    "title": "Cagliari, il futuro di Mina è tutto da scrivere: dall'ultimo infortunio al mercato, lo scenario",
    "summary": "Situazione da monitorare in casa Cagliari per quanto riguarda Mina: dall'ultimo infortunio ai possibili scenari di mercato.",
    "author": "Michael Di Chiaro",
@@ -50055,22 +50188,22 @@
    "date": "2026-12-27T14:00:42+00:00"
   },
   {
-   "title": "Romano - Donnarumma, l'addio al City a giugno sempre più concreto: cosa risulta sull'Inter! E a gennaio…",
-   "summary": "Occhio al futuro di Gigio Donnarumma, che può davvero tornare in Serie A la prossima stagione: eco cosa risulta a Fabrizio Romano.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/inter/romano-donnarumma-addio-city-inter/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2311820449-75e6b5f83cd8-e1798365248633.jpg",
-   "date": "2026-12-27T13:45:08+00:00"
-  },
-  {
    "title": "NEWS - Novità Carlos! Orsolini, Di Lorenzo, Taylor, Doekhi, Goncalves, Njie, Yildiz, K. Thuram, Vlasic, Mina...",
    "summary": "Prosegue la pausa per le feste natalizie, col campionato che ricomincerà sabato prossimo: ecco le novità su infortunati e non solo in ottica fantacalcio.",
    "author": "Marco Astori",
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/probabili-formazioni/infortunati/news-novita-carlos-orsolini-di-lorenzo-taylor-doekhi-goncalves-njie-yildiz-k-thuram-vlasic-mina/",
    "image": "https://static.sosfanta.com/2026/12/Screenshot-2026-12-26-alle-22.18.04-6259cee74776-e1798359435878.jpg",
-   "date": "2026-12-27T13:15:46+00:00"
+   "date": "2026-12-27T13:45:46+00:00"
+  },
+  {
+   "title": "Le Normand può lasciare l'Atletico e ci sono voci sull'Inter per gennaio: il punto di Fabrizio Romano! E per Stones...",
+   "summary": "Robin Le Normand è uno dei nomi accostati all'Inter per il mercato di gennaio: cosa risulta a Fabrizio Romano e Matteo Moretto",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/le-normand-inter-atletico-mercato-romano-stones/",
+   "image": "https://static.sosfanta.com/2026/12/le-normand-09db034d6714.jpg",
+   "date": "2026-12-27T13:15:20+00:00"
   },
   {
    "title": "Fiorentina, oggi allenamento al Viola Park: cosa filtra sulle condizioni di Njie e Gonçalves",
@@ -50091,21 +50224,12 @@
    "date": "2026-12-27T12:00:20+00:00"
   },
   {
-   "title": "Le Normand può lasciare l'Atletico e ci sono voci sull'Inter per gennaio: il punto di Fabrizio Romano! E per Stones...",
-   "summary": "Robin Le Normand è uno dei nomi accostati all'Inter per il mercato di gennaio: cosa risulta a Fabrizio Romano e Matteo Moretto",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/le-normand-inter-atletico-mercato-romano-stones/",
-   "image": "https://static.sosfanta.com/2026/12/le-normand-09db034d6714.jpg",
-   "date": "2026-12-27T11:45:20+00:00"
-  },
-  {
    "title": "Lazio, oggi la ripresa degli allenamenti: Taylor da valutare, le ultime su Doekhi e Sutalo",
    "summary": "Questo pomeriggio la Lazio riprenderà gli allenamenti a Formello dopo la vittoria di martedì in Supercoppa: le ultime su Taylor, Doekhi e Sutalo.",
    "author": "Michael Di Chiaro",
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/news/lazio-oggi-la-ripresa-degli-allenamenti-taylor-da-valutare-le-ultime-su-doekhi-e-sutalo/",
-   "image": "https://static.sosfanta.com/2026/12/Taylor-f5db3a14f5e6-e1796393980393.jpeg",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2306818950-c58ce88ad1fe-e1795700121186.jpeg",
    "date": "2026-12-27T11:00:17+00:00"
   },
   {
@@ -50116,6 +50240,15 @@
    "url": "https://www.sosfanta.com/news/bologna-orsolini-come-sta-condizioni-cosa-filtra-ritorno/",
    "image": "https://static.sosfanta.com/2026/12/GettyImages-2292290771-5538d19ba052-e1797373833348.jpg",
    "date": "2026-12-27T10:00:32+00:00"
+  },
+  {
+   "title": "Garnacho ai margini anche all'Aston Villa: cosa può succedere a gennaio e cosa filtra sulle squadre italiane",
+   "summary": "L'argentino, arrivato all'Aston Villa in prestito con obbligo condizionato dal Chelsea, è sparito dai radar: Fabrizio Romano ha fatto il punto della situazio...",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/garnacho-ai-margini-anche-allaston-villa-cosa-puo-succedere-a-gennaio-e-cosa-filtra-sulle-squadre-italiane/",
+   "image": "https://static.sosfanta.com/2026/07/GettyImages-2273222253-e8503bee88c3-scaled-e1783714716850.jpg",
+   "date": "2026-12-27T10:00:14+00:00"
   },
   {
    "title": "Zaniolo: \"Ora sono il Nicolò migliore! La verità sulla Lazio, Gasperini e non amo fare promesse ma sul futuro dico...\"",
@@ -50251,123 +50384,6 @@
    "url": "https://www.sosfanta.com/news/lecce-calabro-allenatore-comunicato/",
    "image": "https://static.sosfanta.com/2026/12/GettyImages-879035898-e36f28b5fa79-e1798295297851.jpg",
    "date": "2026-12-26T17:00:53+00:00"
-  },
-  {
-   "title": "FLASH - Lecce, è fatta per Antonio Calabro! Sarà lui il nuovo allenatore: i dettagli del contratto",
-   "summary": "Il Lecce riparte da Antonio Calabro: è stato raggiunto l'accordo con il nuovo tecnico giallorosso. I dettagli sulla durata del suo contratto.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/lecce/flash-lecce-fatta-per-antonio-calabro-sara-lui-nuovo-allenatore-dettagli-del-contratto-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-879035898-e36f28b5fa79-e1798295297851.jpg",
-   "date": "2026-12-26T16:30:32+00:00"
-  },
-  {
-   "title": "Pinamonti scavalcato da Noslin: chi può tenerlo al fantacalcio e chi deve pensare agli scambi o allo svincolo",
-   "summary": "Se invece avete soltanto Pinamonti e vi serve un giocatore che garantisca maggiore continuità, potete sacrificarlo in uno scambio.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/pinamonti-fantacalcio-lazio-noslin-cosa-fare-gestione-asta-scambi/",
-   "image": "https://static.sosfanta.com/2026/09/Pinamonti-85de2b83bfed-e1788812368779.jpg",
-   "date": "2026-12-26T16:00:00+00:00"
-  },
-  {
-   "title": "Taylor: \"Dicevano che saremmo retrocessi: follia il primo posto! Lo screzio con Gattuso? Ecco cosa mi disse\"",
-   "summary": "Fra i giocatori che sono esplosi in questa stagione nella Lazio capolista in Serie A c'è Kenneth Taylor, uno degli intoccabili di Gennaro Gattuso nella sua s...",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/taylor-gattuso-lazio-2/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2306818950-c58ce88ad1fe-e1795700121186.jpeg",
-   "date": "2026-12-26T15:00:24+00:00"
-  },
-  {
-   "title": "Pochi bonus da Goncalo Ramos al fantacalcio: in quale caso conviene scambiarlo e in quale puntarci ancora",
-   "summary": "Tre gol, due assist e un rigore sbagliato in 16 partite a voto: decisamente troppo poco per chi aveva investito su Gonçalo Ramos come primo slot in attacco.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/goncalo-ramos-milan-cosa-fare-al-fantacalcio-scambi-asta-svincolo/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2307008864-333dbcb1ab98-e1795943059846.jpeg",
-   "date": "2026-12-26T14:00:03+00:00"
-  },
-  {
-   "title": "Casi in attacco e cosa fare al fantacalcio: da Ramos e Dybala a Berardi, Beto, Pinamonti, Yeboah e Touré",
-   "summary": "Tra rendimento al di sotto delle aspettative, gerarchie e mercato di gennaio, ecco cosa fare con questi sette attaccanti al fantacalcio.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/consigli-fantacalcio/casi-attacco-cosa-fare-fantacalcio-ramos-dybala-berardi-beto-pinamonti-yeboah-toure-consigli-scambi/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2310709789-e5a527564029-e1797937318948.jpg",
-   "date": "2026-12-26T13:15:51+00:00"
-  },
-  {
-   "title": "Romano - Inter, la verità sulle voci di Thuram in Premier League e il punto sul rinnovo del contratto",
-   "summary": "I tifosi dell'Inter si devono preoccupare sul futuro di Marcus Thuram? Negli ultimi giorni si è parlato di possibili assalti dalla Premier League.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/marcus-thuram-inter-premier-league-calciomercato-fantacalcio-rinnovo/",
-   "image": "https://static.sosfanta.com/2026/12/Thuram-e7b61d93baa0-e1797927612875.jpg",
-   "date": "2026-12-26T13:00:04+00:00"
-  },
-  {
-   "title": "Sky - Lecce, scelta fatta per il nuovo allenatore! Avviati i contatti per liberarlo dal club: le ultime",
-   "summary": "Il Lecce ha scelto il successore di Eusebio Di Francesco: avviati i contatti per liberare il tecnico. Le ultime sulla panchina giallorossa.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/lecce/sky-lecce-scelta-fatta-per-il-nuovo-allenatore-avviati-i-contatti-per-liberarlo-ecco-chi-e-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2192773656-0c997f535c31-e1798290273954.jpg",
-   "date": "2026-12-26T12:15:05+00:00"
-  },
-  {
-   "title": "Caso Mastantuono, input dalla Fiorentina: i veri motivi! I dialoghi col Real e per interrompere il prestito...",
-   "summary": "Altri aggiornamenti sul caso Franco Mastantuono, esploso in questi giorni in casa Fiorentina: ecco gli aggiornamenti di Matteo Moretto.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/fiorentina/caso-mastantuono-input-fiorentina-veri-motivi-dialoghi-realmadrid-interrompere-prestito/",
-   "image": "https://static.sosfanta.com/2026/11/Mastantuono-ccbba7501993-e1793871233921.jpeg",
-   "date": "2026-12-26T12:00:58+00:00"
-  },
-  {
-   "title": "Forbs: \"Giocare al Milan per me significherebbe molto!\". Ecco cosa risulta a Fabrizio Romano",
-   "summary": "L'esterno del Club Brugge manda un segnale pubblico molto importante dopo le voci di mercato. E Fabrizio Romano fa il punto della situazione su Forbs-Milan.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/forbs-milan-club-brugge-calciomercato-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2300319016-44ee200ed057-e1798267023764.jpeg",
-   "date": "2026-12-26T11:15:32+00:00"
-  },
-  {
-   "title": "Juve e Roma su Dorgu e il possibile scambio Cambiaso-Sorloth: le due situazioni spiegate da Fabrizio Romano",
-   "summary": "La Juve si muove per il mercato di gennaio, si per quanto riguarda le entrate che le possibili uscite per fare spazio a nuovi acquisti.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/juve-roma-dorgu-manchester-united-cambiaso-sorloth-atletico-madrid-calciomercato-fantacalcio/",
-   "image": "https://static.sosfanta.com/202606/99c682f88792975a873d7be4ffdb7e13-e1780838993686.jpg",
-   "date": "2026-12-26T11:00:01+00:00"
-  },
-  {
-   "title": "Romano - Napoli, De Bruyne ha già salutato! Gatti, Olivera, Politano, Lucca e la verità su S. Esposito",
-   "summary": "Il Napoli sarà una delle squadre più attive in questa finestra invernale di mercato: gli aggiornamenti di Romano su KDB, Lucca, Olivera, Politano ed Esposito",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/romano-napoli-kdb-gatti-olivera-politano-esposito/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2307400879-0365cc4dc3ba-e1796638039122.jpeg",
-   "date": "2026-12-26T10:15:58+00:00"
-  },
-  {
-   "title": "Dybala in crisi, anche al fantacalcio: cosa fare con lui, il consiglio sulla gestione fra scambi e svincolo",
-   "summary": "Paulo Dybala chiude il 2026 ancora senza gol in questo campionato. Quattro assist in 11 partite a voto e una fantamedia del 6,68.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/dybala-roma-fantacalcio-cosa-fare-svincolo-asta-di-riparazione-scambi/",
-   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-12-18-56-39-61359c2599bd-e1797098221723.jpg",
-   "date": "2026-12-26T10:00:30+00:00"
-  },
-  {
-   "title": "Romano - Si scalda il mercato per Varela: dall’Inter a Juve e Napoli, ecco chi lo vuole ora e chi a giugno",
-   "summary": "Gustavo Varela è uno dei nomi più chiacchierati in vista del mercato di gennaio: Juve, Napoli, Inter ed estero, ecco il punto della situazione secondo Romano",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/focus/mercato-varela-romano-inter-juve-napoli-dortmund/",
-   "image": "https://static.sosfanta.com/2026/12/Varela-3c3973f1ab59-e1796290569807.jpeg",
-   "date": "2026-12-26T09:15:19+00:00"
   }
  ],
  "marketDifficulty": {
