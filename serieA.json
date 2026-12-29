@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T12:50:11+00:00",
+ "generatedAt": "2026-12-29T16:30:40+00:00",
  "season": "2026-27",
  "gameweek": 17,
  "note": "Stime calcolate con la sola storia precedente alla giornata 17 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento.",
@@ -9815,8 +9815,8 @@
    },
    "quotazione": 9.0,
    "fvm": 25.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 5.0,
+   "lineupSlot": null,
+   "startingProbability": null,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -11613,7 +11613,7 @@
    "appearances": 10,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.29,
-   "playProbability": 0.35,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.1832,
     "rf": 0.0069,
@@ -11634,7 +11634,7 @@
     "q90": 6.42
    },
    "learnedVote": 6.58,
-   "learnedPlayProbability": 0.35,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.1364,
     "rf": 0.0052,
@@ -11676,7 +11676,7 @@
    "quotazione": 5.0,
    "fvm": 13.0,
    "lineupSlot": "panchina",
-   "startingProbability": 40.0,
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -20898,7 +20898,7 @@
    "appearances": 0,
    "gameweeksElapsed": 0,
    "estimatedVote": 6.15,
-   "playProbability": 0.0,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0871,
     "rf": 0.0084,
@@ -20919,7 +20919,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.43,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.1043,
     "rf": 0.0059,
@@ -20943,9 +20943,9 @@
    },
    "quotazione": 11.0,
    "fvm": 31.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": false
@@ -30199,7 +30199,7 @@
    "appearances": 14,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.13,
-   "playProbability": 0.83,
+   "playProbability": 0.446,
    "events": {
     "gf": 0.1727,
     "rf": 0.0008,
@@ -30220,7 +30220,7 @@
     "q90": 8.18
    },
    "learnedVote": 6.5,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.446,
    "learnedEvents": {
     "gf": 0.0986,
     "rf": 0.0044,
@@ -30264,7 +30264,7 @@
    "quotazione": 11.0,
    "fvm": 26.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 51.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -31980,7 +31980,7 @@
    "appearances": 6,
    "gameweeksElapsed": 16,
    "estimatedVote": 5.97,
-   "playProbability": 0.044,
+   "playProbability": 0.428,
    "events": {
     "gf": 0.0911,
     "rf": 0.0008,
@@ -32001,7 +32001,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.05,
-   "learnedPlayProbability": 0.044,
+   "learnedPlayProbability": 0.428,
    "learnedEvents": {
     "gf": 0.045,
     "rf": 0.0044,
@@ -32045,7 +32045,7 @@
    "quotazione": 8.0,
    "fvm": 15.0,
    "lineupSlot": "panchina",
-   "startingProbability": 5.0,
+   "startingProbability": 49.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -49305,6 +49305,22 @@
        "ruolo": "C"
       }
      ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "4807",
+       "giocatore": "Hermoso",
+       "titolarita_pct": 51,
+       "ruolo": "D"
+      },
+      {
+       "player_id": "7529",
+       "giocatore": "Koulierakis",
+       "titolarita_pct": 49,
+       "ruolo": "D"
+      }
+     ]
     }
    ]
   },
@@ -50026,6 +50042,105 @@
  ],
  "news": [
   {
+   "title": "BREAKING - Roma, Pellegrini si allena in gruppo! Le ultime su Wesley, Hermoso, Mancini e Molina",
+   "summary": "La Roma si allena in vista del match di sabato contro il Frosinone: ecco tutti gli aggiornamenti su Pellegrini, Wesley, Hermoso, Mancini e Molina.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/breaking-roma-pellegrini-si-allena-in-gruppo-le-ultime-su-wesley-hermoso-mancini-e-molina/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2309643281-36d3f30b438f-e1798558333875.jpg",
+   "date": "2026-12-29T16:15:30+00:00"
+  },
+  {
+   "title": "Lazio, problemi per Rovella e Cancellieri: cosa filtra sulle condizioni e le ultime su Taylor, Doekhi e Sutalo",
+   "summary": "Le ultime dall'infermeria della Lazio verso la Fiorentina: novità sulle condizioni di Rovella, Cancellieri, Taylor, Doekhi e Sutalo.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/lazio/lazio-taylor-sutalo-tempi-doekhi-infortunio-tempi-di-recupero-cancellieri-rovella-problemi/",
+   "image": "https://static.sosfanta.com/202604/82672aae1e8f3a1b30568582b23b57a5.jpeg",
+   "date": "2026-12-29T16:00:02+00:00"
+  },
+  {
+   "title": "HERE WE GO - Lucca lascia il Napoli ma non il fantacalcio: raggiunto l'accordo con questo club",
+   "summary": "Lorenzo Lucca si appresta a lasciare il Napoli ma non il campionato italiano. Il centravanti ex Udinese è ad un passo dal cambiare squadra.",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/focus/here-we-go-lucca-napoli-accordo/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2303361669-c016b78ae491-e1797892013915.jpeg",
+   "date": "2026-12-29T15:45:22+00:00"
+  },
+  {
+   "title": "ULTIM'ORA - Como, Jesus Rodriguez si allena in gruppo! Le ultime e cosa filtra verso il Lecce",
+   "summary": "Lo spagnolo è tornato a lavorare con la squadra dopo due mesi di stop: le sue condizioni e cosa filtra sulla sua possibile convocazione contro i salentini.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/como-jesus-rodriguez-allenamento-gruppo-ultime-cosa-filtra-verso-lecce/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2237176146-198b5827a38b-e1798552907925.jpg",
+   "date": "2026-12-29T15:15:57+00:00"
+  },
+  {
+   "title": "Juve, dalla data messa nel mirino da K. Thuram per il rientro alla gestione di Yildiz: le ultime",
+   "summary": "In casa bianconera c'è una bella novità e riguarda Khephren Thuram: il francese si è allenato da solo anche a Natale e corre verso il recupero.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/juve-thuram-yildiz-infortunio-tempi-di-recupero-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2310186235-c494f0b2b2c2-e1798449497375.jpeg",
+   "date": "2026-12-29T15:00:00+00:00"
+  },
+  {
+   "title": "Moretto - Due big di Serie A sulle tracce di Cambiaghi: il piano del Bologna e del calciatore",
+   "summary": "Nicolò Cambiaghi potrebbe cambiare maglia a gennaio? A questa domanda risponde Matteo Moretto, sul canale Youtube di Fabrizio Romano",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/moretto-cambiaghi-napoli-roma-bologna-fanta/",
+   "image": "https://static.sosfanta.com/2026/12/cambiaghi-a485046e5ca5.jpg",
+   "date": "2026-12-29T14:30:46+00:00"
+  },
+  {
+   "title": "Moretto - Il Napoli si è fatto vivo per Mastantuono: ecco cosa sta succedendo con la Fiorentina",
+   "summary": "Matteo Moretto dal canale YouTube di Fabrizio Romano ha fatto il punto della situazione sul fantasista argentino, svelando una novità che riguarda il Napoli.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/mastantuono-napoli-fiorentina-calciomercato-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2309691280-451865b4d75f-e1798540598483.jpeg",
+   "date": "2026-12-29T14:15:49+00:00"
+  },
+  {
+   "title": "Milan, le ultime dall'allenamento: le condizioni di Rabiot e cosa filtra verso il Monza",
+   "summary": "Le ultime da Milanello in vista della sfida contro il Monza: tutti gli aggiornamenti su Rabiot e non solo.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/milan-le-ultime-dallallenamento-le-condizioni-di-rabiot-e-cosa-filtra-verso-il-monza/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2308571746-44fad6ff3de3-e1798100937760.jpg",
+   "date": "2026-12-29T14:00:17+00:00"
+  },
+  {
+   "title": "FLASH - Cagliari, Mina e non solo: tre giocatori in vendita e fuori dal progetto tecnico! Novità Massolin",
+   "summary": "Il Cagliari è pronto a perfezionare le prime mosse in chiave mercato, sia in entrata che in uscita. Sono diversi i giocatori che potrebbero lasciare la Sarde...",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/flash-cagliari-mina-e-non-solo-tre-giocatori-in-vendita-e-fuori-dal-progetto-tecnico-novita-massolin/",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2301109973-d16ee678570b-e1793538654622.jpeg",
+   "date": "2026-12-29T13:15:19+00:00"
+  },
+  {
+   "title": "Napoli, cosa filtra sull'utilizzo di Di Lorenzo contro il Parma! Novità anche su Buongiorno",
+   "summary": "Il Napoli continua la preparazione in vista di Parma e arrivano buone notizie dall'infermeria che dovrebbe restituire al gruppo Alessandro Buongiorno.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/napoli-parma-di-lorenzo-buongiorno-infortunio-fantacalcio-tempi-di-recupero/",
+   "image": "https://static.sosfanta.com/2026/12/di-lorenzo-b96654a7a7f4.jpeg",
+   "date": "2026-12-29T13:00:54+00:00"
+  },
+  {
+   "title": "BREAKING - Vitinha pronto a lasciare il Genoa ma può restare al fantacalcio: c’è l’offerta a titolo definitivo",
+   "summary": "Vitinha vicino a lasciare il Genoa. Il centravanti portoghese classe 2000 potrebbe cambiare maglia ma restare comunque in Italia",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/vitinha-genoa-futuro-serie-a/",
+   "image": "https://static.sosfanta.com/2026/12/vitinha-e41353ed3490.jpg",
+   "date": "2026-12-29T12:15:13+00:00"
+  },
+  {
    "title": "Roma, dal motivo dell'assenza dall'allenamento per Hermoso a Mancini, Wesley e Molina: le novità",
    "summary": "Sabato torna la Serie A e all’Olimpico arriva il Frosinone: la Roma è tornata al lavoro per preparare la sfida ai ciociari. E il Messaggero fa il punto sull'...",
    "author": "Daniele Najjar",
@@ -50035,15 +50150,6 @@
    "date": "2026-12-29T12:00:07+00:00"
   },
   {
-   "title": "FLASH - Cagliari, Mina e non solo: tre giocatori in vendita e fuori dal progetto tecnico! Novità Massolin",
-   "summary": "Il Cagliari è pronto a perfezionare le prime mosse in chiave mercato, sia in entrata che in uscita. Sono diversi i giocatori che potrebbero lasciare la Sarde...",
-   "author": "Michael Di Chiaro",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/flash-cagliari-mina-e-non-solo-tre-giocatori-in-vendita-e-fuori-dal-progetto-tecnico-novita-massolin/",
-   "image": "https://static.sosfanta.com/2026/11/GettyImages-2301109973-d16ee678570b-e1793538654622.jpeg",
-   "date": "2026-12-29T11:45:19+00:00"
-  },
-  {
    "title": "Moreira: \"Scudetto e EL? Rispondo così! Amorim, Modric, Endrick, Leao, Ramos e sogno di fare come Jashari\"",
    "summary": "\"Il modo in cui legge la partita e capisce il calcio è una qualità che non hanno molti centravanti\", dice Moreira su Gonçalo Ramos",
    "author": "Matteo Pifferi",
@@ -50051,15 +50157,6 @@
    "url": "https://www.sosfanta.com/news/moreira-milan-scudetto-europa-league-jashari-endrick-ramos/",
    "image": "https://static.sosfanta.com/2026/11/Moreira-f912beb2c2f9-e1795172911840.jpg",
    "date": "2026-12-29T11:30:10+00:00"
-  },
-  {
-   "title": "BREAKING - Vitinha pronto a lasciare il Genoa ma può restare al fantacalcio: c’è l’offerta a titolo definitivo",
-   "summary": "Vitinha vicino a lasciare il Genoa. Il centravanti portoghese classe 2000 potrebbe cambiare maglia ma restare comunque in Italia",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/vitinha-genoa-futuro-serie-a/",
-   "image": "https://static.sosfanta.com/2026/12/vitinha-e41353ed3490.jpg",
-   "date": "2026-12-29T11:15:13+00:00"
   },
   {
    "title": "Bologna, cosa filtra sulla convocazione di Orsolini per la Juve! Su Alhassane, Enem e Dovbyk...",
@@ -50303,87 +50400,6 @@
    "url": "https://www.sosfanta.com/news/fiorentina-pongracic-parisi-njie-goncalves/",
    "image": "https://static.sosfanta.com/2026/12/pongracic-cca42168c046.jpg",
    "date": "2026-12-28T17:00:47+00:00"
-  },
-  {
-   "title": "Calabro: \"Al Lecce manca la bava alla bocca! Geubbels, Stulic, Monteiro, N'Dri, Fatah, il modulo e il mercato\"",
-   "summary": "Comincia l'era Antonio Calabro al Lecce. Il nuovo tecnico giallorosso è stato presentato oggi nella sede del club.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/calabro-lecce/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-879035898-59786f2a2bec-e1798444484403.jpg",
-   "date": "2026-12-28T16:45:27+00:00"
-  },
-  {
-   "title": "Juve, ripresi gli allenamenti: Yildiz ha lavorato regolarmente col gruppo! Piccolo \"intoppo\" per McKennie, Thuram...",
-   "summary": "Novità sugli infortunati di casa Juve e sulle idee di Spalletti dal Corriere dello Sport: focus su Yildiz, tra campo e mercato",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/juventus-yildiz-bologna-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2305821199-62cbf034674b-e1796111029869.jpg",
-   "date": "2026-12-28T16:00:40+00:00"
-  },
-  {
-   "title": "Moretto - Dovbyk lascia il fanta? Una squadra sta accelerando! Parma, Udinese e Sassuolo...",
-   "summary": "Dove giocherà Artem Dovbyk da gennaio in poi? Ci sono diverse squadre in Serie A sul centravanti ucraino, le novità di Matteo Moretto.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/moretto-dovbyk-puo-lasciare-il-fantacalcio-questa-squadra-sta-accelerando-parma-udinese-e-sassuolo/",
-   "image": "https://static.sosfanta.com/2026/09/Dovbyk-7b6e055d8fe9-e1788717668531.jpg",
-   "date": "2026-12-28T15:00:59+00:00"
-  },
-  {
-   "title": "Milan, le novità dall'allenamento: cosa filtra sul rientro di Rabiot con il Monza! Su Gabbia ed Estupinan...",
-   "summary": "Come riporta MilanNews, nella sessione odierna d'allenamento agli ordini di Ruben Amorim sia Adrien Rabiot sia Matteo Gabbia hanno lavorato a parte.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/milan-rabiot-gabbia-infortunio-tempi-di-recupero/",
-   "image": "https://static.sosfanta.com/2026/12/Rabiot-aefe80bbc313-e1796747888605.jpg",
-   "date": "2026-12-28T14:30:27+00:00"
-  },
-  {
-   "title": "Lazio, si teme lesione per Doekhi! Cosa risulta su Taylor verso la Fiorentina e come sta Sutalo",
-   "summary": "Problemi in difesa per la Lazio: Sutalo e Doekhi restano fuori mentre Taylor dovrebbe essere al 100% e in campo dall'inizio con la Fiorentina",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/lazio-lesione-doekhi-sutalo-taylor/",
-   "image": "https://static.sosfanta.com/2026/12/doekhi-7cdf4f2edaad.jpg",
-   "date": "2026-12-28T14:00:05+00:00"
-  },
-  {
-   "title": "NEWS - Rabiot, Dimarco, Yildiz, Orsolini, Wesley, Taylor, Carlos, Di Lorenzo, Njie, Molina, Neres: le ultime",
-   "summary": "Le vacanze natalizie sono ormai alle spalle: le squadre di Serie A stanno riprendendo a lavorare in vista della 17^ giornata.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/rabiot-dimarco-yildiz-orsolini-wesley-carlos-di-lorenzo-njie-molina-mastantuono-infortunio-tempi-di-recupero-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2308571834-0e6f5a5fb746-e1798446664417.jpeg",
-   "date": "2026-12-28T13:15:59+00:00"
-  },
-  {
-   "title": "Napoli, Buongiorno vicino al rientro! Di Lorenzo, Meret, Beukema e Vergara: le ultime",
-   "summary": "Le ultime in casa Napoli sul fronte infortunati: Di Lorenzo potrebbe rientrare contro il Parma domenica, gli altri restano fuori",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/napoli-buongiorno-rientro-di-lorenzo-meret/",
-   "image": "https://static.sosfanta.com/2026/12/di-lorenzo-b96654a7a7f4.jpeg",
-   "date": "2026-12-28T13:00:42+00:00"
-  },
-  {
-   "title": "Romano - Juve, novità sulle chiamate dal PSG per Yildiz! Ecco la cifra folle che servirebbe per la cessione",
-   "summary": "Sono giorni caldi in casa Juventus sul fronte Kenan Yildiz. Si parla molto dell'interesse da parte del Paris Saint-Germain per il fantasista turco.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/yildiz-juve-paris-saint-germain-calciomercato-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2310186235-c494f0b2b2c2-e1798449497375.jpeg",
-   "date": "2026-12-28T12:45:58+00:00"
-  },
-  {
-   "title": "Ds Fiorentina: \"Mastantuono? Parliamo con il Real, resta a questa condizione! Atta, mercato e 12 punti inaccettabili\"",
-   "summary": "Il direttore sportivo della Fiorentina, Fabio Paratici, ha rilasciato una intervista ai microfoni di Radio Anch’io Sport su Rai Radio 1: le sue parole.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/fiorentina-paratici-mastantuono-real-madrid-calciomercato-fantacalcio-atta/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2310104600-c45199aeea81-e1798447443137.jpeg",
-   "date": "2026-12-28T12:15:41+00:00"
   }
  ],
  "marketDifficulty": {
