@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T12:00:36+00:00",
+ "generatedAt": "2026-12-30T16:03:14+00:00",
  "season": "2026-27",
  "gameweek": 17,
  "note": "Stime calcolate con la sola storia precedente alla giornata 17 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento.",
@@ -2116,7 +2116,7 @@
    "appearances": 11,
    "gameweeksElapsed": 16,
    "estimatedVote": 5.98,
-   "playProbability": 0.611,
+   "playProbability": 0.829,
    "events": {
     "gf": 0.0709,
     "rf": 0.0049,
@@ -2137,7 +2137,7 @@
     "q90": 6.4
    },
    "learnedVote": 6.05,
-   "learnedPlayProbability": 0.611,
+   "learnedPlayProbability": 0.829,
    "learnedEvents": {
     "gf": 0.1451,
     "rf": 0.0073,
@@ -2181,7 +2181,7 @@
    "quotazione": 3.0,
    "fvm": 11.0,
    "lineupSlot": "titolare",
-   "startingProbability": 70.0,
+   "startingProbability": 95.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -4046,7 +4046,7 @@
    "appearances": 14,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.01,
-   "playProbability": 0.445,
+   "playProbability": 0.48,
    "events": {
     "gf": 0.0695,
     "rf": 0.0049,
@@ -4067,7 +4067,7 @@
     "q90": 6.28
    },
    "learnedVote": 6.04,
-   "learnedPlayProbability": 0.445,
+   "learnedPlayProbability": 0.48,
    "learnedEvents": {
     "gf": 0.1461,
     "rf": 0.007,
@@ -4109,7 +4109,7 @@
    "quotazione": 3.0,
    "fvm": 11.0,
    "lineupSlot": "titolare",
-   "startingProbability": 51.0,
+   "startingProbability": 55.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -6064,7 +6064,7 @@
    "appearances": 10,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.04,
-   "playProbability": 0.262,
+   "playProbability": 0.393,
    "events": {
     "gf": 0.0667,
     "rf": 0.0049,
@@ -6085,7 +6085,7 @@
     "q90": 6.13
    },
    "learnedVote": 5.95,
-   "learnedPlayProbability": 0.262,
+   "learnedPlayProbability": 0.393,
    "learnedEvents": {
     "gf": 0.1417,
     "rf": 0.0076,
@@ -6127,7 +6127,7 @@
    "quotazione": 10.0,
    "fvm": 37.0,
    "lineupSlot": "panchina",
-   "startingProbability": 30.0,
+   "startingProbability": 45.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -6859,7 +6859,7 @@
    "appearances": 15,
    "gameweeksElapsed": 16,
    "estimatedVote": 5.99,
-   "playProbability": 0.428,
+   "playProbability": 0.0,
    "events": {
     "gf": 0.0441,
     "rf": 0.0049,
@@ -6880,7 +6880,7 @@
     "q90": 6.23
    },
    "learnedVote": 6.11,
-   "learnedPlayProbability": 0.428,
+   "learnedPlayProbability": 0.0,
    "learnedEvents": {
     "gf": 0.1188,
     "rf": 0.0077,
@@ -6923,9 +6923,9 @@
    },
    "quotazione": 10.0,
    "fvm": 37.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 49.0,
-   "status": null,
+   "lineupSlot": "indisponibile",
+   "startingProbability": 0.0,
+   "status": "indisponibile",
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -20235,7 +20235,7 @@
    "appearances": 9,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.22,
-   "playProbability": 0.0,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.133,
     "rf": 0.0072,
@@ -20256,7 +20256,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.18,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.1521,
     "rf": 0.0458,
@@ -20299,9 +20299,9 @@
    },
    "quotazione": 25.0,
    "fvm": 177.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -24876,8 +24876,8 @@
    },
    "quotazione": 2.0,
    "fvm": 6.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 5.0,
+   "lineupSlot": null,
+   "startingProbability": null,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -28782,7 +28782,7 @@
    "appearances": 13,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.07,
-   "playProbability": 0.0,
+   "playProbability": 0.83,
    "events": {
     "gf": 0.0862,
     "rf": 0.0009,
@@ -28803,7 +28803,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.2,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.83,
    "learnedEvents": {
     "gf": 0.0763,
     "rf": 0.007,
@@ -28846,9 +28846,9 @@
    },
    "quotazione": 12.0,
    "fvm": 39.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": "titolare",
+   "startingProbability": 95.0,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -29133,7 +29133,7 @@
    "appearances": 6,
    "gameweeksElapsed": 16,
    "estimatedVote": 5.96,
-   "playProbability": 0.446,
+   "playProbability": 0.83,
    "events": {
     "gf": 0.0354,
     "rf": 0.0005,
@@ -29154,7 +29154,7 @@
     "q90": 6.3
    },
    "learnedVote": 5.88,
-   "learnedPlayProbability": 0.446,
+   "learnedPlayProbability": 0.83,
    "learnedEvents": {
     "gf": 0.0417,
     "rf": 0.0041,
@@ -29198,7 +29198,7 @@
    "quotazione": 9.0,
    "fvm": 20.0,
    "lineupSlot": "titolare",
-   "startingProbability": 51.0,
+   "startingProbability": 95.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -30548,7 +30548,7 @@
    "appearances": 8,
    "gameweeksElapsed": 15,
    "estimatedVote": 6.05,
-   "playProbability": 0.044,
+   "playProbability": 0.428,
    "events": {
     "gf": 0.1035,
     "rf": 0.0008,
@@ -30569,7 +30569,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.16,
-   "learnedPlayProbability": 0.044,
+   "learnedPlayProbability": 0.428,
    "learnedEvents": {
     "gf": 0.0836,
     "rf": 0.0052,
@@ -30613,7 +30613,7 @@
    "quotazione": 5.0,
    "fvm": 10.0,
    "lineupSlot": "panchina",
-   "startingProbability": 5.0,
+   "startingProbability": 49.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -31424,7 +31424,7 @@
    "appearances": 14,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.13,
-   "playProbability": 0.446,
+   "playProbability": 0.0,
    "events": {
     "gf": 0.154,
     "rf": 0.0007,
@@ -31445,7 +31445,7 @@
     "q90": 8.18
    },
    "learnedVote": 6.5,
-   "learnedPlayProbability": 0.446,
+   "learnedPlayProbability": 0.0,
    "learnedEvents": {
     "gf": 0.1112,
     "rf": 0.005,
@@ -31488,9 +31488,9 @@
    },
    "quotazione": 11.0,
    "fvm": 26.0,
-   "lineupSlot": "titolare",
-   "startingProbability": 51.0,
-   "status": null,
+   "lineupSlot": "indisponibile",
+   "startingProbability": 0.0,
+   "status": "infortunato",
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -32131,7 +32131,7 @@
    "appearances": 11,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.02,
-   "playProbability": 0.428,
+   "playProbability": 0.285,
    "events": {
     "gf": 0.0496,
     "rf": 0.0005,
@@ -32152,7 +32152,7 @@
     "q90": 6.34
    },
    "learnedVote": 5.89,
-   "learnedPlayProbability": 0.428,
+   "learnedPlayProbability": 0.285,
    "learnedEvents": {
     "gf": 0.0631,
     "rf": 0.004,
@@ -32195,8 +32195,8 @@
    },
    "quotazione": 3.0,
    "fvm": 12.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 49.0,
+   "lineupSlot": null,
+   "startingProbability": null,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -33276,7 +33276,7 @@
    "appearances": 6,
    "gameweeksElapsed": 16,
    "estimatedVote": 5.97,
-   "playProbability": 0.428,
+   "playProbability": 0.446,
    "events": {
     "gf": 0.12,
     "rf": 0.0011,
@@ -33297,7 +33297,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.05,
-   "learnedPlayProbability": 0.428,
+   "learnedPlayProbability": 0.446,
    "learnedEvents": {
     "gf": 0.0783,
     "rf": 0.0077,
@@ -33340,8 +33340,8 @@
    },
    "quotazione": 8.0,
    "fvm": 15.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 49.0,
+   "lineupSlot": "titolare",
+   "startingProbability": 51.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -34160,7 +34160,7 @@
    "appearances": 3,
    "gameweeksElapsed": 16,
    "estimatedVote": 5.96,
-   "playProbability": 0.446,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0681,
     "rf": 0.0009,
@@ -34181,7 +34181,7 @@
     "q90": 6.27
    },
    "learnedVote": 5.92,
-   "learnedPlayProbability": 0.446,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.0663,
     "rf": 0.0065,
@@ -34224,8 +34224,8 @@
    },
    "quotazione": 1.0,
    "fvm": 3.0,
-   "lineupSlot": "titolare",
-   "startingProbability": 51.0,
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -35637,7 +35637,7 @@
    "appearances": 12,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.0,
-   "playProbability": 0.83,
+   "playProbability": 0.481,
    "events": {
     "gf": 0.0545,
     "rf": 0.0008,
@@ -35658,7 +35658,7 @@
     "q90": 6.63
    },
    "learnedVote": 6.07,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.481,
    "learnedEvents": {
     "gf": 0.0581,
     "rf": 0.0057,
@@ -35702,7 +35702,7 @@
    "quotazione": 5.0,
    "fvm": 13.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 55.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -38453,7 +38453,7 @@
    "appearances": 10,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.03,
-   "playProbability": 0.428,
+   "playProbability": 0.393,
    "events": {
     "gf": 0.0925,
     "rf": 0.0008,
@@ -38474,7 +38474,7 @@
     "q90": 6.38
    },
    "learnedVote": 6.12,
-   "learnedPlayProbability": 0.428,
+   "learnedPlayProbability": 0.393,
    "learnedEvents": {
     "gf": 0.0719,
     "rf": 0.007,
@@ -38518,7 +38518,7 @@
    "quotazione": 8.0,
    "fvm": 25.0,
    "lineupSlot": "panchina",
-   "startingProbability": 49.0,
+   "startingProbability": 45.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -50777,22 +50777,6 @@
        "ruolo": "D"
       }
      ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "5885",
-       "giocatore": "Dodò",
-       "titolarita_pct": 51,
-       "ruolo": "D"
-      },
-      {
-       "player_id": "7175",
-       "giocatore": "Joao Mario",
-       "titolarita_pct": 49,
-       "ruolo": "D"
-      }
-     ]
     }
    ]
   },
@@ -50875,14 +50859,14 @@
     {
      "opzioni": [
       {
-       "player_id": "4807",
-       "giocatore": "Hermoso",
+       "player_id": "7529",
+       "giocatore": "Koulierakis",
        "titolarita_pct": 51,
        "ruolo": "D"
       },
       {
-       "player_id": "7529",
-       "giocatore": "Koulierakis",
+       "player_id": "6631",
+       "giocatore": "Ghilardi",
        "titolarita_pct": 49,
        "ruolo": "D"
       }
@@ -51409,31 +51393,15 @@
     {
      "opzioni": [
       {
-       "player_id": "7342",
-       "giocatore": "Elphege",
-       "titolarita_pct": 70,
+       "player_id": "7561",
+       "giocatore": "Lontani",
+       "titolarita_pct": 55,
        "ruolo": "A"
       },
       {
        "player_id": "7554",
        "giocatore": "Romero D.",
-       "titolarita_pct": 30,
-       "ruolo": "A"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "7561",
-       "giocatore": "Lontani",
-       "titolarita_pct": 51,
-       "ruolo": "A"
-      },
-      {
-       "player_id": "6229",
-       "giocatore": "Tourè E.",
-       "titolarita_pct": 49,
+       "titolarita_pct": 45,
        "ruolo": "A"
       }
      ]
@@ -51496,6 +51464,22 @@
     {
      "opzioni": [
       {
+       "player_id": "5840",
+       "giocatore": "Olivera",
+       "titolarita_pct": 55,
+       "ruolo": "D"
+      },
+      {
+       "player_id": "1852",
+       "giocatore": "Spinazzola",
+       "titolarita_pct": 45,
+       "ruolo": "D"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
        "player_id": "5131",
        "giocatore": "Gilmour",
        "titolarita_pct": 51,
@@ -51506,22 +51490,6 @@
        "giocatore": "Lobotka",
        "titolarita_pct": 49,
        "ruolo": "C"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "6809",
-       "giocatore": "Marianucci",
-       "titolarita_pct": 51,
-       "ruolo": "D"
-      },
-      {
-       "player_id": "1852",
-       "giocatore": "Spinazzola",
-       "titolarita_pct": 49,
-       "ruolo": "D"
       }
      ]
     }
@@ -51608,6 +51576,96 @@
  ],
  "news": [
   {
+   "title": "Mina fuori dal Cagliari e può lasciare il fantacalcio: la speranza del club e dove può finire il colombiano",
+   "summary": "Mina ormai è fuori dal progetto tecnico del Cagliari e il Corriere dello Sport non ha dubbi sul suo prossimo futuro: i dettagli",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/mina-cagliari-futuro-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/mina-b44a5a443d15.jpg",
+   "date": "2026-12-30T16:00:08+00:00"
+  },
+  {
+   "title": "Vanoli: \"Problemi per Pedro Goncalves e Joao Mario, come stanno! Pongracic recuperato e cosa chiedo al 2027\"",
+   "summary": "Le dichiarazioni di Paolo Vanoli verso Fiorentina-Lazio: dagli aggiornamenti sugli infortunati alle responsabilità del gruppo e agli obiettivi per il 2027.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/fiorentina/vanoli-problemi-per-pedro-goncalves-joao-mario-ecco-come-stanno-pongracic-recuperato-cosa-chiedo-al-2027-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2307355133-f6144b239cbe-e1798643929221.jpg",
+   "date": "2026-12-30T15:20:12+00:00"
+  },
+  {
+   "title": "ULTIM'ORA - Napoli, Di Lorenzo in gruppo! Le ultime e cosa filtra verso il Parma, novità Buongiorno",
+   "summary": "Giovanni Di Lorenzo è tornato ad allenarsi in gruppo: ecco le ultime in vista di Parma-Napoli. Novità anche su Buongiorno",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/napoli-di-lorenzo-gruppo-parma-buongiorno/",
+   "image": "https://static.sosfanta.com/2026/12/di-lorenzo-b96654a7a7f4.jpeg",
+   "date": "2026-12-30T15:15:30+00:00"
+  },
+  {
+   "title": "Parma, da Almqvist e Romero a Britschgi e Diego Carlos: le ultimissime verso il Napoli",
+   "summary": "L'operazione Napoli è partita per il Parma di Alberto Gilardino. I gialloblu sono al lavoro al Mutti Training Center: le ultime",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/almqvist-romero-britschgi-diego-carlos-parma-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2296229493-eb33d1288bc7-e1797269506666.jpeg",
+   "date": "2026-12-30T15:00:47+00:00"
+  },
+  {
+   "title": "BREAKING - Roma, Wesley torna in gruppo! Le novità su Hermoso, Mancini e la gestione di Dybala",
+   "summary": "Aggiornamenti importanti dall'infermeria della Roma verso la ripresa del campionato: le novità su Wesley, Hermoso, Mancini e Paulo Dybala.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/roma/breaking-roma-wesley-torna-in-gruppo-le-novita-hermoso-mancini-gestione-dybala-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/10/GettyImages-2294018194-801766281e4c-e1792259063103.jpg",
+   "date": "2026-12-30T14:15:58+00:00"
+  },
+  {
+   "title": "Inter, Carlos Augusto ancora a parte! Cosa filtra sulla convocazione per il Sassuolo",
+   "summary": "Chivu ha avuto tutta la squadra a disposizione ad eccezione di Carlos Augusto e Dimarco, che si sono allenati a parte: gli aggiornamenti",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/inter-carlos-augusto-parziale-sassuolo/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2306746973-6669bffca124-e1796650128450.jpeg",
+   "date": "2026-12-30T14:00:21+00:00"
+  },
+  {
+   "title": "FLASH - El Bilal Touré può lasciare il Parma ma non il fantacalcio: è rottura, ecco chi ci pensa in Serie A",
+   "summary": "El Bilal Touré prepara l'addio al Parma: le ultime di Fabrizio Romano sul futuro dell'attaccante e sulla possibilità che resti al fantacalcio.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/parma/flash-el-bilal-toure-puo-lasciare-iparma-ma-non-fantacalcio-rottura-ecco-chi-ci-pensa-in-seriea-mercato/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2302424195-c1366ec15a40-e1798637179120.jpg",
+   "date": "2026-12-30T13:45:29+00:00"
+  },
+  {
+   "title": "De Rossi: \"Penso a Lucca con Osmajic contro il Monza! Come sta Ostigard e quanto può stare fuori Messias\"",
+   "summary": "Il Genoa si prepara alla sfida in programma sabato 2 gennaio, alle 12.30, contro il Cagliari. Il tecnico rossoblu, Daniele De Rossi, ha parlato in conferenza...",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/de-rossi-genoa-cagliari-lucca/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2310864697-5d4cbb859a2b-e1798609911599.jpeg",
+   "date": "2026-12-30T13:15:44+00:00"
+  },
+  {
+   "title": "Dal recupero dall'infortunio fino alla trattativa col PSG: le ultime su Yildiz",
+   "summary": "\"Si va verso un ritorno graduale di Kenan Yildiz\", scrive il Corriere dello Sport sulle condizioni fisiche dell'attaccante turco",
+   "author": "Matteo Pifferi",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/yildiz-recupero-juve-bologna-psg/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2310186235-c494f0b2b2c2-e1798449497375.jpeg",
+   "date": "2026-12-30T13:00:19+00:00"
+  },
+  {
+   "title": "FLASH - Orsolini torna a lavorare in gruppo! Cosa filtra sulla convocazione contro la Juve",
+   "summary": "Arrivano importanti novità dal campo d'allenamento del Bologna, che domenica sfiderà la Juve di Spalletti allo stadio Dall'Ara: le ultime su Orsolini.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/flash-orsolini-torna-a-lavorare-in-gruppo-cosa-filtra-sulla-convocazione-contro-la-juve/",
+   "image": "https://static.sosfanta.com/2026/10/GettyImages-2296079372-03866256a28c-e1793346359807.jpeg",
+   "date": "2026-12-30T12:15:17+00:00"
+  },
+  {
    "title": "Roma, da Pellegrini e Wesley fino a Mancini, Hermoso e Molina: le ultime sugli infortunati verso il Frosinone",
    "summary": "\"Pellegrini e Wesley ci saranno, da valutare Hermoso che convive da un mese con delle noie muscolari\", scrive il Messaggero",
    "author": "Matteo Pifferi",
@@ -51617,22 +51675,13 @@
    "date": "2026-12-30T12:00:03+00:00"
   },
   {
-   "title": "FLASH - Orsolini torna a lavorare in gruppo! Cosa filtra sulla convocazione contro la Juve",
-   "summary": "Arrivano importanti novità dal campo d'allenamento del Bologna, che domenica sfiderà la Juve di Spalletti allo stadio Dall'Ara: le ultime su Orsolini.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/flash-orsolini-torna-a-lavorare-in-gruppo-cosa-filtra-sulla-convocazione-contro-la-juve/",
-   "image": "https://static.sosfanta.com/2026/10/GettyImages-2296079372-03866256a28c-e1793346359807.jpeg",
-   "date": "2026-12-30T11:45:17+00:00"
-  },
-  {
    "title": "Woltemade: \"Voglio restare alla Juve! Kolo Muani, la pallata di Spalletti e dicevate che non ero buono\"",
    "summary": "Nick Woltemade, attaccante della Juventus, ha rilasciato una lunga intervista a La Gazzetta dello Sport nel corso della quale ha affrontato diversi temi",
    "author": "Daniele Najjar",
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/news-formazioni/woltemade-futuro-juve-muani-spalletti/",
    "image": "https://static.sosfanta.com/2026/12/GettyImages-2311230364-9eb6c650dfd1-e1798613432486.jpeg",
-   "date": "2026-12-30T11:15:39+00:00"
+   "date": "2026-12-30T11:30:39+00:00"
   },
   {
    "title": "Napoli, come sta Di Lorenzo e cosa filtra verso il Parma! Buongiorno, Meret, KDB, Rrahmani...",
@@ -51640,7 +51689,7 @@
    "author": "Matteo Pifferi",
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/news/napoli-di-lorenzo-parma-meret-de-bruyne-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/di-lorenzo-b96654a7a7f4.jpeg",
+   "image": "https://static.sosfanta.com/2026/12/di-lorenzo-30f66af01d76.jpg",
    "date": "2026-12-30T11:00:46+00:00"
   },
   {
@@ -51885,87 +51934,6 @@
    "url": "https://www.sosfanta.com/news/milan-le-ultime-dallallenamento-le-condizioni-di-rabiot-e-cosa-filtra-verso-il-monza/",
    "image": "https://static.sosfanta.com/2026/12/GettyImages-2308571746-44fad6ff3de3-e1798100937760.jpg",
    "date": "2026-12-29T14:00:17+00:00"
-  },
-  {
-   "title": "Napoli, cosa filtra sull'utilizzo di Di Lorenzo contro il Parma! Novità anche su Buongiorno",
-   "summary": "Il Napoli continua la preparazione in vista di Parma e arrivano buone notizie dall'infermeria che dovrebbe restituire al gruppo Alessandro Buongiorno.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/napoli-parma-di-lorenzo-buongiorno-infortunio-fantacalcio-tempi-di-recupero/",
-   "image": "https://static.sosfanta.com/2026/12/di-lorenzo-b96654a7a7f4.jpeg",
-   "date": "2026-12-29T13:00:54+00:00"
-  },
-  {
-   "title": "Roma, dal motivo dell'assenza dall'allenamento per Hermoso a Mancini, Wesley e Molina: le novità",
-   "summary": "Sabato torna la Serie A e all’Olimpico arriva il Frosinone: la Roma è tornata al lavoro per preparare la sfida ai ciociari. E il Messaggero fa il punto sull'...",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/roma-hermoso-mancini-wesley-molina-infortunio-tempi-di-recupero-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/08/Molina-d190759b72c1-e1787348898908.jpg",
-   "date": "2026-12-29T12:00:07+00:00"
-  },
-  {
-   "title": "Moreira: \"Scudetto e EL? Rispondo così! Amorim, Modric, Endrick, Leao, Ramos e sogno di fare come Jashari\"",
-   "summary": "\"Il modo in cui legge la partita e capisce il calcio è una qualità che non hanno molti centravanti\", dice Moreira su Gonçalo Ramos",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/moreira-milan-scudetto-europa-league-jashari-endrick-ramos/",
-   "image": "https://static.sosfanta.com/2026/11/Moreira-f912beb2c2f9-e1795172911840.jpg",
-   "date": "2026-12-29T11:30:10+00:00"
-  },
-  {
-   "title": "Bologna, cosa filtra sulla convocazione di Orsolini per la Juve! Su Alhassane, Enem e Dovbyk...",
-   "summary": "Il poker composto da Riccardo Orsolini, Rahim Alhassane, Artem Dovbyk e Jay Enem ha fatto ancora differenziato: le novità in casa del Bologna.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/bologna-orsolini-juve-enem-alhassane-e-dovbyk-infortunio-tempi-di-recupero-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/08/GettyImages-2276737182-fbb70bc5d646-scaled-e1787086366664.jpeg",
-   "date": "2026-12-29T11:00:22+00:00"
-  },
-  {
-   "title": "NEWS - Rabiot, Dimarco, Di Lorenzo, Yildiz, Wesley, Zapata, C. Augusto, Doekhi, Orsolini e dubbio Hermoso",
-   "summary": "Le squadre di Serie A hanno ripreso a lavorare in vista della 17^ giornata di campionato. Ecco tutte le novità in ottica fantacalcio.",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/rabiot-dimarco-di-lorenzo-yildiz-wesley-hermoso/",
-   "image": "https://static.sosfanta.com/2026/12/IMG_6061-12073bbed6dc-e1796639035492.jpg",
-   "date": "2026-12-29T10:45:53+00:00"
-  },
-  {
-   "title": "Lautaro: \"Se parlo c'è un motivo, va alzato il livello! Pio, Chivu, Stones, Jones, Spence e i rigori...\"",
-   "summary": "Le parole di Lautaro Martinez, al Corriere della Sera: il capitano dell'Inter spiega anche il suo sfogo dopo il 3-3 contro il Torino",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/lautaro-intervista-corsera-chivu-esposito/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2306972100-968c6bbb9973.jpg",
-   "date": "2026-12-29T10:15:30+00:00"
-  },
-  {
-   "title": "Inter, quando potrebbe rientrare Dimarco e cosa filtra sulla presenza di Carlos Augusto col Sassuolo",
-   "summary": "Gli aggiornamenti su Dimarco dopo l'esito degli esami e come sta Carlos Augusto, in dubbio per il match contro il Sassuolo",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/inter-dimarco-carlos-augusto/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2309684403-3fe3763131fa-e1798444460284.jpeg",
-   "date": "2026-12-29T10:00:39+00:00"
-  },
-  {
-   "title": "Tabella indisponibili Serie A, tutti gli infortunati e i tempi di recupero per il fantacalcio: da Molina a Mandragora",
-   "summary": "Ecco la tabella indisponibili di SOS Fanta per la stagione 2026-2027, sempre aggiornata: tutti gli infortunati, gli squalificati e i diffidati di Serie A.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/indisponibili-e-squalificati/tabella-indisponibili-seriea-fantacalcio-asta-infortunati-tempi-recupero-squalificati-diffidati/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2306259125-cf8922d1f615-e1797868779522.jpg",
-   "date": "2026-12-29T09:30:42+00:00"
-  },
-  {
-   "title": "Milan, cosa filtra su Rabiot verso Monza e quando può rientrare Gabbia",
-   "summary": "Il Milan è tornato al lavoro ieri a Milanello e arrivano novità importanti su Rabiot: ecco tutti gli aggiornamenti anche su Gabbia",
-   "author": "Matteo Pifferi",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/milan-rabiot-dubbio-monza-gabbia/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2308571746-44fad6ff3de3-e1798100937760.jpg",
-   "date": "2026-12-29T09:00:24+00:00"
   }
  ],
  "marketDifficulty": {
