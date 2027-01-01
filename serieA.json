@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T13:05:54Z",
+ "generatedAt": "2027-01-01T16:39:09+00:00",
  "season": "2026-27",
  "gameweek": 17,
  "note": "Stime calcolate con la sola storia precedente alla giornata 17 della stagione 2026-27. Ogni giocatore porta due stime indipendenti: una costruita a mano e una imparata dai dati. L'app usa la loro media, e il loro disaccordo abbassa la confidenza del consiglio. Lo storico stagionale FantaPlayer, se presente, rafforza con peso decrescente il prior personale. Titolarita', panchina, ballottaggi e indisponibili aggiornati dalle probabili formazioni del momento.",
@@ -1574,6 +1574,7 @@
   {
    "id": "7568",
    "name": "De Martis",
+   "fullName": null,
    "role": "A",
    "mantraRole": "Pc",
    "team": "Parma",
@@ -1914,7 +1915,7 @@
    "fvm": 51.0,
    "lineupSlot": "indisponibile",
    "startingProbability": 0.0,
-   "status": "infortunato",
+   "status": "indisponibile",
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -2363,6 +2364,7 @@
   {
    "id": "7602",
    "name": "Fatah",
+   "fullName": null,
    "role": "A",
    "mantraRole": "W;A",
    "team": "Lecce",
@@ -4033,6 +4035,7 @@
   {
    "id": "7561",
    "name": "Lontani",
+   "fullName": null,
    "role": "A",
    "mantraRole": "A",
    "team": "Parma",
@@ -4992,6 +4995,7 @@
   {
    "id": "6145",
    "name": "Ngonge",
+   "fullName": null,
    "role": "A",
    "mantraRole": "A",
    "team": "Monza",
@@ -7555,6 +7559,7 @@
   {
    "id": "7620",
    "name": "Zeballos",
+   "fullName": null,
    "role": "A",
    "mantraRole": "A",
    "team": "Monza",
@@ -9216,9 +9221,9 @@
    },
    "quotazione": 4.0,
    "fvm": 12.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": null,
+   "startingProbability": null,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -11778,12 +11783,12 @@
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
+   "photoURL": "https://images2.gazzettaobjects.it/assets-mc/calcio/giocatori/matteo_dagasso_01042004.png",
+   "photoProviderID": "gazzetta:matteo_dagasso_01042004",
    "marketProps": {
     "player_goal_scorer_anytime": 0.124,
     "player_assists": 0.227
-   },
-   "photoURL": "https://images2.gazzettaobjects.it/assets-mc/calcio/giocatori/matteo_dagasso_01042004.png",
-   "photoProviderID": "gazzetta:matteo_dagasso_01042004"
+   }
   },
   {
    "id": "2517",
@@ -11865,7 +11870,7 @@
    "fvm": 108.0,
    "lineupSlot": "indisponibile",
    "startingProbability": 0.0,
-   "status": "infortunato",
+   "status": "indisponibile",
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -12239,7 +12244,7 @@
    "appearances": 12,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.32,
-   "playProbability": 0.831,
+   "playProbability": 0.613,
    "events": {
     "gf": 0.2098,
     "rf": 0.0073,
@@ -12260,7 +12265,7 @@
     "q90": 7.93
    },
    "learnedVote": 6.52,
-   "learnedPlayProbability": 0.831,
+   "learnedPlayProbability": 0.613,
    "learnedEvents": {
     "gf": 0.132,
     "rf": 0.0073,
@@ -12304,7 +12309,7 @@
    "quotazione": 9.0,
    "fvm": 43.0,
    "lineupSlot": "titolare",
-   "startingProbability": 95.0,
+   "startingProbability": 70.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -13641,6 +13646,7 @@
   {
    "id": "7232",
    "name": "Fernandez T.",
+   "fullName": null,
    "role": "C",
    "mantraRole": "T;A",
    "team": "Venezia",
@@ -14968,6 +14974,7 @@
   {
    "id": "7625",
    "name": "Goncalves P.",
+   "fullName": null,
    "role": "C",
    "mantraRole": "W;T",
    "team": "Fiorentina",
@@ -15036,6 +15043,7 @@
   {
    "id": "4179",
    "name": "Gonzalez N.",
+   "fullName": null,
    "role": "C",
    "mantraRole": "W;A",
    "team": "Juventus",
@@ -15121,6 +15129,7 @@
   {
    "id": "7248",
    "name": "Gorter",
+   "fullName": null,
    "role": "C",
    "mantraRole": "M;C",
    "team": "Lecce",
@@ -15559,6 +15568,7 @@
   {
    "id": "7618",
    "name": "Hutchinson",
+   "fullName": null,
    "role": "C",
    "mantraRole": "W;A",
    "team": "Milan",
@@ -16086,6 +16096,7 @@
   {
    "id": "7092",
    "name": "Jovanovic",
+   "fullName": null,
    "role": "C",
    "mantraRole": "W;T",
    "team": "Udinese",
@@ -16958,6 +16969,7 @@
   {
    "id": "7571",
    "name": "Laerke",
+   "fullName": null,
    "role": "C",
    "mantraRole": "W;A",
    "team": "Lecce",
@@ -19069,6 +19081,7 @@
   {
    "id": "7619",
    "name": "Monteiro J.",
+   "fullName": null,
    "role": "C",
    "mantraRole": "W;A",
    "team": "Lecce",
@@ -22226,6 +22239,7 @@
   {
    "id": "5680",
    "name": "Sarr P.",
+   "fullName": null,
    "role": "C",
    "mantraRole": "M;C",
    "team": "Juventus",
@@ -22476,9 +22490,9 @@
    },
    "quotazione": 5.0,
    "fvm": 11.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": null,
+   "startingProbability": null,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -25054,6 +25068,7 @@
   {
    "id": "7312",
    "name": "Arizala",
+   "fullName": null,
    "role": "D",
    "mantraRole": "Ds;E",
    "team": "Udinese",
@@ -26901,6 +26916,7 @@
   {
    "id": "4147",
    "name": "Caleta-Car",
+   "fullName": null,
    "role": "D",
    "mantraRole": "Dc",
    "team": "Sassuolo",
@@ -26998,7 +27014,7 @@
    "appearances": 14,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.05,
-   "playProbability": 0.446,
+   "playProbability": 0.83,
    "events": {
     "gf": 0.0361,
     "rf": 0.0004,
@@ -27019,7 +27035,7 @@
     "q90": 6.37
    },
    "learnedVote": 5.94,
-   "learnedPlayProbability": 0.446,
+   "learnedPlayProbability": 0.83,
    "learnedEvents": {
     "gf": 0.0325,
     "rf": 0.0032,
@@ -27063,7 +27079,7 @@
    "quotazione": 5.0,
    "fvm": 13.0,
    "lineupSlot": "titolare",
-   "startingProbability": 51.0,
+   "startingProbability": 95.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -27443,7 +27459,7 @@
    "appearances": 12,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.17,
-   "playProbability": 0.0,
+   "playProbability": 0.262,
    "events": {
     "gf": 0.1581,
     "rf": 0.001,
@@ -27464,7 +27480,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.41,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.262,
    "learnedEvents": {
     "gf": 0.1135,
     "rf": 0.005,
@@ -27507,8 +27523,8 @@
    },
    "quotazione": 6.0,
    "fvm": 20.0,
-   "lineupSlot": null,
-   "startingProbability": null,
+   "lineupSlot": "panchina",
+   "startingProbability": 30.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -27888,7 +27904,7 @@
    "appearances": 13,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.05,
-   "playProbability": 0.428,
+   "playProbability": 0.83,
    "events": {
     "gf": 0.0374,
     "rf": 0.0004,
@@ -27909,7 +27925,7 @@
     "q90": 6.4
    },
    "learnedVote": 5.86,
-   "learnedPlayProbability": 0.428,
+   "learnedPlayProbability": 0.83,
    "learnedEvents": {
     "gf": 0.0335,
     "rf": 0.0033,
@@ -27952,8 +27968,8 @@
    },
    "quotazione": 4.0,
    "fvm": 8.0,
-   "lineupSlot": "panchina",
-   "startingProbability": 49.0,
+   "lineupSlot": "titolare",
+   "startingProbability": 95.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -28670,6 +28686,7 @@
   {
    "id": "6826",
    "name": "Dembelè A.",
+   "fullName": null,
    "role": "D",
    "mantraRole": "Dd;E",
    "team": "Lecce",
@@ -29740,7 +29757,7 @@
    "appearances": 8,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.06,
-   "playProbability": 0.0,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0737,
     "rf": 0.0007,
@@ -29761,7 +29778,7 @@
     "q90": 6.0
    },
    "learnedVote": 6.01,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.0537,
     "rf": 0.0053,
@@ -29804,9 +29821,9 @@
    },
    "quotazione": 3.0,
    "fvm": 13.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -30094,7 +30111,7 @@
    "appearances": 2,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.0,
-   "playProbability": 0.0,
+   "playProbability": 0.044,
    "events": {
     "gf": 0.0239,
     "rf": 0.0005,
@@ -30115,7 +30132,7 @@
     "q90": 6.0
    },
    "learnedVote": 5.96,
-   "learnedPlayProbability": 0.0,
+   "learnedPlayProbability": 0.044,
    "learnedEvents": {
     "gf": 0.033,
     "rf": 0.0032,
@@ -30158,9 +30175,9 @@
    },
    "quotazione": 3.0,
    "fvm": 7.0,
-   "lineupSlot": "indisponibile",
-   "startingProbability": 0.0,
-   "status": "infortunato",
+   "lineupSlot": "panchina",
+   "startingProbability": 5.0,
+   "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -30696,6 +30713,7 @@
   {
    "id": "6537",
    "name": "Goglichidze",
+   "fullName": null,
    "role": "D",
    "mantraRole": "Dd;Dc",
    "team": "Monza",
@@ -33779,6 +33797,7 @@
   {
    "id": "7599",
    "name": "Lulli",
+   "fullName": null,
    "role": "D",
    "mantraRole": "E",
    "team": "Roma",
@@ -34929,7 +34948,7 @@
    "appearances": 14,
    "gameweeksElapsed": 16,
    "estimatedVote": 6.04,
-   "playProbability": 0.83,
+   "playProbability": 0.0,
    "events": {
     "gf": 0.0477,
     "rf": 0.0004,
@@ -34950,7 +34969,7 @@
     "q90": 6.4
    },
    "learnedVote": 5.83,
-   "learnedPlayProbability": 0.83,
+   "learnedPlayProbability": 0.0,
    "learnedEvents": {
     "gf": 0.0472,
     "rf": 0.0031,
@@ -34993,9 +35012,9 @@
    },
    "quotazione": 6.0,
    "fvm": 13.0,
-   "lineupSlot": "titolare",
-   "startingProbability": 95.0,
-   "status": null,
+   "lineupSlot": "indisponibile",
+   "startingProbability": 0.0,
+   "status": "infortunato",
    "penaltyRank": null,
    "setPieceRank": null,
    "hasHistory": true,
@@ -36309,6 +36328,7 @@
   {
    "id": "5751",
    "name": "Patterson",
+   "fullName": null,
    "role": "D",
    "mantraRole": "Dd;E",
    "team": "Torino",
@@ -37013,6 +37033,7 @@
   {
    "id": "7413",
    "name": "Puczka",
+   "fullName": null,
    "role": "D",
    "mantraRole": "Ds;E",
    "team": "Genoa",
@@ -38601,6 +38622,7 @@
   {
    "id": "7621",
    "name": "Sugawara",
+   "fullName": null,
    "role": "D",
    "mantraRole": "Dd;E",
    "team": "Cagliari",
@@ -38946,6 +38968,7 @@
   {
    "id": "7605",
    "name": "Tchato",
+   "fullName": null,
    "role": "D",
    "mantraRole": "Dd;E",
    "team": "Frosinone",
@@ -38956,7 +38979,7 @@
    "appearances": 4,
    "gameweeksElapsed": 14,
    "estimatedVote": 5.92,
-   "playProbability": 0.446,
+   "playProbability": 0.83,
    "events": {
     "gf": 0.041,
     "rf": 0.0004,
@@ -38977,7 +39000,7 @@
     "q90": 6.0
    },
    "learnedVote": 5.85,
-   "learnedPlayProbability": 0.446,
+   "learnedPlayProbability": 0.83,
    "learnedEvents": {
     "gf": 0.0355,
     "rf": 0.0035,
@@ -39019,7 +39042,7 @@
    "quotazione": 3.0,
    "fvm": 8.0,
    "lineupSlot": "titolare",
-   "startingProbability": 51.0,
+   "startingProbability": 95.0,
    "status": null,
    "penaltyRank": null,
    "setPieceRank": null,
@@ -41873,6 +41896,7 @@
   {
    "id": "7048",
    "name": "De Marzi",
+   "fullName": null,
    "role": "P",
    "mantraRole": "Por",
    "team": "Roma",
@@ -42210,6 +42234,7 @@
   {
    "id": "2874",
    "name": "Ghidotti",
+   "fullName": null,
    "role": "P",
    "mantraRole": "Por",
    "team": "Parma",
@@ -42545,6 +42570,7 @@
   {
    "id": "7533",
    "name": "Happonen",
+   "fullName": null,
    "role": "P",
    "mantraRole": "Por",
    "team": "Bologna",
@@ -43981,6 +44007,7 @@
   {
    "id": "7557",
    "name": "Penev",
+   "fullName": null,
    "role": "P",
    "mantraRole": "Por",
    "team": "Lecce",
@@ -44229,6 +44256,7 @@
   {
    "id": "5707",
    "name": "Piana",
+   "fullName": null,
    "role": "P",
    "mantraRole": "Por",
    "team": "Udinese",
@@ -44481,6 +44509,7 @@
   {
    "id": "7531",
    "name": "Pozzi",
+   "fullName": null,
    "role": "P",
    "mantraRole": "Por",
    "team": "Venezia",
@@ -44882,6 +44911,7 @@
   {
    "id": "6344",
    "name": "Sanchez Ro.",
+   "fullName": null,
    "role": "P",
    "mantraRole": "Por",
    "team": "Como 1907",
@@ -45132,6 +45162,7 @@
   {
    "id": "7363",
    "name": "Siviero",
+   "fullName": null,
    "role": "P",
    "mantraRole": "Por",
    "team": "Torino",
@@ -45635,6 +45666,7 @@
   {
    "id": "7475",
    "name": "Strajnar",
+   "fullName": null,
    "role": "P",
    "mantraRole": "Por",
    "team": "Monza",
@@ -50604,6 +50636,83 @@
    ]
   },
   {
+   "name": "Fiorentina",
+   "formation": "4-3-2-1",
+   "isOfficial": false,
+   "ballottaggi": [
+    {
+     "opzioni": [
+      {
+       "player_id": "6827",
+       "giocatore": "Njie",
+       "titolarita_pct": 51,
+       "ruolo": "C"
+      },
+      {
+       "player_id": "7623",
+       "giocatore": "Gnonto",
+       "titolarita_pct": 49,
+       "ruolo": "A"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "7078",
+       "giocatore": "Mastantuono",
+       "titolarita_pct": 51,
+       "ruolo": "C"
+      },
+      {
+       "player_id": "7623",
+       "giocatore": "Gnonto",
+       "titolarita_pct": 49,
+       "ruolo": "A"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "4947",
+       "giocatore": "Brescianini",
+       "titolarita_pct": 51,
+       "ruolo": "C"
+      },
+      {
+       "player_id": "6294",
+       "giocatore": "Ndour",
+       "titolarita_pct": 49,
+       "ruolo": "C"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "7410",
+       "giocatore": "Viery",
+       "titolarita_pct": 51,
+       "ruolo": "D"
+      },
+      {
+       "player_id": "4378",
+       "giocatore": "Ranieri L.",
+       "titolarita_pct": 49,
+       "ruolo": "D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lazio",
+   "formation": "4-3-3",
+   "isOfficial": false,
+   "ballottaggi": []
+  },
+  {
    "name": "Torino",
    "formation": "3-5-2",
    "isOfficial": false,
@@ -50698,83 +50807,6 @@
    ]
   },
   {
-   "name": "Fiorentina",
-   "formation": "4-3-2-1",
-   "isOfficial": false,
-   "ballottaggi": [
-    {
-     "opzioni": [
-      {
-       "player_id": "6827",
-       "giocatore": "Njie",
-       "titolarita_pct": 51,
-       "ruolo": "C"
-      },
-      {
-       "player_id": "7623",
-       "giocatore": "Gnonto",
-       "titolarita_pct": 49,
-       "ruolo": "A"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "7078",
-       "giocatore": "Mastantuono",
-       "titolarita_pct": 51,
-       "ruolo": "C"
-      },
-      {
-       "player_id": "7623",
-       "giocatore": "Gnonto",
-       "titolarita_pct": 49,
-       "ruolo": "A"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "4947",
-       "giocatore": "Brescianini",
-       "titolarita_pct": 51,
-       "ruolo": "C"
-      },
-      {
-       "player_id": "6294",
-       "giocatore": "Ndour",
-       "titolarita_pct": 49,
-       "ruolo": "C"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "7410",
-       "giocatore": "Viery",
-       "titolarita_pct": 51,
-       "ruolo": "D"
-      },
-      {
-       "player_id": "4378",
-       "giocatore": "Ranieri L.",
-       "titolarita_pct": 49,
-       "ruolo": "D"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Lazio",
-   "formation": "4-3-3",
-   "isOfficial": false,
-   "ballottaggi": []
-  },
-  {
    "name": "Roma",
    "formation": "3-4-2-1",
    "isOfficial": false,
@@ -50863,38 +50895,6 @@
        "giocatore": "Bobcek",
        "titolarita_pct": 49,
        "ruolo": "A"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "7467",
-       "giocatore": "Calvani",
-       "titolarita_pct": 51,
-       "ruolo": "D"
-      },
-      {
-       "player_id": "5757",
-       "giocatore": "Cittadini",
-       "titolarita_pct": 49,
-       "ruolo": "D"
-      }
-     ]
-    },
-    {
-     "opzioni": [
-      {
-       "player_id": "7605",
-       "giocatore": "Tchato",
-       "titolarita_pct": 51,
-       "ruolo": "D"
-      },
-      {
-       "player_id": "5757",
-       "giocatore": "Cittadini",
-       "titolarita_pct": 49,
-       "ruolo": "D"
       }
      ]
     }
@@ -50996,6 +50996,22 @@
        "giocatore": "Thuram",
        "titolarita_pct": 49,
        "ruolo": "A"
+      }
+     ]
+    },
+    {
+     "opzioni": [
+      {
+       "player_id": "6274",
+       "giocatore": "Diouf",
+       "titolarita_pct": 70,
+       "ruolo": "C"
+      },
+      {
+       "player_id": "5877",
+       "giocatore": "Carlos Augusto",
+       "titolarita_pct": 30,
+       "ruolo": "D"
       }
      ]
     },
@@ -51531,22 +51547,211 @@
  ],
  "news": [
   {
-   "title": "Romano - Napoli, accelerata del Besiktas per Rrahmani! I nuovi contatti e cosa filtra sulla trattativa",
-   "summary": "Amir Rrahmani è destinato a lasciare il Napoli a gennaio: Fabrizio Romano fa il punto sulla trattativa con il Besiktas e sui possibili sviluppi.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/napoli/romano-napoli-accelerata-del-besiktas-per-rrahmani-nuovi-contatti-cosa-filtra-sulla-trattativa-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2309721550-bfb84252af32-e1798399720168.jpeg",
-   "date": "2026-12-31T22:00:22+00:00"
-  },
-  {
-   "title": "Roma, Garnacho possibilità concreta per gennaio: lo scenario. E il club ha avuto contatti anche per un altro nome",
-   "summary": "Garnacho può già lasciare l'Aston Villa e trovare una nuova destinazione sotto la regia del Chelsea: la posizione della Roma e cosa risulta a Fabrizio Romano.",
+   "title": "Zanetti: \"Rispondo sul futuro di Solet e Palma! Il modulo, Vojvoda, Zanoli, Miller, Zarraga e così gestirò Gueye\"",
+   "summary": "Paolo Zanetti ha parlato in conferenza stampa in vista di Udinese-Atalanta. Ecco le sue parole riportate.",
    "author": "Michael Di Chiaro",
    "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/roma-garnacho-possibilita-concreta-gennaio-cosa-puo-succedere/",
-   "image": "https://static.sosfanta.com/202607/df696cb7261feca4cad2097dd1e3c4aa.jpg",
-   "date": "2026-12-31T21:00:23+00:00"
+   "url": "https://www.sosfanta.com/news/zanetti-conferenza-udinese-atalanta/",
+   "image": "https://static.sosfanta.com/2027/01/GettyImages-2310871908-3d1fcd4aa233-e1798804327500.jpg",
+   "date": "2027-01-01T16:30:23+00:00"
+  },
+  {
+   "title": "BREAKING - Inter, Carlos Augusto è tornato in gruppo: cosa filtra verso il Sassuolo! Per Dimarco...",
+   "summary": "Può sorridere Cristian Chivu: il tecnico romeno oggi ha ritrovato Carlos Augusto, che, come riporta Sky, si è allenato in gruppo ad Appiano Gentile.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/inter/breaking-inter-carlos-augusto-gruppo-dimarco/",
+   "image": "https://static.sosfanta.com/2027/01/PHOTO-2027-01-01-17-15-57-69542fdb64ec.jpg",
+   "date": "2027-01-01T16:15:07+00:00"
+  },
+  {
+   "title": "Moretto - Juve, tre giocatori non sono intoccabili: chi può partire a gennaio e chi invece vuole restare",
+   "summary": "Possibili movimenti in uscita per la Juventus a gennaio: Moretto fa chiarezza sulla posizione della società e sulla volontà dei tre giocatori.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/juventus/moretto-juve-tre-giocatori-non-sono-intoccabili-chi-puo-partire-gennaio-chi-invece-vuole-restare-fantacalcio/",
+   "image": "https://static.sosfanta.com/202511/8a1f072a600011204bb58d17eadd5f20.jpeg",
+   "date": "2027-01-01T16:00:22+00:00"
+  },
+  {
+   "title": "Pisacane: \"Mendy ha avuto un problema! Mina e Nzola sono scelte del club. Su Carlos, Vitinha e il mercato...\"",
+   "summary": "Fabio Pisacane ha parlato in conferenza stampa alla vigilia di Cagliari-Genoa. Di seguito ecco le dichiarazioni del tecnico dei sardi.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/cagliari/pisacane-conferenza-cagliari-genoa/",
+   "image": "https://static.sosfanta.com/2027/01/GettyImages-2309498894-19085e521f68-e1798803124231.jpg",
+   "date": "2027-01-01T15:45:14+00:00"
+  },
+  {
+   "title": "Sky - Parma, altro colpo a sorpresa dopo Zwarts! In arrivo un rinforzo dal Lugano, ecco le cifre",
+   "summary": "Prosegue il mercato del Parma, pronto ad accogliere un nuovo rinforzo dal campionato svizzero: i dettagli dell'operazione riportati da Sky Sport.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/parma/sky-parma-altro-colpo-a-sorpresa-dopo-zwarts-in-arrivo-un-rinforzo-dal-lugano-ecco-cifre-mercato/",
+   "image": "https://static.sosfanta.com/2027/01/GettyImages-2301502784-a0712786bab5-e1798816805122.jpg",
+   "date": "2027-01-01T15:30:44+00:00"
+  },
+  {
+   "title": "Chi schierare a centrocampo alla diciassettesima giornata al fantacalcio: la divisione fascia per fascia",
+   "summary": "Nuova giornata di Serie A e fantacalcio, non possono mancare le indicazioni per i centrocampisti: ecco le nostre fasce e chi schierare, ma anche chi evitare.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/chi-schierare-centrocampo-17a-giornata-seriea-fantacalcio-consigli/",
+   "image": "https://static.sosfanta.com/2027/01/Moreira-a8d6f7ebe2a1-e1798705784501.jpg",
+   "date": "2027-01-01T15:20:35+00:00"
+  },
+  {
+   "title": "Amorim: \"Dobbiamo vincere un titolo! Quando tornano Rabiot, Gabbia, Saele, Chukwueze e farò rotazioni con Ramos\"",
+   "summary": "Le dichiarazioni di Ruben Amorim prima della sfida contro il Monza: i tempi di recupero degli infortunati del Milan, le strategie di mercato e gli obiettivi.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/milan/amorim-dobbiamo-vincere-un-titolo-quando-tornano-rabiot-gabbia-saelemaekers-chukwueze-faro-rotazioni-con-ramos-fantacalcio/",
+   "image": "https://static.sosfanta.com/2027/01/GettyImages-2310707694-7c5143f759bf-e1798812285170.jpg",
+   "date": "2027-01-01T15:15:21+00:00"
+  },
+  {
+   "title": "Mastantuono, futuro in bilico alla Fiorentina e occhio al Napoli: cosa filtra e la posizione del Real Madrid",
+   "summary": "Mastantuono potrebbe cambiare squadra già a gennaio: le valutazioni della Fiorentina, l'ipotesi Napoli e il ruolo decisivo del Real Madrid.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/fiorentina/mastantuono-futuro-in-bilico-alla-fiorentina-occhio-al-napoli-cosa-filtra-posizione-del-realmadrid-mercato-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2309691280-451865b4d75f-e1798540598483.jpeg",
+   "date": "2027-01-01T15:00:29+00:00"
+  },
+  {
+   "title": "FLASH - Milan, la decisione sulla convocazione di Rabiot per il Monza! Per Estupinan...",
+   "summary": "Le ultime dall'infermeria del Milan in vista della sfida contro il Monza: la decisione su Adrien Rabiot e le novità sulle condizioni di Estupinan.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/milan/flash-milan-la-decisione-sulla-convocazione-di-rabiot-per-monza-per-estupinan-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/Rabiot-aefe80bbc313-e1796747888605.jpg",
+   "date": "2027-01-01T14:15:00+00:00"
+  },
+  {
+   "title": "Nicola: \"Sohm è rientrato in gruppo! Rispondo su Franjic, Sverko, Correia e sul mercato\"",
+   "summary": "Davide Nicola ha parlato in conferenza stampa alla vigilia di Torino-Venezia. Di seguito ecco le parole del tecnico lagunare riportate da TMW.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/nicola-conferenza-torino-venezia/",
+   "image": "https://static.sosfanta.com/2027/01/GettyImages-2310845398-220782beb394-e1798802352907.jpg",
+   "date": "2027-01-01T14:00:26+00:00"
+  },
+  {
+   "title": "Gattuso: \"Rovella non ci sarà! Come stanno Sutalo e Doekhi, il mercato e il retroscena su Nico Gonzalez\"",
+   "summary": "Gennaro Gattuso è intervenuto in conferenza stampa alla vigilia del match di campionato che vedrà la Lazio fare visita alla Fiorentina. Di seguito ecco le pa...",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/gattuso-conferenza-fiorentina-lazio/",
+   "image": "https://static.sosfanta.com/2027/01/GettyImages-2309495219-cae00bed41e4-e1798802030826.jpg",
+   "date": "2027-01-01T13:15:44+00:00"
+  },
+  {
+   "title": "Romano - Milan, ecco come interpretare le parole di Modric sul futuro. Occhio a Palma: il punto",
+   "summary": "Movimenti in casa Milan, ma non ancora novità definitive per quanto riguarda Luka Modric: il croato ha spiegato di volersi prendere ancora del tempo.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/modric-milan-palma-calciomercato/",
+   "image": "https://static.sosfanta.com/2026/11/modric-92e013aba45d.jpg",
+   "date": "2027-01-01T13:00:36+00:00"
+  },
+  {
+   "title": "HERE WE GO - Parma, colpo a sorpresa per l'attacco: ha segnato 10 gol in 13 partite",
+   "summary": "Il Parma ha chiuso l'operazione per rinforzare l'attacco: ecco chi è il nuovo acquisto dei ducali, i suoi numeri e le prospettive al fantacalcio.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/parma/here-we-go-parma-colpo-sorpresa-per-attacco-ha-segnato-10-gol-in-13-partite-fantacalcio/",
+   "image": "https://static.sosfanta.com/2027/01/GettyImages-2149372262-d6d2b4a50d0d-e1798806271407.jpg",
+   "date": "2027-01-01T12:45:43+00:00"
+  },
+  {
+   "title": "Potete schierarli! 3 scommesse e 3 certezze al fantacalcio per la 17a giornata di Serie A, non solo Diao",
+   "summary": "Si avvicina il prossimo turno di Serie A e del fantacalcio. Via libera per queste 3 scommesse e queste 3 certezze per la 17a giornata: potete schierarli.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/potete-schierarli-3-scommesse-3-certezze-fantacalcio-17a-giornata-seriea-diao/",
+   "image": "https://static.sosfanta.com/2027/01/GettyImages-2309638063-1e85096a473c-e1798723668276.jpg",
+   "date": "2027-01-01T12:15:57+00:00"
+  },
+  {
+   "title": "Countdown per Koné: quando torna il centrocampista del Sassuolo e cosa fare verso l'asta di riparazione",
+   "summary": "Le ultime su Koné dopo il grave infortunio ai mondiali: le sue condizioni, quando può tornare e cosa fare al fantacalcio.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/countdown-kone-quando-torna-centrocampista-sassuolo-cosa-fare-fantacalcio/",
+   "image": "https://static.sosfanta.com/202606/d0dfa3faeef6fda619c10fb5f371bb7e.png",
+   "date": "2027-01-01T12:00:34+00:00"
+  },
+  {
+   "title": "FLASH - Bologna, è arrivata un’offerta per Cambiaghi: cosa filtra! E occhio a Gineitis e Frendrup",
+   "summary": "Le novità di mercato in casa Bologna da Fabrizio Romano e Matteo Moretto: il futuro di Cambiaghi, le possibili operazioni in mediana e in attacco.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/bologna/flash-bologna-arrivata-offerta-per-cambiaghi-cosa-filtra-occhio-gineitis-frendrup-fantacalcio-mercato/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2305883872-7ab95d7dab4d-e1798740049501.jpg",
+   "date": "2027-01-01T11:45:35+00:00"
+  },
+  {
+   "title": "Chi schierare in difesa alla diciassettesima giornata al fantacalcio: la divisione fascia per fascia",
+   "summary": "Nuova giornata di Serie A e fantacalcio, non possono mancare le indicazioni per i difensori: ecco le nostre fasce e chi schierare, ma anche chi evitare.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/chi-schierare-difesa-fantacalcio-17a-giornata-seriea-consigli-difensori/",
+   "image": "https://static.sosfanta.com/2026/12/Bastoni-7835be2dfab7-e1798705564455.jpeg",
+   "date": "2027-01-01T11:15:21+00:00"
+  },
+  {
+   "title": "Ndour, aspettative ridimensionate al fantacalcio: cosa valutare prima di svincolarlo a cuor leggero",
+   "summary": "Dopo l'ottima stagione dello scorso anno, ci si aspettava la definitiva consacrazione di Cher Ndour: cosa fare con lui al fantacalcio.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/ndour-fantacalcio-cosa-fare-asta-riparazione-scambi-svincolo-fiorentina/",
+   "image": "https://static.sosfanta.com/202507/29f7507b13766ea97a5ca3a26c4d5525-scaled-e1753192369370.jpg",
+   "date": "2027-01-01T11:00:48+00:00"
+  },
+  {
+   "title": "UFFICIALE - Milan, sfuma Endrick per gennaio: il motivo! Le novità su Camarda, Diallo, Palma e le strategie",
+   "summary": "Cambiano i piani del Milan per rinforzare il reparto offensivo nella sessione invernale: le ultime novità sul principale obiettivo Endrick.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/milan/romano-milan-sfuma-endrick-per-gennaio-motivo-le-novita-camarda-diallo-palma-strategie-mercato-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2309810934-28c3afa203c8-e1798737094574.jpg",
+   "date": "2027-01-01T10:15:23+00:00"
+  },
+  {
+   "title": "Romano - Lang indispettito da De Laurentiis: cosa chiede il Napoli per cederlo! La verità su Besiktas-Politano",
+   "summary": "Arrivano in particolare molte voci che riguardano Matteo Politano e Noa Lang, dal proprio canale YouTube, Fabrizio Romano ha fatto il punto sulla situazione.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/napoli-calciomercato-politano-lang-besiktas-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/11/GettyImages-2303360545-e883d7be6bbe-e1794209603659.jpg",
+   "date": "2027-01-01T10:00:13+00:00"
+  },
+  {
+   "title": "Cosa fare con Ostigard al fantacalcio: ecco perché dargli ancora fiducia se lo avete in rosa",
+   "summary": "Dopo i problemi di salute accusati nelle scorse settimane, Leo Ostigard è tornato a disposizione di De Rossi contro l'Udinese.",
+   "author": "Daniele Najjar",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/ostigard-fantacalcio-cosa-fare-scambi-asta-riparazione/",
+   "image": "https://static.sosfanta.com/202605/41b4f42998b70debd07071eec62a862b.jpg",
+   "date": "2027-01-01T09:00:57+00:00"
+  },
+  {
+   "title": "Tabella indisponibili Serie A, tutti gli infortunati e i tempi di recupero per il fantacalcio: da Kean a Dimarco",
+   "summary": "Ecco la tabella indisponibili di SOS Fanta per la stagione 2026-2027, sempre aggiornata: tutti gli infortunati, gli squalificati e i diffidati di Serie A.",
+   "author": "Alessandro Cosattini",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/indisponibili-e-squalificati/tabella-indisponibili-seriea-fantacalcio-asta-infortunati-tempi-recupero-squalificati-diffidati/",
+   "image": "https://static.sosfanta.com/2026/10/GettyImages-2294837011-7e01141ea32c-e1791906671988.jpeg",
+   "date": "2027-01-01T08:00:42+00:00"
+  },
+  {
+   "title": "Chi schierare in porta alla diciassettesima giornata al fantacalcio: la divisione fascia per fascia",
+   "summary": "Nuova giornata di Serie A e fantacalcio, non possono mancare le indicazioni per i portieri: ecco le nostre fasce e chi schierare tra i pali.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/chi-schierare-porta-17a-giornata-seriea-fantacalcio-consigli-portieri/",
+   "image": "https://static.sosfanta.com/2026/12/Milinkovic-12f207ed0a9f-e1798705319993.jpg",
+   "date": "2027-01-01T07:30:45+00:00"
   },
   {
    "title": "Rumors insistenti su Thuram nel mirino del Tottenham di Ausilio per gennaio: cosa risulta a Fabrizio Romano",
@@ -51555,7 +51760,34 @@
    "source": "SOS Fanta",
    "url": "https://www.sosfanta.com/news/inter-fabrizio-romano-thuram-tottenham-fantacalcio-mercato/",
    "image": "https://static.sosfanta.com/2026/12/Thuram-e7b61d93baa0-e1797927612875.jpg",
-   "date": "2026-12-31T20:30:49+00:00"
+   "date": "2027-01-01T07:00:49+00:00"
+  },
+  {
+   "title": "Roma, Garnacho possibilità concreta per gennaio: lo scenario. E il club ha avuto contatti anche per un altro nome",
+   "summary": "Garnacho può già lasciare l'Aston Villa e trovare una nuova destinazione sotto la regia del Chelsea: la posizione della Roma e cosa risulta a Fabrizio Romano.",
+   "author": "Michael Di Chiaro",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news/roma-garnacho-possibilita-concreta-gennaio-cosa-puo-succedere/",
+   "image": "https://static.sosfanta.com/202607/df696cb7261feca4cad2097dd1e3c4aa.jpg",
+   "date": "2026-12-31T22:00:23+00:00"
+  },
+  {
+   "title": "DAI CAMPI - Rabiot, Zapata, Ferguson, Adorante, Carnesecchi, Rovella, Hien, Britschgi e l'esito degli esami per Oyono",
+   "summary": "La Serie A riparte dopo la sosta natalizia: ecco gli aggiornamenti dagli allenamenti, le condizioni degli infortunati e le ultime in ottica fantacalcio.",
+   "author": "Marco Astori",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/news-formazioni/dai-campi-rabiot-zapata-ferguson-adorante-carnesecchi-rovella-hien-britschgi-esito-degli-esami-per-oyono-infortunati-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2310591779-84bb64637d03-e1798740279435.jpg",
+   "date": "2026-12-31T21:30:16+00:00"
+  },
+  {
+   "title": "Romano - Napoli, accelerata del Besiktas per Rrahmani! I nuovi contatti e cosa filtra sulla trattativa",
+   "summary": "Amir Rrahmani è destinato a lasciare il Napoli a gennaio: Fabrizio Romano fa il punto sulla trattativa con il Besiktas e sui possibili sviluppi.",
+   "author": "Francesco Mangiagli",
+   "source": "SOS Fanta",
+   "url": "https://www.sosfanta.com/squadra/napoli/romano-napoli-accelerata-del-besiktas-per-rrahmani-nuovi-contatti-cosa-filtra-sulla-trattativa-fantacalcio/",
+   "image": "https://static.sosfanta.com/2026/12/GettyImages-2309721550-bfb84252af32-e1798399720168.jpeg",
+   "date": "2026-12-31T21:00:22+00:00"
   },
   {
    "title": "Belghali ancora fermo ai box: cosa filtra sui tempi di recupero e come gestirlo al fantacalcio",
@@ -51567,24 +51799,6 @@
    "date": "2026-12-31T20:00:30+00:00"
   },
   {
-   "title": "DAI CAMPI - Rabiot, Zapata, Ferguson, Adorante, Carnesecchi, Rovella, Hien, Britschgi e l'esito degli esami per Oyono",
-   "summary": "La Serie A riparte dopo la sosta natalizia: ecco gli aggiornamenti dagli allenamenti, le condizioni degli infortunati e le ultime in ottica fantacalcio.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news-formazioni/dai-campi-rabiot-zapata-ferguson-adorante-carnesecchi-rovella-hien-britschgi-esito-degli-esami-per-oyono-infortunati-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2310591779-84bb64637d03-e1798740279435.jpg",
-   "date": "2026-12-31T19:46:16+00:00"
-  },
-  {
-   "title": "UFFICIALE - Milan, sfuma Endrick per gennaio: il motivo! Le novità su Camarda, Diallo, Palma e le strategie",
-   "summary": "Cambiano i piani del Milan per rinforzare il reparto offensivo nella sessione invernale: le ultime novità sul principale obiettivo Endrick.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/milan/romano-milan-sfuma-endrick-per-gennaio-motivo-le-novita-camarda-diallo-palma-strategie-mercato-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2309810934-28c3afa203c8-e1798737094574.jpg",
-   "date": "2026-12-31T19:15:23+00:00"
-  },
-  {
    "title": "Zero gol e un solo assist da Beto: il consiglio sulla sua gestione al fanta in vista dell'asta di riparazione",
    "summary": "Se lo avete in coppia con Pellegrino e siete coperti in attacco, non è indispensabile liberarvene. In tutti gli altri casi, meglio provare a recuperare crediti.",
    "author": "Daniele Najjar",
@@ -51594,15 +51808,6 @@
    "date": "2026-12-31T19:00:51+00:00"
   },
   {
-   "title": "Chi schierare in difesa alla diciassettesima giornata al fantacalcio: la divisione fascia per fascia",
-   "summary": "Nuova giornata di Serie A e fantacalcio, non possono mancare le indicazioni per i difensori: ecco le nostre fasce e chi schierare, ma anche chi evitare.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/chi-schierare-difesa-fantacalcio-17a-giornata-seriea-consigli-difensori/",
-   "image": "https://static.sosfanta.com/2026/12/Bastoni-7835be2dfab7-e1798705564455.jpeg",
-   "date": "2026-12-31T18:15:21+00:00"
-  },
-  {
    "title": "Romano - Koné, il Chelsea ha raffreddato molto la pista: ecco cosa fa sapere il club inglese! E la Roma...",
    "summary": "Arriva da Fabrizio Romano un aggiornamento sul futuro di Manu Koné, che nelle scorse settimane è stato accostato con forza al Chelsea già a gennaio.",
    "author": "Marco Astori",
@@ -51610,15 +51815,6 @@
    "url": "https://www.sosfanta.com/news/romano-kone-chelsea-raffreddato-pista-roma/",
    "image": "https://static.sosfanta.com/202605/3ab6eaa3a12fc41d893053f2300bac85-e1778257458709.jpeg",
    "date": "2026-12-31T18:00:39+00:00"
-  },
-  {
-   "title": "Chi schierare in porta alla diciassettesima giornata al fantacalcio: la divisione fascia per fascia",
-   "summary": "Nuova giornata di Serie A e fantacalcio, non possono mancare le indicazioni per i portieri: ecco le nostre fasce e chi schierare tra i pali.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/chi-schierare-porta-17a-giornata-seriea-fantacalcio-consigli-portieri/",
-   "image": "https://static.sosfanta.com/2026/12/Milinkovic-12f207ed0a9f-e1798705319993.jpg",
-   "date": "2026-12-31T17:15:45+00:00"
   },
   {
    "title": "Yeboah delude come scommessa al fantacalcio: cosa fare in vista dell'asta di riparazione, il consiglio",
@@ -51709,186 +51905,6 @@
    "url": "https://www.sosfanta.com/probabili-formazioni/infortunati/news-carlos-buongiorno-di-lorenzo-hermoso-wesley-rovella-taylor-yildiz-orsolini-njie-rabiot/",
    "image": "https://static.sosfanta.com/2026/12/GettyImages-2302903697-83b5c3dfe545-e1798703580464.jpg",
    "date": "2026-12-31T13:15:34+00:00"
-  },
-  {
-   "title": "Lazio, le ultime dall'infermeria: da Rovella a Cancellieri, Doekhi, Sutalo. E su Taylor...",
-   "summary": "Rovella è da monitorare: affaticato, martedì ha svolto solo terapie. In dubbio anche Cancellieri, fermato da una forte botta rimediata durante la sgambata.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/lazio-rovella-cancellieri-doekhi-sutalo-taylor-infortunio-tempi-di-recupero/",
-   "image": "https://static.sosfanta.com/2026/09/GettyImages-2290822260-5aa24ea04083.jpg",
-   "date": "2026-12-31T13:00:38+00:00"
-  },
-  {
-   "title": "Pio Esposito: \"Non sono Yamal ma con me si esagera! Donnarumma, Lautaro, Thuram, Chivu e fare 30 gol in Serie A...\"",
-   "summary": "Lunga intervista concessa da Francesco Pio Esposito ai microfoni de La Gazzetta dello Sport: dal momento dell'Inter fino al possibile arrivo di Gigio Donnaru...",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/inter/pio-esposito-non-sono-yamal-ma-con-me-si-esagera-donnarumma-lautaro-thuram-chivu-gol/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2309293333-1-33694f8fee39.jpg",
-   "date": "2026-12-31T12:15:48+00:00"
-  },
-  {
-   "title": "Il Bologna ritrova Orsolini: ecco come sarà gestito per la prossima sfida contro la Juve",
-   "summary": "Il Bologna ritrova Riccardo Orsolini: il numero 7 rossoblù ha ripreso ieri gli allenamenti con il gruppo, dopo due giorni di differenziato.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/orsolini-bologna-juve-infortunio-fantacalcio-tempi-di-recupero/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2291851834-792872242e4d-e1798617315260.jpeg",
-   "date": "2026-12-31T12:00:26+00:00"
-  },
-  {
-   "title": "Milan, come sta Rabiot: le condizioni del centrocampista e cosa filtra verso il Monza",
-   "summary": "Le ultime sulle condizioni del centrocampista rossonero in vista di Monza-Milan: la situazione.",
-   "author": "Michael Di Chiaro",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/rabiot-condizioni-come-sta-cosa-filtra-verso-monza/",
-   "image": "https://static.sosfanta.com/2026/12/rabiot-15f192bf5e48.jpg",
-   "date": "2026-12-31T11:30:47+00:00"
-  },
-  {
-   "title": "BREAKING - È fatta, Vitinha lascia il Genoa ma resta in Serie A! Ecco la formula e i dettagli del trasferimento",
-   "summary": "È fatta: Vitinha lascia il Genoa dopo l'arrivo a Marassi di Lorenzo Lucca. Il portoghese continuerà però la sua avventura in Serie A.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/cagliari/breaking-fatta-vitinha-lascia-genoa-dettagli/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2301930885-28cee88fd6b4-e1798702669428.jpg",
-   "date": "2026-12-31T11:15:48+00:00"
-  },
-  {
-   "title": "Napoli, le ultime su Di Lorenzo! Arriva il momento di Buongiorno: ecco quando può tornare a lavorare in gruppo",
-   "summary": "Per quanto riguarda Giovanni Di Lorenzo, ieri allenamento in gruppo: sarà quindi a disposizione per la trasferta di Parma.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/napoli-di-lorenzo-buongiorno-infortunio-tempi-di-recupero-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/di-lorenzo-30f66af01d76.jpg",
-   "date": "2026-12-31T11:00:16+00:00"
-  },
-  {
-   "title": "Tabella indisponibili Serie A, tutti gli infortunati e i tempi di recupero per il fantacalcio: da Molina a Mandragora",
-   "summary": "Ecco la tabella indisponibili di SOS Fanta per la stagione 2026-2027, sempre aggiornata: tutti gli infortunati, gli squalificati e i diffidati di Serie A.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/indisponibili-e-squalificati/tabella-indisponibili-seriea-fantacalcio-asta-infortunati-tempi-recupero-squalificati-diffidati/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2306259125-cf8922d1f615-e1797868779522.jpg",
-   "date": "2026-12-31T10:30:42+00:00"
-  },
-  {
-   "title": "Inter, cosa filtra sulla convocazione di Carlos Augusto contro il Sassuolo. E su Dimarco...",
-   "summary": "Il recupero che tanto bene procede per Carlos Augusto lo renderà di nuovo convocabile — ma giocare dall’inizio è un’altra cosa.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/carlos-augusto-inter-infortunio-tempi-di-recupero-fantacalcio-dimarco/",
-   "image": "https://static.sosfanta.com/2026/10/Carlos-Augusto-633b1b86a18b-e1793434865151.jpg",
-   "date": "2026-12-31T10:00:00+00:00"
-  },
-  {
-   "title": "ULTIM'ORA - Dovbyk vicinissimo a lasciare la Serie A: accordo ad un passo tra la Roma e questo club",
-   "summary": "E' ad un passo dal chiudersi, prima del previsto, l'avventura al Bologna di Artem Dovbyk: il centravanti ucraino è infatti vicinissimo a lasciare la Serie A.",
-   "author": "Marco Astori",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/roma/ultimora-dovbyk-vicinissimo-lasciare-serie-accordo-roma-questo-club/",
-   "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-31-11-20-43-e8bf303cd981.jpg",
-   "date": "2026-12-31T09:45:32+00:00"
-  },
-  {
-   "title": "Milan, ecco la linea che prevale sulla gestione del rientro di Rabiot in vista del Monza",
-   "summary": "Dopo la giornata libera concessa ieri da Amorim, arriveranno un ultimo dell’anno e Capodanno di lavoro: per il Milan mattinata di lavoro a Milanello.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/rabiot-infortunio-milan-tempi-di-recupero-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2308571834-0e6f5a5fb746-e1798446664417.jpeg",
-   "date": "2026-12-31T09:00:45+00:00"
-  },
-  {
-   "title": "Gudmundsson, che fatica al fantacalcio: in quali casi si può ancora dargli fiducia nella rosa",
-   "summary": "Appena quattro partite a voto e un gol in campionato per Albert Gudmundsson: la sua gestione ora al fantacalcio dopo i mesi deludenti alla Lazio.",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/gudmundsson-asta-scambi-fantacalcio-cosa-fare-gennaio-lazio/",
-   "image": "https://static.sosfanta.com/2026/09/GettyImages-2293135435-be2d64413571-e1790771780308.jpeg",
-   "date": "2026-12-31T08:00:30+00:00"
-  },
-  {
-   "title": "Rigoristi per il fantacalcio, le sette novità e cosa succede: da Juve e Inter a Genoa, Napoli, Atalanta e Torino",
-   "summary": "I rigoristi sono sempre molto importanti per il fantacalcio: ecco sette novità e cosa succede per queste squadre di Serie A.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/consigli-fantacalcio/rigoristi-fantacalcio-sette-novita-cosa-succede-juve-inter-genoa-napoli-atalanta-torino-consigli/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2310734138-1-06bc8d045b97-e1797959175642.jpg",
-   "date": "2026-12-31T07:45:10+00:00"
-  },
-  {
-   "title": "Accettate! Sette scambi da fare al fantacalcio: da Woltemade, Berardi e Douvikas a Pulisic, Barella e Bastoni",
-   "summary": "Ecco chi scambiare durante la sosta, queste sono solo alcune tra le domande arrivate su Instagram o sulla nostra app (c’è la sezione Premium SOS Consiglia).",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/scambi-fantacalcio/accettate-sette-scambi-da-fare-fantacalcio-woltemade-berardi-douvikas-pulisic-barella-bastoni-consigli/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2307421696-3efa4beb19f8-e1798049977893.jpg",
-   "date": "2026-12-31T07:30:13+00:00"
-  },
-  {
-   "title": "Moretto - Chiesa può tornare al fantacalcio! Dalla risposta della Roma alla posizione del giocatore, il punto",
-   "summary": "Attenzione al ritorno in Serie A di Federico Chiesa. Dal canale YouTube di Fabrizio Romano, Matteo Moretto ha parlato dell'esterno ex Juve e Fiorentina",
-   "author": "Daniele Najjar",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/chiesa-calciomercato-roma-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2269888629-8d686e8b9abe-e1798635447775.jpeg",
-   "date": "2026-12-31T07:00:49+00:00"
-  },
-  {
-   "title": "Modric: \"Sono molto felice al Milan, rispondo così sul mio futuro! Vi racconto Amorim e cosa mi piace di lui\"",
-   "summary": "Intervista esclusiva a Sky Sport per Luka Modric, regista del Milan: queste alcune anticipazioni tra presente e futuro.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/milan/milan-modric-futuro-amorim-intervista-parole-skysport/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2306380963-fddb6ef5aca6-e1796463384173.jpg",
-   "date": "2026-12-30T23:00:39+00:00"
-  },
-  {
-   "title": "Romano: “Inter, su Mina non c’è nulla! Donnarumma già a gennaio? Cosa mi risulta e le ultimissime\"",
-   "summary": "Dal sogno Donnarumma per l'estate alle voci su Mina in uscita dal Cagliari: le ultime sul mercato dell'Inter da Fabrizio Romano.",
-   "author": "Michael Di Chiaro",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/inter-donnarumma-mina-mercato-cosa-risulta-fabrizio-romano/",
-   "image": "https://static.sosfanta.com/2026/12/Donnarumma-567adefd4423-e1797333026547.jpg",
-   "date": "2026-12-30T22:30:00+00:00"
-  },
-  {
-   "title": "Portieri al fantacalcio, novità e gerarchie: da Inter e Napoli a Como, Monza e Parma, cosa cambia e come gestirli",
-   "summary": "Portieri al fantacalcio, novità e gerarchie: cosa cambia e come gestire queste sette porte di Serie A.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/consigli-fantacalcio/portieri/portieri-fantacalcio-novita-gerarchie-cosa-cambia-sette-porte-seriea/",
-   "image": "https://static.sosfanta.com/2026/12/Provedel-5e365c0d9529-e1797937595842.jpg",
-   "date": "2026-12-30T22:20:34+00:00"
-  },
-  {
-   "title": "Agente Calhanoglu: “Ora faccio chiarezza sul rinnovo con l'Inter: nessun accordo per ora, la situazione è questa”",
-   "summary": "Tra i temi caldi dei prossimi mesi dell'Inter c'è sicuramente quello relativo al rinnovo di contratto di Hakan Calhanoglu con l'Inter. Di seguito ecco gli ul...",
-   "author": "Michael Di Chiaro",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/news/agente-calhanoglu-rinnovo-inter-nessun-accordo-situazione/",
-   "image": "https://static.sosfanta.com/2026/12/GettyImages-2311265868-1-cbce89e709d1-e1798662649377.jpg",
-   "date": "2026-12-30T22:10:52+00:00"
-  },
-  {
-   "title": "Guarda qui! Curtis Jones, gol clamoroso in allenamento: rabona all'incrocio",
-   "summary": "Il centrocampista dell'Inter Curtis Jones segna una grandissima rete: colpisce di rabona mandando la palla all'incrocio: il video della rete.",
-   "author": "Alessandro Cosattini",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/inter/inter-jones-gol-rabona-allenamento-video-clamoroso/",
-   "image": "https://static.sosfanta.com/2026/10/GettyImages-2299926907-d42794070cf3-e1792513596153.jpeg",
-   "date": "2026-12-30T22:02:21+00:00"
-  },
-  {
-   "title": "Juve, ci siamo davvero per K. Thuram: come sta il ginocchio e la data cerchiata in rosso per il ritorno in campo",
-   "summary": "Khephren Thuram si avvicina al rientro in campo con la Juventus: le novità sul recupero dall'infortunio al ginocchio e la possibile data del ritorno.",
-   "author": "Francesco Mangiagli",
-   "source": "SOS Fanta",
-   "url": "https://www.sosfanta.com/squadra/juventus/juve-ci-siamo-davvero-per-khephren-thuram-come-sta-il-ginocchio-data-cerchiata-in-rosso-per-ritorno-in-campo-fantacalcio/",
-   "image": "https://static.sosfanta.com/2026/09/GettyImages-2285292458-1bd55789a1bd-e1788429361453.jpeg",
-   "date": "2026-12-30T22:00:59+00:00"
   }
  ],
  "marketDifficulty": {
